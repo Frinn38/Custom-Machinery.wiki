@@ -45,5 +45,6 @@ A slot that will accept only coal and charcoal (for a furnace for example)
 `{
     "type": "custommachinery:item",
     "id": "fuel",
-    "filter": ["minecraft:coal", "minecraft:charcoal"]
+    "filter": ["minecraft:coal", "minecraft:charcoal"],
+    "mode": "input"
 }`
