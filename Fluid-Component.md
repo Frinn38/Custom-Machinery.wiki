@@ -48,6 +48,16 @@ Default : No filter, so all fluids are accepted by the tank.
 
 Example : `"filter": ["minecraft:water"]` The tank will only accept Minecraft vanilla water.
 
+### Mode (Optional)
+
+Description : The IO mode of the tank. Available modes are (input/output/both/none). Pipes can only insert in an input tank and extract from an output tank. With a bucket you can both insert and extract fluids in an input tank but only extract fluids from an output tank. While crafting the machine will search for fluids to consume in input tanks and put the recipe results in the output tanks.
+
+Default : both
+
+Example : `"mode": "input"` Set the tank as an input tank.
+
+Note : An input tank will have a maxOutput value of 0 even if you set it to another value in the maxOutput property, same goes for output tank and maxInput property.
+
 ## Example
 
 An example of Fluid Component that can store 10000mB of lava only, send 1000mB/tick and receive 666mB/tick.
