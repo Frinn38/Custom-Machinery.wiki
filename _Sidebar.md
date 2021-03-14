@@ -6,5 +6,5 @@
 
 ## [Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
 * [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
-* Fluid Component
+* [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component)
 * Item Component
