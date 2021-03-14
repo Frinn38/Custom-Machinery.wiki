@@ -1,2 +1,49 @@
 # Item Component
 
+This is the component that let your machine interact with items, basically it add an inventory to your machine.
+
+Each Item Component add 1 slot to the machine inventory and each slot can held 1 stack of item but you can add as many components as you want.
+
+Item Component must be defined by `"type": "custommachinery:item"`.
+
+## Properties
+
+### ID (Mandatory)
+
+Description : A string that define the id of the slot (used in gui rendering), the String must be all lowercase with letters and numbers only (no spaces or special characters).
+
+Example : `"id": "slot1"`
+
+### Capacity (Optional)
+
+Description : An integer value that define the maximum number of item that you can put in the slot. This does not override the item stack size (if you set the slot capacity to 100 items will still stack by 64 or less). This is used to decrease the available stack size, not increase it.
+
+Default : 64
+
+Example : `"capacity": 4` Any item that will be put in the slot will have a maximum stack size of 4 items (or less if the item max stack size is less #toolsandarmors).
+
+### Filter (Optional)
+
+Description : A list of items that the slot can accept. The items mus be referenced by their registry name like minecraft:diamond or minecraft:stone.
+
+Default : No filter, so all items are accepted by the slot.
+
+Example : `"filter": ["minecraft:diamond"]` The slot will only accept Minecraft vanilla diamond item.
+
+### Mode (Optional)
+
+Description : The IO mode of the slot. Available modes are (input/output/both/none). Hoppers and pipes can only insert in an input slot and extract from an output slot. In GUI you can both insert and extract items in an input slot but only extract items from an output slot. While crafting the machine will search for items to consume in input slots and put the recipe results in the output slots.
+
+Default : both
+
+Example : `"mode": "input"` Set the slot as an input slot.
+
+## Example
+
+A slot that will accept only coal and charcoal (for a furnace for example)
+
+`{
+    "type": "custommachinery:item",
+    "id": "fuel",
+    "filter": ["minecraft:coal", "minecraft:charcoal"]
+}`
