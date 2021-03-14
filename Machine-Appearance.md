@@ -79,3 +79,12 @@ If neither of those three properties are set the appearance will be a pink and b
 If no Item property is set the item will just use the machine block appearance.
 
 If no sound property is set the machine will just make no sound while running.
+
+## Example
+
+`"appearance": {
+    "block": "minecraft:tnt",
+    "sound": "minecraft:block.anvil.place"
+}`
+
+The machine whith this machine appearance will have the appearance of a TNT block and make the sound of an anvil when running.
