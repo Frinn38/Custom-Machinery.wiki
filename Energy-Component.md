@@ -32,6 +32,19 @@ Default : The `capacity` of the machine.
 
 Example : `"maxInput": 1000` The machine can give 1000FE/tick.
 
+## Example
+
+An example of an Energy Component that will allow the machine to store 100000FE, input 1000FE and output 666FE.
+
+`{
+    "type": "custommachinery:energy",
+    "capacity": 100000,
+    "maxInput": 1000,
+    "maxOutput": 666
+}`
+
+You just have to put that in the `components` array in the machine json.
+
 ## Notes
 
 The energy generated/consumed by a recipe is not counted in the maxInput/maxOutput value and will bypass it.
