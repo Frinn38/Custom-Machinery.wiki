@@ -1,10 +1,10 @@
-Home
+[Home](https://github.com/Frinn38/Custom-Machinery/wiki)
 
-Custom Machines
+[Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Custom-Machines)
 
-Machine Appearance
+[Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
 
-Machine Components
-* Energy Component
+[Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
+* [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
 * Fluid Component
 * Item Component
