@@ -1,1 +1,11 @@
-Welcome to the Custom Machinery wiki!
+# Welcome to the Custom Machinery wiki!
+
+In this wiki I will explain how to make Custom machines and recipes for them using json.
+
+For creating Custom Machines you can also use the ingame GUI (Work In Progress).
+This GUI is accessible by using the Machine Creator item (Creative only, use /give or creative inventory to get it).
+Recipes however can only be created using json currently, Crafttweaker and KubeJS compat are planned but not implemented for now.
+
+Creating custom machines will require some textures for the block, item and machine GUI, some default textures that fits the vanilla GUI style are included in the mod. You can of course use your own textures but this mod will not load them, to provide your textures to the game you will need either a resourcepack or a resource loader mod like [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader).
+
+Like I said both machines and recipes should be written in json, to load those jsons you will need a datapack. Just put the datapack containing the jsons files in the save/datapacks folder and the mod will load them. If you are a pack maker and you want to provide the datapack with your pack (so before the save is created) you can use Open Loader and put the datapack in it's datapacks folder.
