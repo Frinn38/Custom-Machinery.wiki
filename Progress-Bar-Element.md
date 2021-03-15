@@ -1,6 +1,6 @@
 The Progress Bar Element is used to render a progress bar in the Machine GUI (see the arrow that is slowly filled in the furnace GUI while smelting ? That's a Progress Bar).
 
-Progress Bar Elements are defined in json with : "type": "custommachinery:progress".
+Progress Bar Elements are defined in json with : `"type": "custommachinery:progress"`.
 
 You can add as much Progress Bar Elements as you want but they will all be filled at the same time since the machine can only process 1 recipe at a time.
 
