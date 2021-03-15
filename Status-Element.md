@@ -4,11 +4,11 @@ Status Element must be defined in json like : `"type": "custommachinery:status"`
 
 The Crafting status of a Custom Machine can be `IDLE`, `RUNNING` or `ERRORED`.
 
-`IDLE` mean the machine can't craft any recipes (because of missing inputs)
+![idle_texture](https://github.com/Frinn38/Custom-Machinery/blob/master/src/main/resources/assets/custommachinery/textures/gui/base_status_idle.png)`IDLE` mean the machine can't craft any recipes (because of missing inputs)
 
-`RUNNING` mean the machine is currently processing a recipe
+![running_texture](https://github.com/Frinn38/Custom-Machinery/blob/master/src/main/resources/assets/custommachinery/textures/gui/base_status_running.png)`RUNNING` mean the machine is currently processing a recipe
 
-`ERRORED` mean the machine encountered an error while processing a recipe, the error message will be displayed as a tooltip when you hover the Status Element with your mouse.
+![errored_texture](https://github.com/Frinn38/Custom-Machinery/blob/master/src/main/resources/assets/custommachinery/textures/gui/base_status_errored.png)`ERRORED` mean the machine encountered an error while processing a recipe, the error message will be displayed as a tooltip when you hover the Status Element with your mouse.
 
 ## Properties
 
