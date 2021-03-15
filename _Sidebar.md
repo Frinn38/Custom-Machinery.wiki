@@ -10,4 +10,5 @@
 * [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component)
 
 ## [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
+* [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
