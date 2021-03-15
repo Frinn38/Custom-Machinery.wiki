@@ -1,5 +1,3 @@
-# Energy Component
-
 This is the component that let your machine interact with the Forge Energy system, it is compatible with most modern mods (IC2 excluded) so any mods that use FE or RF will be able to insert or extract energy to and from your machine.
 
 Energy component is defined as a **unique** machine component, meaning that you can only have 1 per machine.
