@@ -31,3 +31,5 @@ A basic Player Inventory Element using the default texture :
 Result : 
 
 ![player_inventory_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/player_inventory_element.png)
+
+(The diamonds are present in the Player Inventory, you can move them from the Element like in any other GUI)
