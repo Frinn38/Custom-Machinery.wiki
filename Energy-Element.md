@@ -24,3 +24,7 @@ A typical Energy GUI Element :
     "x": 20,
     "y": 20
 }`
+
+Result : 
+
+![energy_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/energy_element.png)
