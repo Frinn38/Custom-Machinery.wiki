@@ -24,7 +24,7 @@ A basic Player Inventory Element using the default texture :
 
 `{
     "type": "custommachinery:player_inventory",
-    "x": 116,
+    "x": 50,
     "y": 80
 }`
 
