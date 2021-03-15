@@ -1,5 +1,7 @@
 The Energy Gui Element is used to display the content of an Energy Component present in the machine.
 
+Energy Elements are defined in json with : `"type": "custommachinery:energy"`.
+
 Note that if you didn't set an Energy Component in the machine json the Energy Element will still work but will always show a value of 0FE.
 
 ## Properties
