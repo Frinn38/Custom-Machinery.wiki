@@ -34,11 +34,13 @@ If JEI is installed you can click on the Progress Bar Element to display in JEI 
 
 A basic Progress Bar Element using the default textures : 
 
-`{
+```json
+{
     "type": "custommachinery:progress",
     "x": 116,
     "y": 50
-}`
+}
+```
 
 Result : 
 
