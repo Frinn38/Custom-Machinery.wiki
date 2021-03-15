@@ -12,4 +12,5 @@
 ## [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
 * [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
 * [Text Element](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Element)
+* [Player Inventory Element](https://github.com/Frinn38/Custom-Machinery/wiki/Player-Inventory-Element)
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
