@@ -26,19 +26,19 @@ Description : The Element registry name (see each element page).
 
 Example : `"type": "the_element_type"`
 
-### X coordinate
+### X coordinate (Mandatory)
 
 Description : An integer value that define the x axis position of the element to be displayed on the Machine GUI.
 
 Example : `"x": _number_`
 
-### Y Coordinate
+### Y Coordinate (Mandatory)
 
 Description : An integer value that define the y axis position of the element to be displayed on the Machine GUI.
 
 Example : `"y": _number_`
 
-### Width
+### Width (Optional)
 
 Description : An integer value that define the width of the element on the Machine GUI.
 
@@ -46,7 +46,7 @@ Default : Most Elements have a texture, the default width will be the width of t
 
 Example : `"width": 100`
 
-### Height
+### Height (Optional)
 
 Description : An integer value that define the height of the element on the Machine GUI.
 
@@ -54,7 +54,7 @@ Default : Most Elements have a texture, the default height will be the height of
 
 Example : `"height": 100`
 
-### Priority
+### Priority (Optional)
 
 Description : An integer property thet define the priority of the Element to be rendered. Elements with higher priority will be rendered first. If 2 elements are at the same position the first to be rendered will be under and the last will be above.
 
