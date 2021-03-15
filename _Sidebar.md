@@ -10,3 +10,4 @@
 * [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component)
 
 ## [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
+* [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
