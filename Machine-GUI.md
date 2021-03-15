@@ -9,10 +9,10 @@ The Machine GUI and it's Elements must be defined as such in the machine json :
 ```json
 "gui": [
     {
-        //Element 1
+        "type": "my_element_1"
     },
     {
-        //Element 2
+        "type": "my_element_2"
     }
 ]
 ```
