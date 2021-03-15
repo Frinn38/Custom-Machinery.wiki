@@ -1,6 +1,6 @@
 # [Home](https://github.com/Frinn38/Custom-Machinery/wiki)
 
-## [Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Custom-Machines)
+## [Creating Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Custom-Machines)
 
 ## [Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
 
