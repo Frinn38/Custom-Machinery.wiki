@@ -40,9 +40,11 @@ Example : `"mode": "input"` Set the slot as an input slot.
 
 A slot that will accept only coal and charcoal (for a furnace for example)
 
-`{
+```json
+{
     "type": "custommachinery:item",
     "id": "fuel",
     "filter": ["minecraft:coal", "minecraft:charcoal"],
     "mode": "input"
-}`
+}
+```
