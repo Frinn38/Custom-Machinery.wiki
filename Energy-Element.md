@@ -1,0 +1,1 @@
+The Energy Gui Element is used to display the content of an Energy Component present in the machine.
