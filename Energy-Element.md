@@ -1,4 +1,4 @@
-The Energy Gui Element is used to display the content of an Energy Component present in the machine.
+The Energy Gui Element is used to display the content of an [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component) present in the machine.
 
 Energy Elements are defined in json with : `"type": "custommachinery:energy"`.
 
