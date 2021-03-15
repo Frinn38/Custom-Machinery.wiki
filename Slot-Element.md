@@ -30,12 +30,14 @@ Note : If a custom texture is provided the Slot Element `width` and `height` pro
 
 A basic Slot Element linked to an Item Component using the id "slot1" and using the default texture : 
 
-`{
+```json
+{
     "type": "custommachinery:slot",
     "x": 20,
     "y": 20,
     "id": "slot1"
-}`
+}
+```
 
 Result : 
 
