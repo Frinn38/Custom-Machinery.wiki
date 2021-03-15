@@ -6,7 +6,8 @@ A Machine GUI is composed of various GUI Elements, there is no limit of how many
 
 The Machine GUI and it's Elements must be defined as such in the machine json : 
 
-`"gui": [
+```json
+"gui": [
     {
         //Element 1
     },
@@ -14,7 +15,8 @@ The Machine GUI and it's Elements must be defined as such in the machine json :
         //Element 2
     }
     ...
-}`
+}
+```
 
 ## Common Properties
 
