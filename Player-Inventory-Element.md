@@ -22,11 +22,13 @@ Example : `"texture": "namespace:textures/player_inventory.png"` The Element wil
 
 A basic Player Inventory Element using the default texture : 
 
-`{
+```json
+{
     "type": "custommachinery:player_inventory",
     "x": 50,
     "y": 80
-}`
+}
+```
 
 Result : 
 
