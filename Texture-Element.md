@@ -24,5 +24,14 @@ Note : The texture can be any size, if the texture size is different from the de
 
 A background Texture Element using the base background texture provided by Custom Machinery : 
 
+```json
+{
+    "type": "custommachinery:texture",
+    "x": 0,
+    "y": 0,
+    "texture": "custommachinery:textures/gui/base_background.png"
+}
+```
+
 ![texture_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/texture_element.png)
 
