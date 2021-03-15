@@ -13,4 +13,5 @@
 * [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
 * [Text Element](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Element)
 * [Player Inventory Element](https://github.com/Frinn38/Custom-Machinery/wiki/Player-Inventory-Element)
+* [Progress Bar Element](https://github.com/Frinn38/Custom-Machinery/wiki/Progress-Bar-Element)
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
