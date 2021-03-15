@@ -36,12 +36,14 @@ Example : `"color": 16711680` Full red.
 
 A basic Text Element : 
 
-`{
+```json
+{
     "type": "custommachinery:text",
     "x": 20,
     "y": 20,
     "text": "My Awesome Machine"
-}`
+}
+```
 
 Result : 
 
