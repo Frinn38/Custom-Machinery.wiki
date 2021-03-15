@@ -1,5 +1,3 @@
-# Machine Appearance
-
 The Machine Appearance is what will define the in-game appearance (model/texture/sound) of the machine block and item.
 
 Each machine **should** have a Machine Appearance defined in their json like this : 
