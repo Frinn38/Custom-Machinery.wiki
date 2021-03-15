@@ -46,11 +46,13 @@ Example :
 
 A basic Status Element with the default textures : 
 
-`{
+```json
+{
     "type": "custommachinery:status",
     "x": 20,
     "y": 20
-}`
+}
+```
 
 Result : 
 
