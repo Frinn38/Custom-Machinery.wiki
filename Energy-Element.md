@@ -21,11 +21,13 @@ If the `width` and/or `height` properties of the element are provided, the textu
 
 A typical Energy GUI Element : 
 
-`{
+```json
+{
     "type": "custommachinery:energy",
     "x": 20,
     "y": 20
-}`
+}
+```
 
 Result : 
 
