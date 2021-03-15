@@ -1,5 +1,3 @@
-# Item Component
-
 This is the component that let your machine interact with items, basically it add an inventory to your machine.
 
 Each Item Component add 1 slot to the machine inventory and each slot can held 1 stack of item but you can add as many components as you want.
