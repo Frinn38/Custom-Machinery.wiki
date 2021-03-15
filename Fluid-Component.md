@@ -1,5 +1,3 @@
-# Fluid Component
-
 This is the component that will let your machine interact with the Forge Fluid system (like tanks, pipes and so).
 
 It is compatible with any other mods that use the same system (so about all of them) so any pipes will be able to pump fluids in and out of the machine.
