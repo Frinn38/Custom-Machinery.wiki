@@ -1,5 +1,3 @@
-# Machine Components
-
 Machine Components are what allow the machine to use the differents systems the game provide.
 
 There is actually 3 Machine Components such as `custommachinery:item`, `custommachinery:fluid` and `custommachinery:energy`.
