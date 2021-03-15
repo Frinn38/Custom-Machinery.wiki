@@ -16,19 +16,57 @@ The Machine GUI and it's Elements must be defined as such in the machine json :
     ...
 }`
 
-Each Elements have various properties but all Elements have **3 common and mandatory** properties : 
+## Common Properties
 
-`"type": "the_element_type"` The Element registry name (see each element page)
+Each Elements have various properties but all Elements have **3 common mandatory** and **3 common optional** properties : 
 
-`"x": _number_` The x axis position of the element to be displayed on the Machine GUI.
+### Type (Mandatory)
 
-`"y": _number_` The y axis position of the element to be displayed on the Machine GUI.
+Description : The Element registry name (see each element page).
+
+Example : `"type": "the_element_type"`
+
+### X coordinate
+
+Description : An integer value that define the x axis position of the element to be displayed on the Machine GUI.
+
+Example : `"x": _number_`
+
+### Y Coordinate
+
+Description : An integer value that define the y axis position of the element to be displayed on the Machine GUI.
+
+Example : `"y": _number_`
+
+### Width
+
+Description : An integer value that define the width of the element on the Machine GUI.
+
+Default : Most Elements have a texture, the default width will be the width of the Element texture.
+
+Example : `"width": 100`
+
+### Height
+
+Description : An integer value that define the height of the element on the Machine GUI.
+
+Default : Most Elements have a texture, the default height will be the height of the Element texture.
+
+Example : `"height": 100`
+
+### Priority
+
+Description : An integer property thet define the priority of the Element to be rendered. Elements with higher priority will be rendered first. If 2 elements are at the same position the first to be rendered will be under and the last will be above.
+
+Default : `0`
+
+Example : `"priority": 1000` This Element will be rendered under each element that have a priority lower than 1000.
+
+### Notes
 
 The Machine GUI is by default (and for now it can't be changed) 256px wide and 192px high.
 
 This mean that **the x property cannot be higher than 256** and **the y property cannot be higher than 192**.
-
-### Note on Minecraft GUIs
 
 Minecraft GUI (including the Custom Machine GUI) are rendered in 2 dimensions Axis X/Y.
 
