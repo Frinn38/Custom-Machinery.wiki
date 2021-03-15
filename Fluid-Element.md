@@ -31,12 +31,14 @@ Note : If a custom texture is provided the Fluid Element `width` and `height` pr
 
 A basic Fluid Element linked to a Fluid Component using the id "tank1" and using the default texture : 
 
-`{
+```json
+{
     "type": "custommachinery:fluid",
     "x": 20,
     "y": 20,
     "id": "tank1"
-}`
+}
+```
 
 Result : 
 
