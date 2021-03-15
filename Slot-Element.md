@@ -20,7 +20,7 @@ Example : `"id": "slot1"` Will find the Item Component with id "slot1" and show 
 
 Description : The slot texture file to be rendered in the Machine GUI.
 
-Default : `custommachinery:testures/gui/base_slot.png` The default slot texture provided by Custom Machinery.
+Default : `custommachinery:textures/gui/base_slot.png` The default slot texture provided by Custom Machinery.
 
 Example : `"texture": "namespace:textures/my_slot_texture.png"` The texture loader will use the file `assets/namespace/textures/my_slot_texture.png` as the slot texture.
 
