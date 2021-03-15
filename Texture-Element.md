@@ -1,6 +1,6 @@
 The Texture Gui Element is the most basic element, it is used to render a texture on the Machine GUI.
 
-Text Elements are defined in json with : `"type": "custommachinery:texture"`.
+Texture Elements are defined in json with : `"type": "custommachinery:texture"`.
 
 The texture must be loaded into the game by either a resourcepack or a resource loader mod.
 
