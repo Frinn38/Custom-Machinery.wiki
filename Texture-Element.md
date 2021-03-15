@@ -16,6 +16,8 @@ Description : The location of the texture that will be rendered into the GUI. Th
 
 Example : `"texture": "namespace:textures/my_texture.png"` The file `assets/textures/my_texture.png` will be used by the Texture Element.
 
+Note : The texture can be any size, if the texture size is different from the default size the width and height properties of the element will be automatically changed to fit the texture size if not provided. If the width and/or height properties of the element are provided, the texture will be stretched to fit the dimensions of the element (it can render weirdly in that case).
+
 ## Example
 
 A background Texture Element using the base background texture provided by Custom Machinery : 
