@@ -1,5 +1,3 @@
-# Creating Custom Machines with json
-
 ## The json file
 
 Custom Machines jsons should be located in `(your_datapack)/data/(namespace)/machines/my_machine.json`
