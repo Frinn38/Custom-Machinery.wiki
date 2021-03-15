@@ -60,13 +60,15 @@ Note : An input tank will have a maxOutput value of 0 even if you set it to anot
 
 An example of Fluid Component that can store 10000mB of lava only, send 1000mB/tick and receive 666mB/tick.
 
-`{
+```json
+{
     "type": "custommachinery:fluid",
     "capacity": 10000,
     "id": "lavatank",
     "maxInput": 666,
     "maxOutput": 1000,
     "filter": ["minecraft:lava"]
-}`
+}
+```
 
 You just have to put that in the `components` array in the machine json.
