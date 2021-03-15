@@ -15,6 +15,6 @@ Example :
     }
 ]`
 
-The components array must be present otherwise the machine will not load but you can leave it empty if you don't want any components in your machine.
+Machine Components are optional, if you don't want it just don't put it in the machine json.
 
 Each component have various properties that must be defined in json but all components must have a `type` property that define the type of component you want to use here.
