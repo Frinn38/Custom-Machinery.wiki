@@ -1,0 +1,1 @@
+Text Element are used to render a text on the Machine GUI.
