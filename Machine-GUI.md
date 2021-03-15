@@ -14,8 +14,7 @@ The Machine GUI and it's Elements must be defined as such in the machine json :
     {
         //Element 2
     }
-    ...
-}
+]
 ```
 
 ## Common Properties
