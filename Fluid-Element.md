@@ -35,7 +35,7 @@ A basic Fluid Element linked to a Fluid Component using the id "tank1" and using
     "type": "custommachinery:fluid",
     "x": 20,
     "y": 20,
-    "id": "tank"
+    "id": "tank1"
 }`
 
 Result : 
