@@ -1,6 +1,6 @@
 The Player Inventory Element is used to render the player inventory into the Machine GUI (only the 4 row of items).
 
-Player Inventory Elements are defined in json with : "type": "custommachinery:player_inventory".
+Player Inventory Elements are defined in json with : `"type": "custommachinery:player_inventory"`.
 
 There can be only one Player Inventory Element per Machine GUI, if you define several Player Inventory Elements only the first will be used.
 
