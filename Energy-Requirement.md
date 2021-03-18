@@ -1,0 +1,1 @@
+Energy Requirement is used to define energy inputs and outputs for a Custom Machine Recipe.
