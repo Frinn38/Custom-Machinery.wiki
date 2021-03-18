@@ -1,0 +1,1 @@
+Position Requirement is used to make the Custom Machine Recipe work only in some positions/biomes/dimensions of the world.
