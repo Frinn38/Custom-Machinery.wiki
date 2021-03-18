@@ -18,3 +18,5 @@
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
 * [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
+
+## [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
