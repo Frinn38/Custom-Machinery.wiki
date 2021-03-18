@@ -20,3 +20,4 @@
 * [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
 
 # [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
+* [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement)
