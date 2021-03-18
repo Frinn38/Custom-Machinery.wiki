@@ -1,2 +1,68 @@
-# Creating the Custom Machine Recipe Json
+## Creating the Custom Machine Recipe Json
 
+Custom Machines Recipe jsons must be located in `(your_datapack)/data/(namespace)/recipes/` (the same place as the vanilla recipes).
+
+The (namespace) is a folder that can have any name.
+
+The machine name must be all lowercase with no spaces or any other characters than letters and numbers but you can use "_" or "/". The file must be a .json file.
+
+Example : `your_datapack/data/namespace/recipes/my_recipe.json`
+
+Each recipes loaded in the game must have a different ID, in the example above the recipe Id is : namespace:my_recipe
+
+You can put any number of recipes under the same namespace or separate them.
+
+You can also use subfolders like : (your_datapack)/data/(namespace)/recipes/machine1/my_recipe.json so the recipe ID will be namespace:machine1/my_recipe
+
+Just remember that all the recipe jsons should be under the recipes folder.
+
+## Recipe json properties
+
+The Recipe Json have 3 mandatory properties and an optional one.
+
+### Type (mandatory)
+
+Description : The type of recipe, this is what will tell the game "This is a Custom Machine Recipe, load it with the Custom Machine Recipe loader instead of the vanilla loader.
+
+Value : `"type": "custommachinery:custom_machine"` **This must be in any Custom Machine Recipes or the recipe will not load !**
+
+### Machine (mandatory)
+
+Description : The machine this recipe is for. You can set only one machine here so if you want the same recipe to work for differents machines you must write the recipe for each machine and change this property. **You must use here the Machine ID and not the machine name.**
+
+If the machine ID is wrong or the machine doesn't exist the recipe will still load but it will be unusable in-game.
+
+Example : `"machine": "namespace:my_machine"` This recipe will be set for the machine with ID "namespace:my_machine".
+
+Reminder : "namespace:my_machine" is the machine located in `(your_datapack)/data/namespace/machines/my_machine.json`
+
+### Time (mandatory)
+
+Description : An integer that define the duration of the recipe **in Ticks**.
+
+Example : `"time": 200` The recipe will takes 10 seconds to be completed since there is 20 ticks in 1 second (if the server doesn't lag).
+
+Note : Increasing the recipe time will increase any per-ticks input costs and outputs.
+
+### Requirements (Optional but the recipe will be useless without it)
+
+Description : An array of Requirements. Requirements are basically the inputs and outputs of a recipe (like items/fluids/energy). See the wiki page of each requirements for more informations. You can add as much requirements as you want.
+
+Default : No requirements will be provided for this recipe, making it useless (the machine will just run without consuming or producing anything)
+
+Note : Each requirement must have a "type" property that define it's type (see the differents types in each requirement own page). Requirements must also have a "mode" property that define it's IO mode, available modes are `input` and `output`.
+
+Example : 
+
+```json
+"requirements": [
+    {
+        "type": "requirement1",
+        "mode": "input"
+    },
+    {
+        "type": "requirement2",
+        "mode": "output"
+    }
+]
+```
