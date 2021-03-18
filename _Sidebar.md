@@ -25,3 +25,4 @@
 * [Fluid Per Tick Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Per-Tick-Requirement)
 * [Energy Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Requirement)
 * [Energy Per Tick Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Per-Tick-Requirement)
+* [Time Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement)
