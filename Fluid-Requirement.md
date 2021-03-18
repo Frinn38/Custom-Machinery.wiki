@@ -1,0 +1,1 @@
+Fluid Requirement is used to define fluid inputs and outputs in a Custom Machine Recipe.
