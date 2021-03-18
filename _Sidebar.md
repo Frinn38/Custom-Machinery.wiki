@@ -2,14 +2,14 @@
 
 # [Creating Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-Custom-Machines)
 
-## [Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
+## 1. [Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
 
-## [Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
+## 2. [Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
 * [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
 * [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component)
 * [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component)
 
-## [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
+## 3. [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
 * [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
 * [Text Element](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Element)
 * [Player Inventory Element](https://github.com/Frinn38/Custom-Machinery/wiki/Player-Inventory-Element)
