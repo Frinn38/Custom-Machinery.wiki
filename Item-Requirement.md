@@ -1,0 +1,1 @@
+Item Requirement is used to define item inputs and outputs for a Custom Machine Recipe.
