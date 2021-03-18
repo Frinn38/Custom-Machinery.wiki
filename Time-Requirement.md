@@ -29,6 +29,8 @@ Example :
 
 `"<=6000"` means the recipe will only run if the dimension daytime is lower or equals than 6000 ticks, so between 0 and 6000 included.
 
+The Requirement type of Time Requirement is : "type": "custommachinery:time" Put this in the requirement json to define an Time Requirement.
+
 ## Properties
 
 Beside the "type" mandatory property the Time Requirement only have 1 other mandatory property.
