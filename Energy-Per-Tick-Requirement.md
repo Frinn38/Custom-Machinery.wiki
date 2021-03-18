@@ -1,0 +1,1 @@
+Energy Per Tick Requirement is used to define per-tick energy inputs and outputs for a Custom Machine Recipe.
