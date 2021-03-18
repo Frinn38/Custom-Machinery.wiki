@@ -1,6 +1,6 @@
 Fluid Requirement is used to define fluid inputs and outputs in a Custom Machine Recipe.
 
-To use it you need to provide the registry name and the amount (in mB, with 1000mB being 1 Bucket of fluid) of the fluid you wantthe recipe to consume/produce.
+To use it you need to provide the registry name and the amount (in mB, with 1000mB being 1 Bucket of fluid) of the fluid you want the recipe to consume/produce.
 
 This requirement is available in both `input` and `output` modes.
 
