@@ -25,9 +25,9 @@ The available prefix are these :
 
 Example : 
 
-">>12000" means the recipe will only run if the dimension daytime is higher than 12000 ticks, so between 12001 and 23999 included (only night).
+`">>12000"` means the recipe will only run if the dimension daytime is higher than 12000 ticks, so between 12001 and 23999 included (only night).
 
-"<=6000" means the recipe will only run if the dimension daytime is lower or equals than 6000 ticks, so between 0 and 6000 included.
+`"<=6000"` means the recipe will only run if the dimension daytime is lower or equals than 6000 ticks, so between 0 and 6000 included.
 
 ## Properties
 
