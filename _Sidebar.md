@@ -1,6 +1,6 @@
 # [Home](https://github.com/Frinn38/Custom-Machinery/wiki)
 
-## [Creating Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Custom-Machines)
+# [Creating Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-Custom-Machines)
 
 ## [Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
 
@@ -19,4 +19,4 @@
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
 * [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
 
-## [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
+# [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
