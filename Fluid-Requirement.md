@@ -1,1 +1,40 @@
 Fluid Requirement is used to define fluid inputs and outputs in a Custom Machine Recipe.
+
+To use it you need to provide the registry name and the amount (in mB, with 1000mB being 1 Bucket of fluid) of the fluid you wantthe recipe to consume/produce.
+
+This requirement is available in both `input` and `output` modes.
+
+In input mode : When starting to craft the recipe, the machine will consume the desired amount of the specified fluid from the input tank it's in.
+
+In output mode : When finishing to craft the recipe, the machine will produce the desired amount of the specified fluid and put it in the first disponible tank.
+
+The Requirement type of Fluid Requirement is : `"type": "custommachinery:fluid"` Put this in the requirement json to define a Fluid requirement.
+
+## Properties
+
+Beside the 2 common mandatory properties ("type" and "mode") the Fluid Requirement also have 2 other mandatory properties.
+
+### Fluid (Mandatory)
+
+Description : The registry name of the fluid you want to be consumed/produced by the recipe. It must be specified like namespace:fluid_registry_name with "namespace" being either "minecraft" if the fluid is from vanilla (only "minecraft:water" and "minecraft:lava") or a mod ID if the fluid is from a mod (ex : "mekanism:steam")
+
+Example : "fluid": "minecraft:lava" The fluid consumed/produced by the recipe will be vanilla lava.
+
+### Amount (Mandatory)
+
+Description : An integer that defined the amount of the specified fluid you want to be consumed/produced. It can be any positive number but remember that the machine need enough tank capacity to input/output the fluid.
+
+Example : "amount": 1000 The recipe will consume/produce 1000mB of the specified fluid.
+
+## Example
+
+A Fluid Requirement that will make the Custom Machine Recipe produce 500mB of water : 
+
+```json
+{
+    "type": "custommachinery:fluid",
+    "mode": "output",
+    "fluid": "minecraft:water",
+    "amount": 500
+}
+```
