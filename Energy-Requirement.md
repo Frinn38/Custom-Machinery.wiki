@@ -27,7 +27,7 @@ An Energy Requirement that will make the recipe produce 2672FE :
 ```json
 {
     "type": "custommachinery:energy",
-    "mode": "input",
+    "mode": "output",
     "amount": 2672
 }
 ```
