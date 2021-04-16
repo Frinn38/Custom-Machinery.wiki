@@ -9,40 +9,6 @@ Each machine **should** have a Machine Appearance defined in their json like thi
 All of the machine appearance properties are optionals.
 If you don't put any properties in the appearance the machine will still load and use a wonderful pink and black texture for the block and the item.
 
-## Block
-
-The Block property will mimic the appearance of any existing block registered in the game.
-
-The block must be referenced with it's registry name like `minecraft:stone` or `mekanism:copper_block` for example.
-
-The property is defined as such : `"block": "the_block_registry_name"`
-
-Note : the block property will only mimic the default variant of the block, for using a specific variant of a block see the **BlockState Property**
-
-## BlockState
-
-The BlockState property will mimic the appearance of a specific block variant.
-
-The blockstate is referenced by the block registry name followed by all the block variants the block have and their values like : `minecraft:furnace#facing=south,lit=true`
-
-With the example above the machine will have the appearance of a lit furnace facing south direction (with the Block property you will always have a unlit, north oriented furnace as it's the default furnace variant).
-
-The property is defined as such : `"blockstate": "the_block_registry_name#variant1=value,variant2=value,variant3=value..."`
-
-Tips : you can see all of one block properties in-game when you focus the block whith F3 screen enabled (it's on the right under Targeted block).
-
-## Model
-
-If you don't want to mimic an existing block you can use the Model Property to point a custom model that the machine will use.
-
-The model must be a Minecraft type json model, if you are not familiar with this type of model see the [Wiki](https://minecraft.gamepedia.com/Model) (note : you need only the model and texture file but not the blockstates file)
-
-The model must be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
-
-Example : A model located in `assets/my_mod/models/machine/my_machine.json` must be defined as `my_mod:machine/my_machine`, the model loader will search for files in the `models` folder and it's subfolders and will also add the `.json` so you don't have to.
-
-The property must be defined as such : `"model": "namespace:model_location"`
-
 ## Item (Not Implemented Yet)
 
 By default the machine item will have the same appearance that the machine block, you can change it by using the Item Property.
