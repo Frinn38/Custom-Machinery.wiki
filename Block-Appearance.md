@@ -1,3 +1,10 @@
+There are 3 ways of defining the Custom Machine block Appearance : 
+* Block : mimic the default state of another block (Vanilla or Modded)
+* Blockstate : mimic a specific state of another block (Vanilla or Modded)
+* Model : use a custom model added by a resourcepack
+
+These properties are optional and if no one is specified in the Machine Appearance block of the Custom Machine Json the default texture will be used for the machine.
+
 ## Block
 
 The Block property will mimic the appearance of any existing block registered in the game.
