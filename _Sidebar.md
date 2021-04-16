@@ -3,6 +3,7 @@
 # [Creating Custom Machines](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-Custom-Machines)
 
 ## 1. [Machine Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
+* [Block Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Appearance)
 
 ## 2. [Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
 * [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
