@@ -3,6 +3,8 @@ Custom Machines support light emission, to make your machine emit light you will
 * LightMode : define when the machine should emit light
 * LightLevel : the actual light level the machine will be emitting on a scale from 0 to 15 (this is from vanilla)
 
+If none of those properties is defined the machine will never emit light.
+
 ## LightMode (Optional)
 
 Description : Define when the machine will emit light. Valid values are : `always`, `never`, `idle`, `running` and `errored`. 
