@@ -5,7 +5,7 @@ Each machine **should** have a Machine Appearance defined in their json like thi
 ```json
 "appearance": {
     "property1": "value",
-    "property2": 666
+    "property2": 42
 }
 ```
 
