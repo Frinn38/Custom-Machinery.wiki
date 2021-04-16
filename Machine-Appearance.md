@@ -14,8 +14,10 @@ If you don't put any properties in the appearance the machine will still load an
 ```json
 "appearance": {
     "block": "minecraft:tnt",
-    "sound": "minecraft:block.anvil.place"
+    "sound": "minecraft:block.anvil.place",
+    "lightmode": "running",
+    "lightlevel": 10
 }
 ```
 
-The machine whith this machine appearance will have the appearance of a TNT block and make the sound of an anvil when running.
+The machine whith this machine appearance will have the appearance of a TNT block and when running it will make the sound of an anvil and emmit a light level of 10.
