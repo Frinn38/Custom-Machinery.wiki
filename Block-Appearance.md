@@ -38,3 +38,13 @@ The model must be loaded in-game using either a ResourcePack or a Resource Loade
 Example : A model located in `assets/my_mod/models/machine/my_machine.json` must be defined as `my_mod:machine/my_machine`, the model loader will search for files in the `models` folder and it's subfolders and will also add the `.json` so you don't have to.
 
 The property must be defined as such : `"model": "namespace:model_location"`
+
+## Notes
+
+All of the above properties are optionals but the Machine Appearance can use only one of block/blockstate/model property, the priority order is : 
+
+`Blockstate > Block > Model` so the machine will first try to use the blockstate then the block then the model property.
+
+Setting more of one of those three properties is pointless but if you really want to but don't want to have the above priority you can use a Type property to set which property you want the machine to use : `"type": "block"` will make the machine use the block property even if the blockstate one is set.
+
+If neither of those three properties are set the appearance will be a pink and black cube.
