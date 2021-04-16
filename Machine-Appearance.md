@@ -2,9 +2,11 @@ The Machine Appearance is what will define the in-game appearance (model/texture
 
 Each machine **should** have a Machine Appearance defined in their json like this : 
 
-`"appearance": {
+`
+"appearance": {
     //Put appearance properties here
-}`
+}
+`
 
 All of the machine appearance properties are optionals.
 If you don't put any properties in the appearance the machine will still load and use a wonderful pink and black texture for the block and the item.
