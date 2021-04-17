@@ -8,7 +8,7 @@ If The Slot Element cannot find the Item Component (usually because of an error 
 
 ## Properties
 
-Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Slot Element have 1 mandatory and 1 optional properties.
+Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Slot Element have 1 mandatory and 2 optional properties.
 
 ### ID (Mandatory)
 
@@ -26,6 +26,14 @@ Example : `"texture": "namespace:textures/my_slot_texture.png"` The texture load
 
 Note : If a custom texture is provided the Slot Element `width` and `height` properties will be adjusted automatically but the size and the position of the item rendered inside the slot cannot be changed.
 
+### Item (Optional)
+
+Description : If specified the slot will render a "ghost item" (slightly transparent item). The item will not be physically present on the slot (aka the player can't take it out). This can be used, for example, to show a filter. The item must be referenced by it's registry name like `"minecraft:stone"` or `modid:item_name` in general.
+
+Default : `"minecraft:air"` (no item)
+
+Example : `"item": "minecraft:coal"` A ghost coal item will be shown on the slot.
+
 ## Example : 
 
 A basic Slot Element linked to an Item Component using the id "slot1" and using the default texture : 
@@ -35,7 +43,8 @@ A basic Slot Element linked to an Item Component using the id "slot1" and using 
     "type": "custommachinery:slot",
     "x": 20,
     "y": 20,
-    "id": "slot1"
+    "id": "slot1",
+    "item": "minecraft:coal"
 }
 ```
 
