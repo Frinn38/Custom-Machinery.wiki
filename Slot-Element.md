@@ -43,8 +43,7 @@ A basic Slot Element linked to an Item Component using the id "slot1" and using 
     "type": "custommachinery:slot",
     "x": 20,
     "y": 20,
-    "id": "slot1",
-    "item": "minecraft:coal"
+    "id": "slot1"
 }
 ```
 
@@ -53,3 +52,7 @@ Result :
 ![slot_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/slot_element.png)
 
 (Here the Item Component contains 32 diamonds, you can add and remove them through the Slot Element like in any other GUI)
+
+If you add `"item": "minecraft:coal"` to the Slot Element Json the slot will be rendered like this : 
+
+![slot_element_item](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/slot_element_item.png)
