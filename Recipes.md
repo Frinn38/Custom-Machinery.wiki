@@ -20,13 +20,13 @@ Just remember that all the recipe jsons should be under the recipes folder.
 
 The Recipe Json have 3 mandatory properties and an optional one.
 
-### Type (mandatory)
+### Type (Mandatory)
 
 Description : The type of recipe, this is what will tell the game "This is a Custom Machine Recipe, load it with the Custom Machine Recipe loader instead of the vanilla loader.
 
 Value : `"type": "custommachinery:custom_machine"` **This must be in any Custom Machine Recipes or the recipe will not load !**
 
-### Machine (mandatory)
+### Machine (Mandatory)
 
 Description : The machine this recipe is for. You can set only one machine here so if you want the same recipe to work for differents machines you must write the recipe for each machine and change this property. **You must use here the Machine ID and not the machine name.**
 
@@ -36,7 +36,7 @@ Example : `"machine": "namespace:my_machine"` This recipe will be set for the ma
 
 Reminder : "namespace:my_machine" is the machine located in `(your_datapack)/data/namespace/machines/my_machine.json`
 
-### Time (mandatory)
+### Time (Mandatory)
 
 Description : An integer that define the duration of the recipe **in Ticks**.
 
@@ -66,3 +66,11 @@ Example :
     }
 ]
 ```
+
+### Priority (Optional)
+
+Description : An integer between -32768 and 32767 that define which recipe will be used by the machine if several recipes pass all requirement checks. The recipe with the highest priority will be used. If several recipes pass the requirement checks and have the same priority the first loaded recipe will be used, this depends of the datapack order and can be a bit random so if you want to be sure of which recipe will be used first you must use the priority property.
+
+Default : 0
+
+Example : `"priority": 1000` This recipe will be loaded before any recipe with a priority < 1000.
