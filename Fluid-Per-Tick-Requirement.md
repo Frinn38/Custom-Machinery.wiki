@@ -26,6 +26,12 @@ Description : An integer that defined the amount of the specified fluid you want
 
 Example : "amount": 1000 The recipe will consume/produce 1000mB of the specified fluid each tick.
 
+### Tag (Optional and for Input Requirement only)
+
+Description : A Fluid Tag ID, the recipe will accept any fluids that match this tag as fluid per tick input.
+
+Example : `"tag": "minecraft:water"` The recipe will accept any fluid that match the vanilla "water" tag as fluid per tick input.
+
 ## Example
 
 A Fluid Requirement that will make the Custom Machine Recipe produce 20mB of lava per tick : 
