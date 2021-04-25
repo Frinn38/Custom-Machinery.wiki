@@ -14,9 +14,9 @@ The Requirement type of Item Requirement is : `"type": "custommachinery:item"` P
 
 Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties.
 
-### Item (Mandatory)
+### Item (Mandatory for Output, Optional for Input)
 
-Description : The registry name of the item you want to be consumed/produced by the recipe. It must be specified like `namespace:item_registry_name` with "namespace" being either "minecraft" if the item is from vanilla or a mod ID if the item is from a mod (ex : "minecraft:diamond" or "mekanism:copper_ingot")
+Description : The registry name of the item you want to be consumed/produced by the recipe. It must be specified like `namespace:item_registry_name` with "namespace" being either "minecraft" if the item is from vanilla or a mod ID if the item is from a mod (ex : "minecraft:diamond" or "mekanism:copper_ingot"). This property is mandatory if the Requirement mode is Output but for Input Mode you can use an Item Tag instead.
 
 Example : `"item": "minecraft:diamond"` The item consumed/produced by the recipe will be a vanilla Diamond.
 
@@ -27,6 +27,12 @@ Note : You can see an item registry name by activating advanced infos (F3 + H in
 Description : An integer that defined the amount of the specified item you want to be consumed/produced. It can be higher than the maximum stack size of said item but remember that the machine need enough item inventory slots to input/output the items (ex : if you set the requirement to 20 iron chestplate the machine will need 20 input/output slots to consume/produce the items since the maximum stack size of an iron chestplate is 1).
 
 Example : `"amount": 16` The recipe will consume/produce 16 of the specified item.
+
+### Tag (Optional and for Input Requirement only)
+
+Description : An Item Tag ID, the recipe will accept any items that match this tag as item input.
+
+Example : `"tag": "forge:ores/copper"` The recipe will accept any copper ore as item input.
 
 ## Example
 
