@@ -36,3 +36,5 @@ A basic Fuel Element :
 ```
 
 Result : 
+
+![Fuel Element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/fuel_element.png)
