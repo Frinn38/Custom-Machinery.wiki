@@ -1,0 +1,36 @@
+Fuel Element are used to render a fuel bar on the Machine GUI.
+
+Fuel Elements are defined in json with : `"type": "custommachinery:fuel"`.
+
+By default the texture is the same as the vanilla furnace little flame but you can change it if needed.
+
+## Properties
+
+Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Fuel Element have 2 optional properties.
+
+### Empty Texture (Optional)
+
+Description : The Fuel bar empty texture to be rendered on the GUI defined with `namespace:path/to/the/texture.png`
+
+Example : `"emptytexture": "custommachinery:textures/gui/base_fuel_empty.png"` The default fuel element empty texture.
+
+### Filled Texture (Optional)
+
+Description : The Fuel bar filled texture to be rendered on the GUI defined with `namespace:path/to/the/texture.png`.
+
+Example : `"filledtexture": "custommachinery:textures/gui/base_fuel_fille.png"` The default fuel element filled texture.
+
+
+## Example
+
+A basic Fuel Element : 
+
+```json
+{
+    "type": "custommachinery:fuel",
+    "x": 20,
+    "y": 20
+}
+```
+
+Result : 
