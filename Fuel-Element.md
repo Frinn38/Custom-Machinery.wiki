@@ -2,6 +2,8 @@ Fuel Element are used to render a fuel bar on the Machine GUI.
 
 Fuel Elements are defined in json with : `"type": "custommachinery:fuel"`.
 
+You can add as many Fuel Element as you want to the machine GUI but they will all show the same burn time and be filled the same.
+
 By default the texture is the same as the vanilla furnace little flame but you can change it if needed.
 
 ## Properties
