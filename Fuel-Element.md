@@ -37,4 +37,6 @@ A basic Fuel Element :
 
 Result : 
 
+On the image below the Machine was given 1 coal which have a brun time of 1600 ticks and the screenshot was taken at 913 ticks of burntime remaining so the fuel bar was filled at about 55%
+
 ![Fuel Element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/fuel_element.png)
