@@ -12,7 +12,7 @@ Each recipes loaded in the game must have a different ID, in the example above t
 
 You can put any number of recipes under the same namespace or separate them.
 
-You can also use subfolders like : (your_datapack)/data/(namespace)/recipes/machine1/my_recipe.json so the recipe ID will be namespace:machine1/my_recipe
+You can also use subfolders like : `(your_datapack)/data/(namespace)/recipes/machine1/my_recipe.json` so the recipe ID will be `namespace:machine1/my_recipe`
 
 Just remember that all the recipe jsons should be under the recipes folder.
 
