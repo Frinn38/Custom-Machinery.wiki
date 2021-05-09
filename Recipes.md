@@ -74,3 +74,26 @@ Description : An integer between -32768 and 32767 that define which recipe will 
 Default : 0
 
 Example : `"priority": 1000` This recipe will be loaded before any recipe with a priority < 1000.
+
+## Example
+
+A recipe that takes a diamond and turn it into energy : 
+
+```json
+{
+    "type": "custommachinery:custom_machine",
+    "machine": "custommachinery:my_machine",
+    "time": 1000,
+    "requirements": [
+    {
+        "type": "custommachinery:item",
+        "mode": "input",
+        "item": "minecraft:diamond",
+        "amount": 1
+    },
+    {
+        "type": "custommachinery:energy",
+        "mode": "output",
+        "amount": 1000
+    }]
+}
