@@ -44,7 +44,7 @@ Example : `"chance": 0.7` The item will have 70% chance to be consumed/produced.
 
 # Example
 
-An Item Requirement that will make the recipe consume 50 vanilla cobblestone : 
+An Item Requirement that will make the recipe consume 50 vanilla cobblestone: 
 
 ```json
 {
@@ -52,5 +52,17 @@ An Item Requirement that will make the recipe consume 50 vanilla cobblestone :
     "mode": "input",
     "item": "minecraft:cobblestone",
     "amount": 50
+}
+```
+
+An Item Requirement that will make the recipe produce 1 vanilla diamond chestplate with 1% chance:
+
+```json
+{
+    "type": "custommachinery:item",
+    "mode": "output",
+    "item": "minecraft:diamond_chestplate",
+    "amount": 1,
+    "chance": 0.01
 }
 ```
