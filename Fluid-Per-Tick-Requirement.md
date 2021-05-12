@@ -10,37 +10,46 @@ In output mode : While crafting the recipe, the machine will produce the desired
 
 The Requirement type of Fluid Per Tick Requirement is : `"type": "custommachinery:fluid_per_tick"` Put this in the requirement json to define a Fluid Per Tick Requirement.
 
-## Properties
+# Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Fluid Per Tick Requirement also have 2 other mandatory properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Fluid Per Tick Requirement also have 2 other mandatory properties and 2 optional properties.
 
-### Fluid (Mandatory)
+## Fluid (Mandatory)
 
 Description : The registry name of the fluid you want to be consumed/produced by the recipe. It must be specified like namespace:fluid_registry_name with "namespace" being either "minecraft" if the fluid is from vanilla (only "minecraft:water" and "minecraft:lava") or a mod ID if the fluid is from a mod (ex : "mekanism:steam")
 
 Example : "fluid": "minecraft:lava" The fluid consumed/produced by the recipe will be vanilla lava.
 
-### Amount (Mandatory)
+## Amount (Mandatory)
 
-Description : An integer that defined the amount of the specified fluid you want to be consumed/produced each tick. It can be any positive number but remember that the machine need enough tank capacity to input/output the fluid.
+Description : An integer that define the amount of the specified fluid you want to be consumed/produced each tick. It can be any positive number but remember that the machine need enough tank capacity to input/output the fluid.
 
 Example : "amount": 1000 The recipe will consume/produce 1000mB of the specified fluid each tick.
 
-### Tag (Optional and for Input Requirement only)
+## Tag (Optional and for Input Requirement only)
 
 Description : A Fluid Tag ID, the recipe will accept any fluids that match this tag as fluid per tick input.
 
 Example : `"tag": "minecraft:water"` The recipe will accept any fluid that match the vanilla "water" tag as fluid per tick input.
 
-## Example
+## Chance (Optional)
 
-A Fluid Requirement that will make the Custom Machine Recipe produce 20mB of lava per tick : 
+Description : A double between 0.0 and 1.0 that define the chance of the fluid to be consumed if input or produced if output, the chance is applied for the whole fluid amount defined in this requirement. The chance is applied each ticks, meaning that a fluid per tick requirement with 0.5 chance will consume/produce it's fluid every 2 ticks (depending of the randomness).
+
+Default : 1.0 (The fluid will always be consumed/produced)
+
+Example : `"chance": 0.7` The fluid will have 70% chance to be consumed/produced.
+
+# Example
+
+A Fluid Requirement that will make the Custom Machine Recipe produce 20mB of lava per tick with 20% chance : 
 
 ```json
 {
     "type": "custommachinery:fluid_per_tick",
     "mode": "output",
     "fluid": "minecraft:lava",
-    "amount": 20
+    "amount": 20,
+    "chance": 0.2
 }
 ```
