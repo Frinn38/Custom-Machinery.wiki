@@ -33,3 +33,4 @@
 * [Position Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Position-Requirement)
 * [Command Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Command-Requirement)
 * [Fuel Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fuel-Requirement)
+* [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement)
