@@ -1,0 +1,71 @@
+Custom Machine recipes can be made with Crafttweaker.
+
+Create a .zs file in the script folder (ex: `custom_machine_recipes.zs`) and look at the example below to see all the available methods to create a Custom Machine recipe with Crafttweaker.
+
+## Creating Custom Machine recipe with Zenscript:
+
+```java
+//Create the recipe builder and give it the machine ID and the recipe time
+mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
+//Add Energy input
+.requireEnergy(int amount, @Optional double chance)
+//Add Energy output
+.produceEnergy(int amount, @Optional double chance)
+//Add Energy per tick input
+.requireEnergyPerTick(int amount, @Optional double chance)
+//Add Energy per tick output
+.produceEnergyPerTick(int amount, @Optional double chance)
+//Add Fluid input
+.requireFluid(Fluid fluid, int amount, @Optional double chance)
+//Add Fluid tag input
+.requireFluid(Tag<Fluid> tag, int amount, @Optional double chance)
+//Add Fluid output
+.produceFluid(Fluid fluid, int amount, @Optional double chance)
+//Add Fluid per tick input
+.requireFluidPerTick(Fluid fluid, int amount, @Optional double chance)
+//Add Fluid per tick tag input
+.requireFluidPerTick(Tag<Fluid> tag, int amount, @Optional double chance)
+//Add Fluid per tick output
+.produceFluidPerTick(Fluid fluid, int amount, @Optional double chance)
+//Add Item input
+.requireItem(Item item, int amount, @Optional double chance)
+//Add Item tag input
+.requireItem(Tag<Item> tag, int amount, @Optional double chance)
+//Add Item output
+.produceItem(Item item, int amount, @Optional double chance)
+//Add multiples [Time Requirements](https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement)
+.requireTimes(String[] times)
+//Add a single [Time Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement)
+.requireTime(String time)
+//Add multiples [Position Requirements](https://github.com/Frinn38/Custom-Machinery/wiki/Position-Requirement#positions-optional)
+.requirePositions(String[] positions)
+//Add a single [Position Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Position-Requirement#positions-optional)
+.requirePosition(String position)
+//Add multiples biome requirements
+.requireBiomes(Biome[] biomes, @Optional boolean blacklist)
+//Add a single biome requirement
+.requireBiome(Biome biome, @Optional boolean blacklist)
+//Add multiples dimension requirements
+.requireDimensions(String[] dimensionIDs, @Optional boolean blacklist)
+//Add a single dimension requirement
+.requireDimension(String dimensionID, @Optional boolean blacklist)
+//Add a fuel requirement
+.requireFuel()
+//Give an effect when the recipe is finished
+.giveEffectAtEnd(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
+//Give an effect each tick the recipe is processing
+.giveEffectEachTick(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
+//Build the recipe and give it a name
+.build(String name);
+```
+
+## Zenscript syntax
+
+* All parameters with `@Optional` in front of it can be omitted, the default value will be used instead.
+* Item is specified with: `<item:namespace:item_id>` ex: `<item:minecraft:diamond>`
+* Fluid is specified with: `<fluid:namespace:fluid_id>` ex: `<fluid:minecraft:lava>`
+* Tag<Type> is specified with: `<tag:type:namespace:tag_id>` ex: `<tag:item:forge:ingots/copper>`
+* Biome is specified with: `<biome:namespace:biome_id>` ex: `<biome:minecraft:desert>`
+* Dimension IDs are specified with: `"namespace:dimension_id"` ex: `"minecraft:overworld"`
+* Effect is specified with: `<effect:namespace:effect_id>` ex: `<effect:minecraft:levitation>`
+* Entity is specified with `<entitytype:namespace:entity_id>` ex: `<entitytype:minecraft:blaze>`
