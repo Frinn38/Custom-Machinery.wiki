@@ -47,4 +47,4 @@ All of the above properties are optionals but the Machine Appearance can use onl
 
 Setting more of one of those three properties is pointless but if you really want to but don't want to have the above priority you can use a Type property to set which property you want the machine to use : `"type": "block"` will make the machine use the block property even if the blockstate one is set.
 
-If neither of those three properties are set the appearance will be a pink and black cube.
+If neither of those three properties are set the appearance will be the default custom machine model and textures.
