@@ -35,7 +35,9 @@ The model must be a Minecraft type json model, if you are not familiar with this
 
 The model must be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
 
-Example : A model located in `assets/my_mod/models/machine/my_machine.json` must be defined as `my_mod:machine/my_machine`, the model loader will search for files in the `models` folder and it's subfolders and will also add the `.json` so you don't have to.
+The model MUST be located in `assets/namespace/models/machine` any other model location such as `assets/namespace/models/block` may not work.
+
+Example : A model located in `assets/namespace/models/machine/my_machine.json` must be defined as `namespace:machine/my_machine`, the model loader will search for files in the `models` folder and it's subfolders and will also add the `.json` so you don't have to.
 
 The property must be defined as such : `"model": "namespace:model_location"`
 
@@ -48,3 +50,13 @@ All of the above properties are optionals but the Machine Appearance can use onl
 Setting more of one of those three properties is pointless but if you really want to but don't want to have the above priority you can use a Type property to set which property you want the machine to use : `"type": "block"` will make the machine use the block property even if the blockstate one is set.
 
 If neither of those three properties are set the appearance will be the default custom machine model and textures.
+
+If you use a custom minecraft json model for your machine you can color some faces using the `tintIndex` property (inside the json model). 
+
+Available `tintIndex` values are: 
+* 1 : color the face using the biome water color
+* 2 : color the face using the biome grass color
+* 3 : color the face using the biome foliage color
+* 4 : color the face using the Machine Appearance color property value
+
+If you don't specify a tintIndex in the json model the face will use it's texture and not color it.
