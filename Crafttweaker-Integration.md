@@ -55,6 +55,8 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 .giveEffectAtEnd(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
 //Give an effect each tick the recipe is processing
 .giveEffectEachTick(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
+//Add a weather requirement
+.requireWeather(String weatherType, @Optional boolean onMachine)
 //Build the recipe and give it a name
 .build(String name);
 ```
