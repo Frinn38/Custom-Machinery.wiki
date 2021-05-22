@@ -34,5 +34,6 @@
 * [Command Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Command-Requirement)
 * [Fuel Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fuel-Requirement)
 * [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement)
+* [Weather Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Weather-Requirement)
 
 ## [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
