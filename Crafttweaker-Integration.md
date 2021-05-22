@@ -51,6 +51,12 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 .requireDimension(String dimensionID, @Optional boolean blacklist)
 //Add a fuel requirement
 .requireFuel()
+//Add a command to run when the crafting process start
+.runCommandOnStart(String command, @Optional int permissionLevel, @Optional boolean log, @Optional double chance)
+//Add a command to run each ticks of the crafting process
+.runCommandEachTick(String command, @Optional int permissionLevel, @Optional boolean log, @Optional double chance)
+//Add a command to run when the crafting process end
+.runCommandOnEnd(String command, @Optional int permissionLevel, @Optional boolean log, @Optional double chance)
 //Give an effect when the recipe is finished
 .giveEffectAtEnd(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
 //Give an effect each tick the recipe is processing
