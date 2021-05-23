@@ -12,6 +12,7 @@
 * [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
 * [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component)
 * [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component)
+* [Redstone Component](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Component)
 
 ## 3. [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
 * [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
