@@ -12,7 +12,7 @@ The Requirement type of Item Requirement is : `"type": "custommachinery:item"` P
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 2 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 4 optional properties.
 
 ## Item (Mandatory for Output, Optional for Input)
 
@@ -41,6 +41,24 @@ Description : A double between 0.0 and 1.0 that define the chance of the item to
 Default : 1.0 (The item will always be consumed/produced)
 
 Example : `"chance": 0.7` The item will have 70% chance to be consumed/produced.
+
+## durability (Optional)
+
+Description : A boolean, if set to true the requirement will process the item durability instead of the item stack count. If the item requirement is input the durability will be consumed, if output it will be repaired. The amount of durability consumed/repaired is defined by the `amount` property. The item requirement can only repair items placed in an input slot since players can't normally place items in output slots.
+
+Default : false Use item stack count instead of item durability.
+
+Example : `"durability": true` Use durability instead of item stack count.
+
+## nbt (Optional)
+
+Description : A string that represent a nbt tag that will be required on the input item, or added to the output item. If the item requirement is in input mode it will search for items in input slots that have AT LEAST those nbt tag, if the item have more tag it's fine as long as it have all the tags specified in this property. The nbt tag must be defined the same way you use it in the /give command. 
+
+You can see the nbt tag of an item using `/data get entity @s SelectedItem` and then copy the part after `tag:` inside {}.
+
+Default : nothing (no nbt tags)
+
+Example : `"nbt": "{'test1': true, 'Amount': 10}"` The item requirement will search for items with nbt tag "test1" with value true and tag "Amount" with value 10.
 
 # Example
 
