@@ -64,17 +64,17 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 //Add a weather requirement
 .requireWeather(String weatherType, @Optional boolean onMachine)
 //Require an amount of entities in radius to process the recipe
-.requireEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean blacklist)
+.requireEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Require an amount of entity life points in radius to process the recipe
-.requireEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+.requireEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
 //Require an amount of entities and kill them on start
-.requireEntitiesKill(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+.requireEntitiesKill(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
 //Require an amount of entity life points and consume them on start
-.requireEntitiesConsumeHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+.requireEntitiesConsumeHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
 //Kill an amount of entities on finish
-.killEntities(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+.killEntities(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
 //Consume an amount of entity life points on finish
-.consumeEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+.consumeEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
 //Build the recipe and give it a name
 .build(String name);
 ```
