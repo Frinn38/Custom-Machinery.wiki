@@ -63,6 +63,18 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 .giveEffectEachTick(Effect effect, int time, int radius, @Optional int level, @Optional Entity[] whitelist)
 //Add a weather requirement
 .requireWeather(String weatherType, @Optional boolean onMachine)
+//Require an amount of entities in radius to process the recipe
+.requireEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean blacklist)
+//Require an amount of entity life points in radius to process the recipe
+.requireEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+//Require an amount of entities and kill them on start
+.requireEntitiesKill(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+//Require an amount of entity life points and consume them on start
+.requireEntitiesConsumeHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+//Kill an amount of entities on finish
+.killEntities(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
+//Consume an amount of entity life points on finish
+.consumeEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean blacklist)
 //Build the recipe and give it a name
 .build(String name);
 ```
