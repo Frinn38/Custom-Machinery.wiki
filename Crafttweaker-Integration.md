@@ -66,15 +66,15 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 //Require an amount of entities in radius to process the recipe
 .requireEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Require an amount of entity life points in radius to process the recipe
-.requireEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
+.requireEntitiesHealth(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Require an amount of entities and kill them on start
-.requireEntitiesKill(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
+.requireEntitiesKill(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Require an amount of entity life points and consume them on start
-.requireEntitiesConsumeHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
+.requireEntitiesConsumeHealth(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Kill an amount of entities on finish
-.killEntities(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
+.killEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Consume an amount of entity life points on finish
-.consumeEntitiesHealth(int amount, int radius, @Optional Etity[] filter, @Optional boolean whitelist)
+.consumeEntitiesHealth(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Build the recipe and give it a name
 .build(String name);
 ```
