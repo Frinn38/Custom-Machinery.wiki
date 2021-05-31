@@ -20,13 +20,21 @@ Default : 64
 
 Example : `"capacity": 4` Any item that will be put in the slot will have a maximum stack size of 4 items (or less if the item max stack size is less #toolsandarmors).
 
-### Filter (Optional)
+### filter (Optional)
 
-Description : A list of items that the slot can accept. The items mus be referenced by their registry name like minecraft:diamond or minecraft:stone.
+Description : A blacklist of items that the slot can't accept. The items mus be referenced by their registry name like minecraft:diamond or minecraft:stone.
 
-Default : No filter, so all items are accepted by the slot.
+Default : Empty, so all items are accepted by the slot.
 
-Example : `"filter": ["minecraft:diamond"]` The slot will only accept Minecraft vanilla diamond item.
+Example : `"filter": ["minecraft:diamond"]` The slot will accept all items but Minecraft vanilla diamond item.
+
+### whitelist (Optional)
+
+Description : A boolean, if true the filter property will act as a whitelist instead of a blacklist, meaning that the slot will only accept items specified in the filter property.
+
+Default : false The filter property is a blacklist.
+
+Example : `"whitelist": true` The filter property is a whitelist.
 
 ### Mode (Optional)
 
@@ -56,6 +64,7 @@ A Fuel slot that will accept only coal and charcoal (for a furnace for example)
     "type": "custommachinery:item",
     "id": "fuel",
     "filter": ["minecraft:coal", "minecraft:charcoal"],
+    "whitelist": true,
     "mode": "input",
     "fuel": true
 }
