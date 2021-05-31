@@ -38,13 +38,21 @@ Default : The capacity of the tank.
 
 Example : `"maxOutput": 1000` The machine can give 1000mB/tick.
 
-### Filter (Optional)
+### filter (Optional)
 
-Description : A list of fluids that the tank can accept. The fluids mus be referenced by their registry name like `minecraft:water` or `minecraft:lava`.
+Description : A blacklist of fluids that the tank can't accept. The fluids must be referenced by their registry name like `minecraft:water` or `minecraft:lava`. By default the blacklist is empty so all fluids are accepted.
 
 Default : No filter, so all fluids are accepted by the tank.
 
-Example : `"filter": ["minecraft:water"]` The tank will only accept Minecraft vanilla water.
+Example : `"filter": ["minecraft:water"]` The tank will accept all fluids but vanilla water.
+
+### whitelist (Optional)
+
+Description : A boolean, if true the filter property will act as a whitelist instead of a blacklist, meaning that only fluids specified in the whitelist will be accepted by the fluid component.
+
+Default : false The filter property is a blacklist.
+
+Example : `"whitelist": true` The filter property is a whitelist.
 
 ### Mode (Optional)
 
