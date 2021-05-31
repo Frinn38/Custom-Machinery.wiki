@@ -75,7 +75,8 @@ An example of Fluid Component that can store 10000mB of lava only, send 1000mB/t
     "id": "lavatank",
     "maxInput": 666,
     "maxOutput": 1000,
-    "filter": ["minecraft:lava"]
+    "filter": ["minecraft:lava"],
+    "whitelist": true
 }
 ```
 
