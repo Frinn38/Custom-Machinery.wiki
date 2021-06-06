@@ -38,5 +38,6 @@
 * [Weather Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Weather-Requirement)
 * [Redstone Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Requirement)
 * [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement)
+* [Light Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Light-Requirement)
 
 ## [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
