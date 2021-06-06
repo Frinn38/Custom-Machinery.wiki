@@ -1,0 +1,71 @@
+Block Requirement is used to check/place/replace/break/destroy some blocks nearby the machine.
+
+This requirement is available in both `input` and `output` modes.
+
+The Requirement type of Block Requirement is : `"type": "custommachinery:block"` Put this in the requirement json to define a Block Requirement.
+
+# Properties
+
+Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 2 optional properties.
+
+## action (Mandatory)
+
+Description : Define what will the requirement do. Available actions are:
+* `check` Will only check for the block specified in the `block` property.
+* `place` Will place the block specified in the `block` property.
+* `replace_break` Will break any block and replace it with the block specified in the `block` property.
+* `replace_destroy` Will destroy any block and replace it with the block specified in the `block` property.
+* `break` Will break the block specified in the `block` property.
+* `destroy` Will destroy the block specified in the `block` property.
+
+`check` will check for the required block each tick of the recipe and stop the processing if it can't find the blocks.
+
+`place`, `replace_break`, `replace_destroy`, `break`, `destroy` will do their actions on start of the processing if the `mode` property is "input" or on end of the processing if "output".
+
+Difference between `break` and `destroy` is that break drop loots and destroy doesn't.
+
+Example : `"action": "place"`
+
+## pos (Mandatory)
+
+Description : A box where the requirement is allowed to check/place/replace/break/destroy blocks. The box is specified with an array of 6 integers that define each faces position: `[left, bottom, front, right, up, back]`. The box is centered on the machine position, meaning that `[0, 0, 0, 0, 0, 0]` represent the machine block and `[-1, -1, -1, 1, 1, 1]` represent a 3x3 cube with the center block being the machine.
+
+Example : `"pos": [-1, 0, 1, 1, 0, 3]` The box is a 3x3x1 square behind the machine.
+
+## block (Mandatory)
+
+Description : A block id in the format `namespace:id` ex: `minecraft:furnace`. Some additional blockstate properties can be specified in the format `namespace:id#property1=value,property2=value` ex: `minecraft:furnace#lit=true`, that way the requirement will only care about vanilla furnaces that are lit, and exclude all other.
+
+Example : `"block": "minecraft:furnace#lit=true,facing=north` The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
+
+## amount (Optional)
+
+Description : The amount of blocks to check/place/replace/break/destroy. All blocks must be in the box defined in the `pos` property and match the block defined in the `block` property.
+
+Default : 1 - Check/place/replace/break/destroy only 1 block.
+
+Example : `"amount": 9` Check/place/replace/break/destroy 9 blocks, if that amount is not respected the processing will not start.
+
+## comparator (Optional)
+
+Description : A [Comparator](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode) used only for the `check` action, the recipe will be processed only if `found_blocks_amount [comparator] specified_amount`. Where specified_amount is defined in the `amount` property.
+
+Default : ">=" The recipe will be processed only if `found_blocks_amount >= specified_amount`.
+
+Example : `"comparator": "=="` The recipe will be processed only if `found_blocks_amount == specified_amount`.
+
+Note : With the place/replace_break/replace_destroy/break/destroy actions this property have no effect, the found_blocks_amount MUST be greater or equals to the specified_amount or the recipe will not be processed.
+
+# Example
+
+A Block Requirement that will make the recipe destroy 1 block of full grown wheat in a 5x5x1 area behind the machine (making a harvester): 
+
+```json
+{
+    "type": "custommachinery:block",
+    "mode": "output",
+    "action": "destroy",
+    "pos": [-2, 0, 1, 2, 0, 5],
+    "block": "minecraft:wheat#age=7"
+}
+```
