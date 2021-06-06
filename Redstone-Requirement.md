@@ -16,13 +16,7 @@ Example : `"power": 1`
 
 ## comparator (Optional)
 
-Description : A comparator mode, that define how the specified value in the `power` property will be compared to the machine received redstone signal. Availabe comparators modes are : 
-
-* `>>` Strictly greater
-* `>=` Greater or equals
-* `==` Strictly equals
-* `<=` Lesser or equals
-* `<<` Strictly lesser
+Description : A comparator mode, that define how the specified value in the `power` property will be compared to the machine received redstone signal.
 
 Default : ">=" The recipe will start only if the machine received redstone signal is greater or equals to the power specified in the `power` property.
 
