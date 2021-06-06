@@ -16,7 +16,7 @@ Example : `"light": 8` Require a light level of 8.
 
 ## comparator (Optional)
 
-Description : A comparator used to test the current machine light level with the required light level specified in the `light` property. The recipe will start only if: `machine_light_level [comparator] required_light_level`.
+Description : A [Comparator](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode) used to test the current machine light level with the required light level specified in the `light` property. The recipe will start only if: `machine_light_level [comparator] required_light_level`.
 
 Default : `">="`
 
