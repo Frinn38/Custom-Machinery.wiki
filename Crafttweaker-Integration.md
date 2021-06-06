@@ -75,6 +75,32 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 .killEntities(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
 //Consume an amount of entity life points on finish
 .consumeEntitiesHealth(int amount, int radius, @Optional Entity[] filter, @Optional boolean whitelist)
+//Require a specific sky light level
+.requireSkyLight(int level, @Optional String comparator)
+//Require a specific block light level
+.requireBlockLight(int level, @Optional String comparator)
+//Check for a specific block in a box
+.requireBlock(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount, @Optional String comparator)
+//Place some blocks when the recipe start (replace air block by the specified block)
+.placeBlockOnStart(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Replace some blocks when the recipe start (break any block and replace it by the specified block)
+.breakAndPlaceBlockOnStart(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Replace some blocks when the recipe start (destroy any block and replace it by the specified block)
+.destroyAndPlaceBlockOnStart(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Place some blocks when the recipe end (replace air block by the specified block)
+.placeBlockOnEnd(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Replace some blocks when the recipe end (break any block and replace it by the specified block)
+.breakAndPlaceBlockOnEnd(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Replace some blocks when the recipe end (destroy any block and replace it by the specified block)
+.destroyAndPlaceBlockOnEnd(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Break some block when the recipe start (and drop it)
+.breakBlockOnStart(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Destroy some block when the recipe start (destroy the drops)
+.destroyBlockOnStart(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Break some block when the recipe end (and drop it)
+.breakBlockOnEnd(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
+//Destroy some block when the recipe end (destroy the drops)
+.destroyBlockOnEnd(Block block, int left, int bottom, int front, int right, int top, int back, @Optional int amount)
 //Build the recipe and give it a name
 .build(String name);
 ```
