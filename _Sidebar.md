@@ -39,5 +39,6 @@
 * [Redstone Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Requirement)
 * [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement)
 * [Light Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Light-Requirement)
+* [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement)
 
 ## [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
