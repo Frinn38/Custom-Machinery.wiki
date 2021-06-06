@@ -109,6 +109,7 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 
 * All parameters with `@Optional` in front of it can be omitted, the default value will be used instead.
 * Item is specified with: `<item:namespace:item_id>` ex: `<item:minecraft:diamond>`
+* Block is specified with: `<block:namespace:block_id>` ex: `<block:minecraft:stone>`
 * Fluid is specified with: `<fluid:namespace:fluid_id>` ex: `<fluid:minecraft:lava>`
 * Tag<Type> is specified with: `<tag:type:namespace:tag_id>` ex: `<tag:item:forge:ingots/copper>`
 * Biome is specified with: `<biome:namespace:biome_id>` ex: `<biome:minecraft:desert>`
