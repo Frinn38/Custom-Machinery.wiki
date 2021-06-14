@@ -42,3 +42,5 @@
 * [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement)
 
 ## [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
+
+# [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
