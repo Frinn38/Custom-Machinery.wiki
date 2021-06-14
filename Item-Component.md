@@ -44,15 +44,18 @@ Default : both
 
 Example : `"mode": "input"` Set the slot as an input slot.
 
-### Fuel (Optional)
+### variant (Optional)
 
-Description : Define this slot as a Fuel slot, like the furnace one a fuel slot will consume any item with a burn time that are placed in, one at the time and only when the machine is running. When a fuel item is consumed it's burntime will be added to the machine and decrease each tick. You can see the Machine burntime with a Fuel Gui Element. A fuel slot will only accept fuel items to be put in, you can still use the slot `filter` property if you want the slot to accept only some fuel items.
+Description : Item components can have differents behaviours, a basic item slot, a furnace fuel slot, an upgrade slot... These behaviours are defined in this `variant` property. Addons can adds their own variants but the current existing variants are :
+* `default` : A basic item slot
+* `fuel` : A furnace fuel slot, it allows only items with a burn time and will consume them to power the machine.
+* `upgrade` : An upgrade slot, it allows only item defined as custom machine upgrade.
 
-Default : false
+Default : `default`
 
-Example : `"fuel": true` This slot will be a Fuel Slot.
+Example : `"variant": "fuel"` This slot will be a Fuel Slot.
 
-Note : A fuel slot mode can be Input or Output but if set to output the only way to put a fuel item in the slot will be trough a recipe output so it's advised to leave it as input slot.
+Note : A fuel/upgrade slot mode can be Input or Output but if set to output the only way to put an item in the slot will be trough a recipe output so it's advised to leave it as input slot.
 
 
 ## Example
@@ -66,6 +69,6 @@ A Fuel slot that will accept only coal and charcoal (for a furnace for example)
     "filter": ["minecraft:coal", "minecraft:charcoal"],
     "whitelist": true,
     "mode": "input",
-    "fuel": true
+    "variant": "fuel"
 }
 ```
