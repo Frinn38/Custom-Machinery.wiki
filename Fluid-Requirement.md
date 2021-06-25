@@ -12,7 +12,7 @@ The Requirement type of Fluid Requirement is : `"type": "custommachinery:fluid"`
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Fluid Requirement also have 2 other mandatory properties and 2 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Fluid Requirement also have 2 other mandatory properties and 3 optional properties.
 
 ## Fluid (Mandatory)
 
@@ -39,6 +39,14 @@ Description : A double between 0.0 and 1.0 that define the chance of the fluid t
 Default : 1.0 (The fluid will always be consumed/produced)
 
 Example : `"chance": 0.7` The fluid will have 70% chance to be consumed/produced.
+
+## tank (Optional)
+
+Description : The tank id of a tank you want to force the player to put the fluid in. The tank id **must be exactly the same** as the one specified in the [Fluid Component ID property](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component#id-mandatory) or it will not work. If the requirement mode is "output" the produced fluid will be put in the specified tank.
+
+Default : empty (The fluid can be put in any tank).
+
+Example : `"tank": "input1"` The fluid will be input/output only in the tank with id input1.
 
 # Example
 
