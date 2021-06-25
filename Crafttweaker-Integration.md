@@ -115,7 +115,7 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 
 * All parameters with `@Optional` in front of it can be omitted, the default value will be used instead.
 * If a method have several @Optional parameters and you want to specify one, all before that one must also be specified.  
-(Example : `.requireItem(<minecraft:diamond>, 5, "input1")` is invalid because the `java@Optional double chance` parameter must also be specified.
+(Example : `.requireItem(<minecraft:diamond>, 5, "input1")` is invalid because the `@Optional double chance` parameter must also be specified.
 * Item is specified with: `<item:namespace:item_id>` ex: `<item:minecraft:diamond>`
 * Block is specified with: `<block:namespace:block_id>` ex: `<block:minecraft:stone>`
 * Fluid is specified with: `<fluid:namespace:fluid_id>` ex: `<fluid:minecraft:lava>`
