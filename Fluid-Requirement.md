@@ -46,7 +46,7 @@ Description : The tank id of a tank you want to force the player to put the flui
 
 Default : empty (The fluid can be put in any tank).
 
-Example : `"tank": "input1"` The fluid will be input/output only in the tank with id input1.
+Example : `"tank": "input1"` The fluid will be input/output only in the tank with id `input1`.
 
 # Example
 
