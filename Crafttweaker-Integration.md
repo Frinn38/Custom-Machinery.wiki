@@ -28,11 +28,17 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 //Add Fluid per tick output
 .produceFluidPerTick(Fluid fluid, int amount, @Optional double chance)
 //Add Item input
-.requireItem(Item item, int amount, @Optional double chance)
+.requireItem(Item item, int amount, @Optional double chance, @Optional String slotID)
 //Add Item tag input
-.requireItem(Tag<Item> tag, int amount, @Optional double chance)
+.requireItem(Tag<Item> tag, int amount, @Optional double chance, @Optional String slotID)
 //Add Item output
-.produceItem(Item item, int amount, @Optional double chance)
+.produceItem(Item item, int amount, @Optional double chance, Optional String slotID)
+//Consume Item durability
+.damageItem(Item item, int amount, @Optional double chance, @Optional String slotID)
+//Consume Item durability (using tag)
+.damageItem(Tag<Item> tag, int amount, @Optional double chance, @Optional String slotID)
+//Repair item durability
+.repairItem(Item item, int amount, @Optional double chance, @Optional String slotID)
 //Add multiples Time Requirements (https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement)
 .requireTimes(String[] times)
 //Add a single Time Requirement (https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement)
@@ -108,6 +114,8 @@ mods.custommachinery.CMRecipeBuilder.create(String machineID, int time)
 ## Zenscript syntax
 
 * All parameters with `@Optional` in front of it can be omitted, the default value will be used instead.
+* If a method have several @Optional parameters and you want to specify one, all before that one must also be specified.  
+(Example : `.requireItem(<minecraft:diamond>, 5, "input1")` is invalid because the `java@Optional double chance parameter` must also be specified.
 * Item is specified with: `<item:namespace:item_id>` ex: `<item:minecraft:diamond>`
 * Block is specified with: `<block:namespace:block_id>` ex: `<block:minecraft:stone>`
 * Fluid is specified with: `<fluid:namespace:fluid_id>` ex: `<fluid:minecraft:lava>`
