@@ -40,6 +40,14 @@ Default : 1.0 (The fluid will always be consumed/produced)
 
 Example : `"chance": 0.7` The fluid will have 70% chance to be consumed/produced.
 
+## tank (Optional)
+
+Description : The tank id of a tank you want to force the player to put the fluid in. The tank id **must be exactly the same** as the one specified in the [Fluid Component ID property](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component#id-mandatory) or it will not work. If the requirement mode is "output" the produced fluid will be put in the specified tank.
+
+Default : empty (The fluid can be put in any tank).
+
+Example : `"tank": "input1"` The fluid will be input/output only in the tank with id input1.
+
 # Example
 
 A Fluid Requirement that will make the Custom Machine Recipe produce 20mB of lava per tick with 20% chance : 
