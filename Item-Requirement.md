@@ -66,7 +66,7 @@ Description : The slot id of a slot you want to force the player to put the item
 
 Default : empty (The item can be put in any slot).
 
-Example : `"slot": "input1"` The item will be input/output only in the slot with id `input1`
+Example : `"slot": "input1"` The item will be input/output only in the slot with id `input1`.
 
 # Example
 
