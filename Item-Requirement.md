@@ -12,7 +12,7 @@ The Requirement type of Item Requirement is : `"type": "custommachinery:item"` P
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 4 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 5 optional properties.
 
 ## Item (Mandatory for Output, Optional for Input)
 
@@ -59,6 +59,14 @@ You can see the nbt tag of an item using `/data get entity @s SelectedItem` and 
 Default : nothing (no nbt tags)
 
 Example : `"nbt": "{'test1': true, 'Amount': 10}"` The item requirement will search for items with nbt tag "test1" with value true and tag "Amount" with value 10.
+
+## slot (Optional)
+
+Description : The slot id of a slot you want to force the player to put the item in. The slot id **must be exactly the same** as the one specified in the [Item Component ID property](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component#id-mandatory) or it will not work. If the requirement mode is "output" the produced item will be put in the specified slot.
+
+Default : empty (The item can be put in any slot).
+
+Example : `"slot": "input1"` The item will be input/output only in the slot with id `input1`
 
 # Example
 
