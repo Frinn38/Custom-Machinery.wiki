@@ -12,7 +12,7 @@ The Requirement type of Fluid Per Tick Requirement is : `"type": "custommachiner
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Fluid Per Tick Requirement also have 2 other mandatory properties and 2 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Fluid Per Tick Requirement also have 2 other mandatory properties and 3 optional properties.
 
 ## Fluid (Mandatory)
 
