@@ -26,6 +26,7 @@
 
 # [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
 * [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement)
+* [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement)
 * [Fluid Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Requirement)
 * [Fluid Per Tick Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Per-Tick-Requirement)
 * [Energy Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Requirement)
