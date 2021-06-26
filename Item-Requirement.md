@@ -12,7 +12,7 @@ The Requirement type of Item Requirement is : `"type": "custommachinery:item"` P
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 5 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Item Requirement also have 2 other mandatory properties and 4 optional properties.
 
 ## Item (Mandatory for Output, Optional for Input)
 
