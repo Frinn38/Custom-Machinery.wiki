@@ -42,14 +42,6 @@ Default : 1.0 (The item will always be consumed/produced)
 
 Example : `"chance": 0.7` The item will have 70% chance to be consumed/produced.
 
-## durability (Optional)
-
-Description : A boolean, if set to true the requirement will process the item durability instead of the item stack count. If the item requirement is input the durability will be consumed, if output it will be repaired. The amount of durability consumed/repaired is defined by the `amount` property. The item requirement can only repair items placed in an input slot since players can't normally place items in output slots.
-
-Default : false Use item stack count instead of item durability.
-
-Example : `"durability": true` Use durability instead of item stack count.
-
 ## nbt (Optional)
 
 Description : A string that represent a nbt tag that will be required on the input item, or added to the output item. If the item requirement is in input mode it will search for items in input slots that have AT LEAST those nbt tag, if the item have more tag it's fine as long as it have all the tags specified in this property. The nbt tag must be defined the same way you use it in the /give command. 
