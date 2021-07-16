@@ -1,0 +1,49 @@
+Structure Requirement is used to make the recipe need a structure around the machine to be processed.
+
+The structure can be any size but blocks in unloaded chunks will not be found and the recipe will not start.
+
+The Requirement type of Structure Requirement is : `"type": "custommachinery:structure"` Put this in the requirement json to define a Structure Requirement.
+
+# Properties
+
+Beside the `type` mandatory property the Structure Requirement have 2 other mandatory properties.
+
+## pattern (Mandatory)
+
+Description : A list of list of string. Each character of the String represent a block, each String in the List represent a row, and each List of String in the list represent a floor of the structure.  
+**The pattern must have exactly one 'm' character, representing the machine position.**
+
+Example : `"pattern": [[aaa], [ama], [aaa]]` A 3x1x3 structure of the same block, centered around the machine block.
+
+## keys (Mandatory)
+
+Description : A map of type : `"character": "block"`. The character key must be unique and can't be 'm' (reserved for the machine block).  
+The block is described the same way as in the "/setblock" command : `namespace:id[property1=value,property2=value...]{tag1:value,tag2:value...}`  
+The [properties] and {tag} are optional.
+
+Example : `"keys": {"a": "minecraft:stone"}`
+
+## Example
+
+How to define a Structure Requirement: 
+
+```json
+{
+    "type": "custommachinery:structure",
+    "pattern": [
+        [
+            "sssss",
+            "s   s",
+            "s   s",
+            "s   s",
+            "sssss",
+            "  m  "
+        ]
+    ],
+    "keys": {
+        "s": "minecraft:stone"
+    }
+}
+```
+
+Result : ![structure_requirement](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/structure_requirement.png)
