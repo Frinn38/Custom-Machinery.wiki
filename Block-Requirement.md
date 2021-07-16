@@ -34,9 +34,12 @@ Example : `"pos": [-1, 0, 1, 1, 0, 3]` The box is a 3x3x1 square behind the mach
 
 ## block (Mandatory)
 
-Description : A block id in the format `namespace:id` ex: `minecraft:furnace`. Some additional blockstate properties can be specified in the format `namespace:id#property1=value,property2=value` ex: `minecraft:furnace#lit=true`, that way the requirement will only care about vanilla furnaces that are lit, and exclude all other.
+Description : A block id in the format `namespace:id` ex: `minecraft:furnace`.  
+Some additional blockstate properties can be specified in the format `namespace:id[property1=value,property2=value]` ex: `minecraft:furnace[lit=true]`, that way the requirement will only care about vanilla furnaces that are lit, and exclude all other.  
+Some NBT tag can also be specified within `{tag1:value,tag2:value}`.  
+If you're not sure about the syntax, check the vanilla "/setblock" command. It use the same syntax and have autocompletion.
 
-Example : `"block": "minecraft:furnace#lit=true,facing=north` The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
+Example : `"block": "minecraft:furnace[lit=true,facing=north]` The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
 
 ## amount (Optional)
 
@@ -66,6 +69,6 @@ A Block Requirement that will make the recipe destroy 1 block of full grown whea
     "mode": "output",
     "action": "destroy",
     "pos": [-2, 0, 1, 2, 0, 5],
-    "block": "minecraft:wheat#age=7"
+    "block": "minecraft:wheat[age=7]"
 }
 ```
