@@ -10,7 +10,11 @@ Beside the `type` mandatory property the Structure Requirement have 2 other mand
 
 ## pattern (Mandatory)
 
-Description : A list of list of string. Each character of the String represent a block, each String in the List represent a row, and each List of String in the list represent a floor of the structure.  
+Description : A list of list of string.  
+Each character of the String represent a block, starting from the left and going to the right.  
+Each String in the List represent a row, starting from the back and going to the front.  
+Each List of String in the list represent a floor, starting from the bottom and going to the top.  
+**All String must have the same number of characters, and each floot must have the same number of String**  
 **The pattern must have exactly one 'm' character, representing the machine position.**
 
 Example : `"pattern": [[aaa], [ama], [aaa]]` A 3x1x3 structure of the same block, centered around the machine block.
