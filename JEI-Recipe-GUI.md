@@ -23,4 +23,4 @@ The syntax and elements are exactly the same as in the `"gui"` property :
 ]
 ```
 
-**NOTE** : As soon as you use the `"jei"` property in the machine json, all elements defined in the `"gui"` property will not be used by the jei recipe gui. You have to copy the elements you want to keep. The machine gui itself will not change if you use this property.
+**NOTE** : As soon as you use the `"jei"` property in the machine json, all elements defined in the `"gui"` property will not be used by the jei recipe gui. You have to copy the elements you want to keep. The machine gui itself will not change if you use this property, only the jei one will be affected.
