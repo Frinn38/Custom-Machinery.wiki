@@ -6,7 +6,17 @@ This requirement will only check if the machine is burning fuel. The check occur
 
 The Requirement type of Fuel Requirement is : `"type": "custommachinery:fuel"` Put this in the requirement json to define a Fuel Requirement.
 
-No other properties are required.
+The fuel requirement only have 1 optional property.
+
+# Properties
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 ## Example
 
