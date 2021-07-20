@@ -8,7 +8,7 @@ The Requirement type of Effect Requirement is : `"type": "custommachinery:effect
 
 # Properties
 
-Beside the `type` mandatory property the Effect Requirement have 3 other mandatory properties and 3 optional properties.
+Beside the `type` mandatory property the Effect Requirement have 3 other mandatory properties and 4 optional properties.
 
 ## Effect (Mandatory)
 
@@ -51,6 +51,14 @@ Description : A boolean, if true the effect will only be applied at the end of t
 Default : false
 
 Example : `"finish": true`
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
