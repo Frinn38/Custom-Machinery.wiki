@@ -6,7 +6,7 @@ The Requirement type of Redstone Requirement is : `"type": "custommachinery:reds
 
 # Properties
 
-Beside the "type" mandatory property the Redstone Requirement only have 1 other mandatory property and 1 optional property.
+Beside the "type" mandatory property the Redstone Requirement only have 1 other mandatory property and 2 optional property.
 
 ## power (Mandatory)
 
@@ -21,6 +21,14 @@ Description : A [Comparator](https://github.com/Frinn38/Custom-Machinery/wiki/Co
 Default : ">=" The recipe will start only if the machine received redstone signal is greater or equals to the power specified in the `power` property.
 
 Example : `"comparator": "=="` The recipe will only start if the machine received redstone signal is equals to the power specified in the `power` property.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
