@@ -6,7 +6,7 @@ The Requirement type of Light Requirement is : `"type": "custommachinery:light"`
 
 # Properties
 
-Beside the "type"mandatory property the Light Requirement have 1 other mandatory property and 2 optional property.
+Beside the "type"mandatory property the Light Requirement have 1 other mandatory property and 3 optional property.
 
 ## light (Mandatory)
 
@@ -29,6 +29,14 @@ Description : A boolean, if true the requirement will check the sky light level,
 Default : false - Check the block light level.
 
 Example : `"sky": true` The machine will check the sky light level.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
