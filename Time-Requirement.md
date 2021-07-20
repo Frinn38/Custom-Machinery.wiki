@@ -33,13 +33,21 @@ The Requirement type of Time Requirement is : "type": "custommachinery:time" Put
 
 ## Properties
 
-Beside the "type" mandatory property the Time Requirement only have 1 other mandatory property.
+Beside the "type" mandatory property the Time Requirement only have 1 other mandatory property and 1 optional property.
 
 ### Times (Mandatory)
 
 Description : An array of Time Comparators. Each comparators will be compared to the actual dimension daytime and if all are mached, the recipe will start.
 
 Example : `"times": [">=12000", "<<18000"]` The recipe will only start if the dimension daytime the machine is in is between 12000 and 17999 ticks included.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 ## Example
 
