@@ -6,7 +6,7 @@ The Requirement type of Structure Requirement is : `"type": "custommachinery:str
 
 # Properties
 
-Beside the `type` mandatory property the Structure Requirement have 2 other mandatory properties.
+Beside the `type` mandatory property the Structure Requirement have 2 other mandatory properties and 1 optional property.
 
 ## pattern (Mandatory)
 
@@ -26,6 +26,14 @@ The block is described the same way as in the "/setblock" command : `namespace:i
 The [properties] and {tag} are optional.
 
 Example : `"keys": {"a": "minecraft:stone"}`
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 ## Example
 
