@@ -24,6 +24,8 @@
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
 * [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
 
+## 4. [JEI Recipe GUI](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
+
 # [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
 * [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement)
 * [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement)
