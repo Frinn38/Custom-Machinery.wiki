@@ -6,7 +6,7 @@ The Requirement type of Position Requirement is : "type": "custommachinery:posit
 
 ## Properties
 
-Beside the "type" mandatory property the Position Requirement have 5 optional properties.
+Beside the "type" mandatory property the Position Requirement have 6 optional properties.
 
 ### Dimensions (Optional)
 
@@ -59,6 +59,14 @@ All the Positions Coparators must be match for the position to be validated.
 Default : Empty, so any positions are allowed.
 
 Example : `"positions": ["x<<0", "z<<0"]` The recipe will run only if the machine is in negative coordinates in both X and Z axis.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 ## Example
 
