@@ -8,7 +8,7 @@ The Requirement type of Command Requirement is : `"type": "custommachinery:comma
 
 # Properties
 
-Beside the `type` mandatory property the Command Requirement have 2 other mandatory properties and 3 optional properties.
+Beside the `type` mandatory property the Command Requirement have 2 other mandatory properties and 4 optional properties.
 
 ## Command (Mandatory)
 
@@ -49,6 +49,14 @@ Description : A double between 0.0 and 1.0 that define the chance of the command
 Default : 1.0 (The command will always be run)
 
 Example : `"chance": 0.7` The command will have 70% chance to be run.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
