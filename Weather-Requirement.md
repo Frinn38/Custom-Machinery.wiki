@@ -19,7 +19,7 @@ The Requirement type of Weather Requirement is : `"type": "custommachinery:weath
 
 # Properties
 
-Beside the "type" mandatory property the Weather Requirement only have 1 other mandatory property and 1 optional property.
+Beside the "type" mandatory property the Weather Requirement only have 1 other mandatory property and 2 optional property.
 
 ## Weather (Mandatory)
 
@@ -34,6 +34,14 @@ Description : A boolean that define if the weather must "touch" the machine. If 
 Default : true
 
 Example : `"onmachine": false`
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
