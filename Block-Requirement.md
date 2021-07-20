@@ -6,7 +6,7 @@ The Requirement type of Block Requirement is : `"type": "custommachinery:block"`
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 2 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 3 optional properties.
 
 ## action (Mandatory)
 
@@ -58,6 +58,18 @@ Default : ">=" The recipe will be processed only if `found_blocks_amount >= spec
 Example : `"comparator": "=="` The recipe will be processed only if `found_blocks_amount == specified_amount`.
 
 Note : With the place/replace_break/replace_destroy/break/destroy actions this property have no effect, the found_blocks_amount MUST be greater or equals to the specified_amount or the recipe will not be processed.
+
+## delay (Optional)
+
+Description : A double value, between 0.0 and 1.0 that represents at which time of the recipe the requirement action must be executed.  
+A delay of 0.5 represent half of the recipe, 0.25 a quarter etc...
+
+Default : 0 (The requirement action will be executed on start if mode is input or on end if mode is output)
+
+Example : `"delay": 0.33` The requirement action will be executed when the recipe progress time is at (approximatively) a third of the recipe total duration.
+
+Note : If delay is specified the requirement will be only executed at the specified delay, independantly of the mode property.  
+This property have no effect if the `action` is set to `check` as this action is executed each tick of the recipe.
 
 # Example
 
