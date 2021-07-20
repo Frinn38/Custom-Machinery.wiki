@@ -6,7 +6,7 @@ The Requirement type of Block Requirement is : `"type": "custommachinery:block"`
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 3 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 4 optional properties.
 
 ## action (Mandatory)
 
@@ -70,6 +70,14 @@ Example : `"delay": 0.33` The requirement action will be executed when the recip
 
 Note : If delay is specified the requirement will be only executed at the specified delay, independantly of the mode property.  
 This property have no effect if the `action` is set to `check` as this action is executed each tick of the recipe.
+
+## jei (Optional)
+
+Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+
+Default : true (The requirement will display)
+
+Example : `"jei": false` (The requirement will not display)
 
 # Example
 
