@@ -46,5 +46,7 @@
 * [Structure Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Structure-Requirement)
 
 ## [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
+* [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Recipes)
+* [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine-Upgrades)
 
 # [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
