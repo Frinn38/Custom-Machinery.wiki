@@ -16,17 +16,17 @@ You can also use subfolders like : `(your_datapack)/data/(namespace)/recipes/mac
 
 Just remember that all the recipe jsons should be under the recipes folder.
 
-## Recipe json properties
+# Recipe json properties
 
 The Recipe Json have 3 mandatory properties and an optional one.
 
-### Type (Mandatory)
+## Type (Mandatory)
 
 Description : The type of recipe, this is what will tell the game "This is a Custom Machine Recipe, load it with the Custom Machine Recipe loader instead of the vanilla loader.
 
 Value : `"type": "custommachinery:custom_machine"` **This must be in any Custom Machine Recipes or the recipe will not load !**
 
-### Machine (Mandatory)
+## machine (Mandatory)
 
 Description : The machine this recipe is for. You can set only one machine here so if you want the same recipe to work for differents machines you must write the recipe for each machine and change this property. **You must use here the Machine ID and not the machine name.**
 
@@ -36,7 +36,7 @@ Example : `"machine": "namespace:my_machine"` This recipe will be set for the ma
 
 Reminder : "namespace:my_machine" is the machine located in `(your_datapack)/data/namespace/machines/my_machine.json`
 
-### Time (Mandatory)
+## time (Mandatory)
 
 Description : An integer that define the duration of the recipe **in Ticks**.
 
@@ -44,7 +44,7 @@ Example : `"time": 200` The recipe will takes 10 seconds to be completed since t
 
 Note : Increasing the recipe time will increase any per-ticks input costs and outputs.
 
-### Requirements (Optional but the recipe will be useless without it)
+## requirements (Optional but the recipe will be useless without it)
 
 Description : An array of Requirements. Requirements are basically the inputs and outputs of a recipe (like items/fluids/energy). See the wiki page of each requirements for more informations. You can add as much requirements as you want.
 
@@ -67,9 +67,30 @@ Example :
 ]
 ```
 
-### Priority (Optional)
+## jei (Optional)
 
-Description : An integer between -32768 and 32767 that define which recipe will be used by the machine if several recipes pass all requirement checks. The recipe with the highest priority will be used. If several recipes pass the requirement checks and have the same priority the first loaded recipe will be used, this depends of the datapack order and can be a bit random so if you want to be sure of which recipe will be used first you must use the priority property.
+Description : An array of Requirements. The requirements are specified exactly as in the `requirements` property above. Requirements specified here will not be processed by the machine, they will just display in the jei recipe.
+
+Default : empty
+
+Example : 
+
+```json
+"requirements": [
+    {
+        "type": "requirement1",
+        "mode": "input"
+    },
+    {
+        "type": "requirement2",
+        "mode": "output"
+    }
+]
+```
+
+## Priority (Optional)
+
+Description : An integer between -2147483648 and 2147483647 that define which recipe will be used by the machine if several recipes pass all requirement checks. The recipe with the highest priority will be used. If several recipes pass the requirement checks and have the same priority the first loaded recipe will be used, this depends of the datapack order and can be a bit random so if you want to be sure of which recipe will be used first you must use the priority property.
 
 Default : 0
 
