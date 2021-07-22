@@ -11,6 +11,14 @@ If you're not familiar about custom machine upgrades see [the wiki page](https:/
 mods.custommachinery.CMUpgradeBuilder.create(Item item, @Optional(64) int maxAmount)
 //Add a machine that will accept this upgrade, the machine ID must be "namespace:id" like "custommachinery:my_machine" if the json is located in (my_datapack)/data/custommachinery/machines/my_machine.json
 .machine(String machineID)
+//Add a modifier with mode input and operation addition
+.addInput(CTRequirementType type, double value, @Optional("") String target, @Optional(1.0) double chance)
+//Add a modifier with mode input and operation multiplication
+.mulInput(CTRequirementType type, double value, @Optional("") String target, @Optional(1.0) double chance)
+//Add a modifier with mode output and operation addition
+.addOutput(CTRequirementType type, double value, @Optional("") String target, @Optional(1.0) double chance)
+//Add a modifier with mode output and operation multiplication
+.mulOutput(CTRequirementType type, double value, @Optional("") String target, @Optional(1.0) double chance)
 //Finish (don't forget the semicolon ';')
 .build();
 ```
