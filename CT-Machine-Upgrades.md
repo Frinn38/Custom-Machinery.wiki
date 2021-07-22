@@ -22,3 +22,21 @@ mods.custommachinery.CMUpgradeBuilder.create(Item item, @Optional(64) int maxAmo
 //Finish (don't forget the semicolon ';')
 .build();
 ```
+
+## Zenscript syntax
+
+* All parameters with `@Optional(defaultValue)` in front of it can be omitted, the default value will be used instead.
+* If a method have several @Optional parameters and you want to specify one, all before that one must also be specified.  
+(Example : `.addInput(<requirementtype:custommachinery:speed>, 5, 0.5)` is invalid because the `@Optional("") double target` parameter must also be specified.
+* CTRequirementType is specified with: `<requirementtype:namespace:requirement_type_id>` ex: `<requirementtype:custommachinery:item>`
+
+## Examples
+
+A gold ingot put inside the Power Crusher will double it's energy comsumption but also speed it by 50%
+```java
+mods.custommachinery.CMUpgradeBuilder.create(<item:minecraft:gold_ingot>)
+.machine("custommachinery:power_crusher")
+.mulInput(<requirementtype:custommachinery:energy>, 2)
+.mulInput(<requirementtype:custommachinery:speed>, 1.5)
+.build();
+```
