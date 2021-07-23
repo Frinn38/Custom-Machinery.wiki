@@ -76,7 +76,7 @@ Default : empty
 Example : 
 
 ```json
-"requirements": [
+"jei": [
     {
         "type": "requirement1",
         "mode": "input"
