@@ -22,11 +22,11 @@ Example : `"capacity": 4` Any item that will be put in the slot will have a maxi
 
 ### filter (Optional)
 
-Description : A blacklist of items that the slot can't accept. The items mus be referenced by their registry name like minecraft:diamond or minecraft:stone.
+Description : A blacklist of items that the slot can't accept. The items mus be referenced by their registry name like `minecraft:diamond` or minecraft:stone. You can also use a tag here using the # prefix like `#minecraft:logs`
 
 Default : Empty, so all items are accepted by the slot.
 
-Example : `"filter": ["minecraft:diamond"]` The slot will accept all items but Minecraft vanilla diamond item.
+Example : `"filter": ["minecraft:diamond", "#minecraft:logs"]` The slot will accept all items but Minecraft vanilla diamond item and items in the `minecraft:logs` tag.
 
 ### whitelist (Optional)
 
