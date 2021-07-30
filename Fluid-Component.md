@@ -40,11 +40,12 @@ Example : `"maxOutput": 1000` The machine can give 1000mB/tick.
 
 ### filter (Optional)
 
-Description : A blacklist of fluids that the tank can't accept. The fluids must be referenced by their registry name like `minecraft:water` or `minecraft:lava`. By default the blacklist is empty so all fluids are accepted.
+Description : A blacklist of fluids that the tank can't accept. The fluids must be referenced by their registry name like `minecraft:water` or `minecraft:lava`. By default the blacklist is empty so all fluids are accepted.  
+You can also use tag here with the # prefix like `#minecraft:water`
 
 Default : No filter, so all fluids are accepted by the tank.
 
-Example : `"filter": ["minecraft:water"]` The tank will accept all fluids but vanilla water.
+Example : `"filter": ["#minecraft:water"]` The tank will accept all fluids that are not in the vanilla water tag.
 
 ### whitelist (Optional)
 
