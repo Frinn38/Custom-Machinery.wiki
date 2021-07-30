@@ -44,4 +44,4 @@ A basic Progress Bar Element using the default textures :
 
 Result : 
 
-![progress_bar_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/progress_bar_element.png)
+![progress_bar_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/progress_bar_element.png)
