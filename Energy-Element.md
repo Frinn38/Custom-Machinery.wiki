@@ -43,4 +43,4 @@ A typical Energy GUI Element :
 
 Result : 
 
-![energy_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/energy_element.png)
+![energy_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/energy_element.png)
