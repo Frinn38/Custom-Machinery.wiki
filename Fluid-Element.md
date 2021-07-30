@@ -42,6 +42,6 @@ A basic Fluid Element linked to a Fluid Component using the id "tank1" and using
 
 Result : 
 
-![fluid_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/fluid_element.png)
+![fluid_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/fluid_element.png)
 
 (Here the Fluid Component contains 4000mB of Water)
