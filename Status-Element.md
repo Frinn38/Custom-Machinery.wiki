@@ -56,6 +56,6 @@ A basic Status Element with the default textures :
 
 Result : 
 
-![status_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/status_element.png)
+![status_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/status_element.png)
 
 (Here the Custom Machine is IDLE if not obvious)
