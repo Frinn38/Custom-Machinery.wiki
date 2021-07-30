@@ -50,3 +50,5 @@
 * [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine-Upgrades)
 
 # [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
+
+# [Creating a recipe for your machine](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-a-recipe-for-your-machine)
