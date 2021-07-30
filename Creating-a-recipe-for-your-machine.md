@@ -42,4 +42,15 @@ craftingTable.addShaped("power_crusher", <item:custommachinery:custom_machine_it
 ]);
 ```
 
-KubeJS script: IDK
+KubeJS script: 
+```js
+onEvent('recipes', e => {
+    event.shaped(Item.of('custommachinery:custom_machine_item', {machine:"custommachinery:power_crusher"}), [
+        'DDD',
+        'D D',
+        'DDD'
+    ], {
+        'P': 'minecraft:diamond'
+    })
+})
+```
