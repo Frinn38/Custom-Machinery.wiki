@@ -47,4 +47,4 @@ A basic Text Element :
 
 Result : 
 
-![text_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/text_element.png)
+![text_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/text_element.png)
