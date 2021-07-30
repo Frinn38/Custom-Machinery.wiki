@@ -69,7 +69,9 @@ Example :
 
 ## jei (Optional)
 
-Description : An array of Requirements. The requirements are specified exactly as in the `requirements` property above. Requirements specified here will not be processed by the machine, they will just display in the jei recipe.
+Description : An array of Requirements. The requirements are specified exactly as in the `requirements` property above.  
+Requirements specified here will not be processed by the machine, they will just display in the jei recipe.  
+**The requirements specified here will override the requirements specified in the "requirements" property, so if this property is specified only its requirements will show in jei**.
 
 Default : empty
 
