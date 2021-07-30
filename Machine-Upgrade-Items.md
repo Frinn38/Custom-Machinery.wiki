@@ -10,15 +10,15 @@ The machine upgrade must be defined in a json file placed in a datapack, such as
 
 The path of the machine upgrade json file must be : `[datapack_name]/data/[namespace]/upgrades/my_upgrade.json` You can use whatever you want as [datapack_name], [namespace] and json file name but it MUST be under the `upgrades` folder. Subfolders are allowed.
 
-Inside the upgrade json file you have to define 3 properties to make the upgrade works.
+Inside the upgrade json file you have to define 3 properties to make the upgrade works and there is also 2 optional properties.
 
-## item (mandatory)
+## item (Mandatory)
 
 Description : The item you want to use as upgrade, you can define only one item per upgrade json file (but you can make as many file as you want). The item can be any vanilla or modded item.
 
 Example : `"item": "minecraft:diamond"` The upgrade will be a vanilla diamond.
 
-## machines (mandatory list)
+## machines (Mandatory list)
 
 Description : A list of custom machines where this upgrade is allowed.
 
@@ -26,7 +26,7 @@ Example : `"machines": ["custommachinery:magic_spawner", "custommachinery:power_
 
 Note : The [] are required, even if there is only 1 machine in the list.
 
-## modifiers (mandatory list)
+## modifiers (Mandatory list)
 
 Description : A list of requirements modifiers. These are used to define how the upgrade will influence the recipe processing.
 
@@ -43,6 +43,38 @@ Example :
 ]
 ```
 This modifier will half the energy input required to process the recipe. See more about requirement modifiers in the following section.
+
+## max (Optional)
+
+Description : **Not implemented yet**
+
+## tooltip (Optional)
+
+Description : The tooltop that will render when a player hover any machine upgrade item in a gui.  
+This is a json object with a mandatory `text` property which define the text to render and some formating properties.  
+The `text` property can be a lang key.
+
+Default : 
+```json
+{
+    "text": "custommachinery.upgrade.tooltip",
+    "color": "aqua"
+}
+```
+
+Example that show all the possible text formatting options: 
+```json
+"tooltip": {
+    "text": "Here goes some tooltip !",
+    "bold": true,
+    "italic": true,
+    "underlined": true,
+    "strikethrough": true,
+    "obfuscated": true,
+    "color": "#164561",
+    "font": "minecraft:default"
+}
+```
 
 # Requirement Modifier
 
