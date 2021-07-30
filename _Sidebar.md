@@ -26,6 +26,8 @@
 
 ## 4. [JEI Recipe GUI](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
 
+# [Creating a recipe for your machine](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-a-recipe-for-your-machine)
+
 # [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
 * [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement)
 * [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement)
@@ -50,5 +52,3 @@
 * [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine-Upgrades)
 
 # [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
-
-# [Creating a recipe for your machine](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-a-recipe-for-your-machine)
