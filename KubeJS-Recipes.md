@@ -148,3 +148,103 @@ You can now add various requirements by calling the methods below directly on th
 .dimensionWhitelist(["dimension1", "dimension2", "etc..."])
 ```
 </p></details>
+
+<details><summary>Fuel</summary><p>
+
+#### Use this method to add a [Fuel Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fuel-Requirement) to the recipe.
+
+```js
+.requireFuel()
+```
+</p></details>
+
+<details><summary>Command</summary><p>
+
+#### Use one of these methods to add a [Command Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Command-Requirement) to the recipe.
+
+* The `command` param must be a string starting by `/` which will be run as a command.
+* The `permissionLevel` param must be a positive integer. Default : `2`
+* The `log` param must be a boolean, if true the command will be logged in admin chat as a system command. Default : `false`
+
+```js
+.runCommandOnStart("command")
+.runCommandOnStart("command", permissionLevel)
+.runCommandOnStart("command", log)
+.runCommandOnStart("command", permissionLevel, log)
+
+.runCommandEachTick("command")
+.runCommandEachTick("command", permissionLevel)
+.runCommandEachTick("command", log)
+.runCommandEachTick("command", permissionLevel, log)
+
+.runCommandOnEnd("command")
+.runCommandOnEnd("command", permissionLevel)
+.runCommandOnEnd("command", log)
+.runCommandOnEnd("command", permissionLevel, log)
+```
+</p></details>
+
+<details><summary>Effect</summary><p>
+
+#### Use one of these methods to add an [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement) to the recipe.
+
+* The `effect` param must be a string defining a valid effect id. Example : `minecraft:regeneration`
+* The `time` and `radius` params must be a positive integer.
+* The `level` param must be a positive integer. Default : `1`
+* The `entity` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
+
+```js
+.giveEffectOnEnd("effect", time, radius)
+.giveEffectOnEnd("effect", time, radius, level)
+.giveEffectOnEnd("effect", time, radius, filter)
+.giveEffectOnEnd("effect", time, radius, level, filter)
+
+.giveEffectEachTick("effect", time, radius)
+.giveEffectEachTick("effect", time, radius, level)
+.giveEffectEachTick("effect", time, radius, filter)
+.giveEffectEachTick("effect", time, radius, level, filter)
+```
+</p></details>
+
+<details><summary>Weather</summary><p>
+
+#### Use one of these methods to add a [Weather Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Weather-Requirement) to the recipe.
+
+* The `weather` param must be a string defining the required weather. Valid values : `clear`, `rain`, `snow`, `thunder`
+
+```js
+.requireWeather("weather")
+
+.requireWeatherOnMachine("weather")
+```
+</p></details>
+
+<details><summary>Redstone</summary><p>
+
+#### Use one of these methods to add a [Redstone Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Requirement) to the recipe.
+
+* The `power` param must be a positive integer.
+* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
+
+```js
+.requireRedstone(power)
+
+.requireRedstone(power, "comparator")
+```
+</p></details>
+
+<details><summary>Light</summary><p>
+
+#### Use one of these methods to add a [Light Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Light-Requirement) to the recipe.
+
+* The `amount` param must be a positive integer between 0 and 15.
+* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
+
+```js
+.requireSkyLight(amount)
+.requireSkyLight(amount, "comparator")
+
+.requireBlockLight(amount)
+.requireBlockLight(amount, "comparator")
+```
+</p></details>
