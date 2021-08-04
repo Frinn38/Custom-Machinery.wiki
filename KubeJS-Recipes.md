@@ -395,3 +395,43 @@ If the method below is called, all requirements added after that will be added t
 This action cannot be inverted, you must add all your recipe requirements before calling it.
 
 Requirements added after this method will only be displayed in jei but executed by the machine. Learn more [here](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes#jei-optional).
+
+## Examples : 
+
+<details><summary>Example 1</summary><p>
+
+#### A 100 tick recipe that use 5mB of water, 5mB of any fluid with tag lava and 20FE per tick to create a stone.
+
+```js
+onEvent('recipes', event => {
+
+  event.recipes.custommachinery.custom_machine("custommachinery:stone_generator", 100)
+  .requireFluid(Fluid.of("minecraft:water", 5))
+  .requireFluidTag("#minecraft:lava", 5)
+  .requireEnergyPerTick(20)
+  .produceItem(Item.of("minecraft:stone", 1))
+})
+```
+
+![example_recipe_1](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/example_recipe_1.png)
+
+</p></details>
+
+<details><summary>Example 2</summary><p>
+
+#### A 200 tick recipe that use 1 item with tag stone and 20FE per tick to create 1 cobblestone, 1 gravel with 50% chance and 1 sand with 10% chance.
+
+```js
+onEvent('recipes', event => {
+
+  event.recipes.custommachinery.custom_machine("custommachinery:stone_generator", 100)
+  .requireFluid(Fluid.of("minecraft:water", 5))
+  .requireFluidTag("#minecraft:lava", 5)
+  .requireEnergyPerTick(20)
+  .produceItem(Item.of("minecraft:stone", 1))
+})
+```
+
+![example_recipe_2](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/example_recipe_2.png)
+
+</p></details>
