@@ -424,11 +424,12 @@ onEvent('recipes', event => {
 ```js
 onEvent('recipes', event => {
 
-  event.recipes.custommachinery.custom_machine("custommachinery:stone_generator", 100)
-  .requireFluid(Fluid.of("minecraft:water", 5))
-  .requireFluidTag("#minecraft:lava", 5)
+  event.recipes.custommachinery.custom_machine("custommachinery:power_crusher", 200)
+  .requireItemTag("#forge:stone", 1)
   .requireEnergyPerTick(20)
-  .produceItem(Item.of("minecraft:stone", 1))
+  .produceItem(Item.of("minecraft:cobblestone", 1))
+  .produceItem(Item.of("minecraft:gravel", 1)).chance(0.5)
+  .produceItem(Item.of("minecraft:sand", 1)).chance(0.1)
 })
 ```
 
