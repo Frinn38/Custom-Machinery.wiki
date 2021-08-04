@@ -12,6 +12,8 @@ onEvent('recipes', event => {
 })
 ```
 
+## Requirements
+
 You can now add various requirements by calling the methods below directly on the custom machine recipe builder.
 
 
@@ -251,29 +253,6 @@ You can now add various requirements by calling the methods below directly on th
 
 <details><summary>Entity</summary><p>
 
-#### Use one of these methods to add a [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement) to the recipe.
-
-```js
-.requireEntities(amount, radius, filter, whitelist)
-
-.requireEntityHealth(amount, radius, filter, whitelist)
-
-.consumeEntityHeathOnStart(amount, radius, filter, whitelist)
-
-.consumeEntityHealthOnEnd(amount, radius, filter, whitelist)
-
-.killEntitiesOnStart(amount, radius, filter, whitelist)
-
-.killEntitiesOnEnd(amount, radius, filter, whitelist)
-```
-
-* The `amount` and `radius` params must be a positive integer.
-* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
-* The `whitelist` param must be a boolean, if true the filter will be a whitelist, if false it will be a blacklist.
-</p></details>
-
-<details><summary>Entity</summary><p>
-
 #### Use one of these methods to add an [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement) to the recipe.
 
 ```js
@@ -325,3 +304,94 @@ You can use the in-game `Box Creator` to select a box and put the values here.
 * The `amount` param must be a positive integer.
 * The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `==`
 </p></details>
+
+## Requirements special properties
+
+Some requirements (almost all) have various properties that can change its behaviour.
+
+To set these properties you must call one or several of the methods below **immediatly after** the desired requirement. The properties will only be applied on the latest added requirement when the method is called.
+
+If the latest added requirement doesn't support the property an error will be logged and nothing will happen (the property will be ignored).
+
+<details><summary>Chance</summary><p>
+
+#### Use this method to add a `chance` property to the latest added requirement.
+
+```js
+.chance(chance)
+```
+
+* The `chance` param must be a double between 0.0 and 1.0 included. 
+
+#### Supported requirements : 
+* Command
+* Durability
+* Energy
+* Energy Per Tick
+* Fluid
+* Fluid Per Tick
+* Item
+</p></details>
+
+<details><summary>Hide</summary><p>
+
+#### Use this method to hide the latest added requirement in jei.
+
+```js
+.hide()
+```
+
+#### Supported requirements : 
+* Block
+* Command
+* Effect
+* Entity
+* Fuel
+* Light
+* Position
+* Redstone
+* Structure
+* Time
+* Weather
+</p></details>
+
+<details><summary>Delay</summary><p>
+
+#### Use this method to set a delay for the requirement action. 
+The requirement will only execute its action after the specified delay.  
+
+```js
+.delay(delay)
+```
+
+* The `delay` param must be a double between 0.0 and 1.0 excluded. 0 represent the start of the recipe and 1 represent its end.
+
+#### Supported requirements : 
+* Block
+</p></details>
+
+## Priority
+
+Use the method below to set the priority of the recipe.
+
+If this method is called several times only the latest will be used.
+
+If no priority is set, the default value : `0` will be used.
+
+```js
+.priority(priority)
+```
+
+* The `priority` param must be an integer value.
+
+## Jei
+
+If the method below is called, all requirements added after that will be added to the `jei` property requirement list.
+
+```js
+.jei()
+```
+
+This action cannot be inverted, you must add all your recipe requirements before calling it.
+
+Requirements added after this method will only be displayed in jei but executed by the machine. Learn more [here](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes#jei-optional).
