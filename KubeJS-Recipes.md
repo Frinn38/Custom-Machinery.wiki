@@ -19,11 +19,6 @@ You can now add various requirements by calling the methods below directly on th
 
 #### Use one of these methods to add an [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement) to the recipe.
 
-* The `item` param must be created using `Item.of()` KubeJS method. Example : `Item.of("minecraft:diamond", 42)`
-* The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
-* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
-* The `amount` param must be a positive integer.
-
 ```js
 .requireItem(item)
 .requireItem(item, "slot")
@@ -34,16 +29,16 @@ You can now add various requirements by calling the methods below directly on th
 .produceItem(item)
 .produceItem(item, "slot")
 ```
-</p></details>
-
-<details><summary>Durability</summary><p>
-
-#### Use one of these methods to add a [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement) to the recipe.
 
 * The `item` param must be created using `Item.of()` KubeJS method. Example : `Item.of("minecraft:diamond", 42)`
 * The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
 * The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
 * The `amount` param must be a positive integer.
+</p></details>
+
+<details><summary>Durability</summary><p>
+
+#### Use one of these methods to add a [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement) to the recipe.
 
 ```js
 .damageItem(item, amount)
@@ -58,16 +53,16 @@ You can now add various requirements by calling the methods below directly on th
 .repairItemTag("tag", amount)
 .repairItemTag("tag", amount, "slot")
 ```
+
+* The `item` param must be created using `Item.of()` KubeJS method. Example : `Item.of("minecraft:diamond", 42)`
+* The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
+* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
+* The `amount` param must be a positive integer.
 </p></details>
 
 <details><summary>Fluid</summary><p>
 
 #### Use one of these methods to add a [Fluid Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Requirement) to the recipe.
-
-* The `fluid` param must be created using `Fluid.of()` KubeJS method. Example : `Fluid.of("minecraft:water", 1000)`
-* The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.
-* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#minecraft:water"`
-* The `amount` param must be a positive integer.
 
 ```js
 .requireFluid(fluid)
@@ -94,13 +89,16 @@ You can now add various requirements by calling the methods below directly on th
 .produceFluidTagPerTick("tag", amount)
 .produceFluidTagPerTick("tag", amount, "tank")
 ```
+
+* The `fluid` param must be created using `Fluid.of()` KubeJS method. Example : `Fluid.of("minecraft:water", 1000)`
+* The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.
+* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#minecraft:water"`
+* The `amount` param must be a positive integer.
 </p></details>
 
 <details><summary>Energy</summary><p>
 
 #### Use one of these methods to add an [Energy Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Requirement) to the recipe.
-
-* The `amount` param must be a positive integer.
 
 ```js
 .requireEnergy(amount)
@@ -111,28 +109,26 @@ You can now add various requirements by calling the methods below directly on th
 
 .produceEnergyPerTick(amount)
 ```
+
+* The `amount` param must be a positive integer.
 </p></details>
 
 <details><summary>Time</summary><p>
 
 #### Use one of these methods to add a [Time Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement) to the recipe.
 
-* The `time` param must be a string or an array of strings. Look at the time requirement wiki page to know what to put here.
-
 ```js
 .requireTime("time")
 
 .requireTime(["time1", "time2", "etc..."])
 ```
+
+* The `time` param must be a string or an array of strings. Look at the time requirement wiki page to know what to put here.
 </p></details>
 
 <details><summary>Position</summary><p>
 
 #### Use one of these methods to add a [Position Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Position-Requirement) to the recipe.
-
-* The `position` param must be a string or an array of strings. Look at the position requirement wiki page to know what to put here.
-* The `biome` param must be a string defining a valid biome id. Example : `minecraft:ocean`
-* The `dimension` param must be a string defining a valid dimension id. Example : `minecraft:overworld`
 
 ```js
 .requirePosition("position")
@@ -147,6 +143,10 @@ You can now add various requirements by calling the methods below directly on th
 .dimensionWhitelist("dimension")
 .dimensionWhitelist(["dimension1", "dimension2", "etc..."])
 ```
+
+* The `position` param must be a string or an array of strings. Look at the position requirement wiki page to know what to put here.
+* The `biome` param must be a string defining a valid biome id. Example : `minecraft:ocean`
+* The `dimension` param must be a string defining a valid dimension id. Example : `minecraft:overworld`
 </p></details>
 
 <details><summary>Fuel</summary><p>
@@ -161,10 +161,6 @@ You can now add various requirements by calling the methods below directly on th
 <details><summary>Command</summary><p>
 
 #### Use one of these methods to add a [Command Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Command-Requirement) to the recipe.
-
-* The `command` param must be a string starting by `/` which will be run as a command.
-* The `permissionLevel` param must be a positive integer. Default : `2`
-* The `log` param must be a boolean, if true the command will be logged in admin chat as a system command. Default : `false`
 
 ```js
 .runCommandOnStart("command")
@@ -182,16 +178,15 @@ You can now add various requirements by calling the methods below directly on th
 .runCommandOnEnd("command", log)
 .runCommandOnEnd("command", permissionLevel, log)
 ```
+
+* The `command` param must be a string starting by `/` which will be run as a command.
+* The `permissionLevel` param must be a positive integer. Default : `2`
+* The `log` param must be a boolean, if true the command will be logged in admin chat as a system command. Default : `false`
 </p></details>
 
 <details><summary>Effect</summary><p>
 
 #### Use one of these methods to add an [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement) to the recipe.
-
-* The `effect` param must be a string defining a valid effect id. Example : `minecraft:regeneration`
-* The `time` and `radius` params must be a positive integer.
-* The `level` param must be a positive integer. Default : `1`
-* The `entity` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
 
 ```js
 .giveEffectOnEnd("effect", time, radius)
@@ -204,41 +199,43 @@ You can now add various requirements by calling the methods below directly on th
 .giveEffectEachTick("effect", time, radius, filter)
 .giveEffectEachTick("effect", time, radius, level, filter)
 ```
+
+* The `effect` param must be a string defining a valid effect id. Example : `minecraft:regeneration`
+* The `time` and `radius` params must be a positive integer.
+* The `level` param must be a positive integer. Default : `1`
+* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
 </p></details>
 
 <details><summary>Weather</summary><p>
 
 #### Use one of these methods to add a [Weather Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Weather-Requirement) to the recipe.
 
-* The `weather` param must be a string defining the required weather. Valid values : `clear`, `rain`, `snow`, `thunder`
-
 ```js
 .requireWeather("weather")
 
 .requireWeatherOnMachine("weather")
 ```
+
+* The `weather` param must be a string defining the required weather. Valid values : `clear`, `rain`, `snow`, `thunder`
 </p></details>
 
 <details><summary>Redstone</summary><p>
 
 #### Use one of these methods to add a [Redstone Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Requirement) to the recipe.
 
-* The `power` param must be a positive integer.
-* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
-
 ```js
 .requireRedstone(power)
 
 .requireRedstone(power, "comparator")
 ```
+
+* The `power` param must be a positive integer.
+* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
 </p></details>
 
 <details><summary>Light</summary><p>
 
 #### Use one of these methods to add a [Light Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Light-Requirement) to the recipe.
-
-* The `amount` param must be a positive integer between 0 and 15.
-* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
 
 ```js
 .requireSkyLight(amount)
@@ -247,4 +244,84 @@ You can now add various requirements by calling the methods below directly on th
 .requireBlockLight(amount)
 .requireBlockLight(amount, "comparator")
 ```
+
+* The `amount` param must be a positive integer between 0 and 15.
+* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `>=`
+</p></details>
+
+<details><summary>Entity</summary><p>
+
+#### Use one of these methods to add a [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement) to the recipe.
+
+```js
+.requireEntities(amount, radius, filter, whitelist)
+
+.requireEntityHealth(amount, radius, filter, whitelist)
+
+.consumeEntityHeathOnStart(amount, radius, filter, whitelist)
+
+.consumeEntityHealthOnEnd(amount, radius, filter, whitelist)
+
+.killEntitiesOnStart(amount, radius, filter, whitelist)
+
+.killEntitiesOnEnd(amount, radius, filter, whitelist)
+```
+
+* The `amount` and `radius` params must be a positive integer.
+* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
+* The `whitelist` param must be a boolean, if true the filter will be a whitelist, if false it will be a blacklist.
+</p></details>
+
+<details><summary>Entity</summary><p>
+
+#### Use one of these methods to add an [Entity Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Entity-Requirement) to the recipe.
+
+```js
+.requireEntities(amount, radius, filter, whitelist)
+
+.requireEntityHealth(amount, radius, filter, whitelist)
+
+.consumeEntityHeathOnStart(amount, radius, filter, whitelist)
+
+.consumeEntityHealthOnEnd(amount, radius, filter, whitelist)
+
+.killEntitiesOnStart(amount, radius, filter, whitelist)
+
+.killEntitiesOnEnd(amount, radius, filter, whitelist)
+```
+
+* The `amount` and `radius` params must be a positive integer.
+* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
+* The `whitelist` param must be a boolean, if true the filter will be a whitelist, if false it will be a blacklist.
+</p></details>
+
+<details><summary>Block</summary><p>
+
+#### Use one of these methods to add a [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement) to the recipe.
+
+```js
+.requireBlock("block", startX, startY, startZ, endX, endY, endZ, amount, comparator)
+
+.placeBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.placeBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.destroyBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.breakBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+```
+
+* The `block` param must be a string defining a valid blockstate.  
+Using the format `namespace:block_id[property1=value1,property2=value2...]{tag1: value1, tag2: value2...}` (The [] and {} are optional)
+* The `startX`, `startY`, `startZ`, `endX`, `endY`, `endZ` must be integer values defining the box where the machine will search for blocks.  
+You can use the in-game `Box Creator` to select a box and put the values here.
+* The `amount` param must be a positive integer.
+* The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `==`
 </p></details>
