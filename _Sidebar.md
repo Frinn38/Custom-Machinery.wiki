@@ -51,4 +51,7 @@
 * [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Recipes)
 * [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine-Upgrades)
 
+## [KubeJS Integration](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Integration)
+* [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Recipes)
+
 # [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
