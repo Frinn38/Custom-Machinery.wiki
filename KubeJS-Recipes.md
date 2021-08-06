@@ -138,6 +138,9 @@ You can now add various requirements by calling the methods below directly on th
 
 .dimensionWhitelist("dimension")
 .dimensionWhitelist(["dimension1", "dimension2", "etc..."])
+
+.dimensionBlacklist("dimension")
+.dimensionBlacklist(["dimension1", "dimension2", "etc..."])
 ```
 
 * The `position` param must be a string or an array of strings. Look at the position requirement wiki page to know what to put here.
