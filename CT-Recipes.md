@@ -423,7 +423,7 @@ Requirements added after this method will only be displayed in jei but executed 
 
 #### A 100 tick recipe that use 5mB of water, 5mB of any fluid with tag lava and 20FE per tick to create a stone.
 
-```js
+```zs
 mods.custommachinery.CMRecipeBuilder.create("custommachinery:stone_generator", 100)
 .requireFluid(<fluid:minecraft:water> * 5)
 .requireFluidTag(<tag:fluids:minecraft:lava>, 5)
@@ -440,7 +440,7 @@ mods.custommachinery.CMRecipeBuilder.create("custommachinery:stone_generator", 1
 
 #### A 200 tick recipe that use 1 item with tag stone and 20FE per tick to create 1 cobblestone, 1 gravel with 50% chance and 1 sand with 10% chance.
 
-```js
+```zs
 mods.custommachinery.CMRecipeBuilder.create("custommachinery:power_crusher", 200)
 .requireItemTag(<tag:items:forge:stone>, 1)
 .requireEnergyPerTick(20)
