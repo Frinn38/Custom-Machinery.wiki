@@ -4,7 +4,7 @@ Create a .zs file in the `scripts` folder (ex: `custom_machine_recipes.zs`).
 
 Then inside the .zs file you can use `mods.custommachinery.CMRecipeBuilder.create(machine, time)` to create the custom machine recipe builder, pass it the id of the machine you want to make the recipe for and the duration of the recipe (in ticks).
 
-Add some requirements to the builder then call `.build(recipe_name)` to register the recipe. The recipe name can be any string but two recipes can't have the same name.
+Add some requirements to the builder then call `.build(recipe_name)` to register the recipe. The recipe name can be any string in lowercase and without whitespace or special characters. Also two recipes can't have the same name.
 
 ```js
 mods.custommachinery.CMRecipeBuilder.create("namespace:machine_id", duration)
@@ -22,11 +22,15 @@ You can add various requirements by calling the methods below directly on the cu
 #### Use one of these methods to add an [Item Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Requirement) to the recipe.
 
 ```js
-.requireItem(item, @Optional("") "slot")
+.requireItem(item)
+.requireItem(item, "slot")
 
-.requireItemTag(tag, amount, @Optional({}) nbt, @Optional("") "slot")
+.requireItemTag(tag, amount)
+.requireItemTag(tag, amount, nbt)
+.requireItemTag(tag, amount, nbt, "slot")
 
-.produceItem(item, @Optional("") "slot")
+.produceItem(item)
+.produceItem(item, "slot")
 ```
 
 * The `item` param must be an [IItemStack](https://docs.blamejared.com/1.16/en/vanilla/api/items/IItemStack/). Example : `<item:minecraft:diamond> * 5`
@@ -47,20 +51,26 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .damageItem(item, amount)
 .damageItem(item, amount, "slot")
 
-.damageItemTag("tag", amount)
-.damageItemTag("tag", amount, "slot")
+.damageItemTag(tag, amount)
+.damageItemTag(tag, amount, nbt)
+.damageItemTag(tag, amount, nbt, "slot")
 
 .repairItem(item, amount)
 .repairItem(item, amount, "slot")
 
-.repairItemTag("tag", amount)
-.repairItemTag("tag", amount, "slot")
+.repairItemTag(tag, amount)
+.repairItemTag(tag, amount, nbt)
+.repairItemTag(tag, amount, nbt, "slot")
 ```
 
-* The `item` param must be created using `Item.of()` KubeJS method. Example : `Item.of("minecraft:diamond", 42)`
-* The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
-* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
+* The `item` param must be an [IItemStack](https://docs.blamejared.com/1.16/en/vanilla/api/items/IItemStack/). Example : `<item:minecraft:diamond> * 5`
+* The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.  
+It is optional and the default value is `""` (no specific slot required).
+* The `tag` param must be a [CT item tag brackets](https://docs.blamejared.com/1.16/en/tutorial/IntroductionToScripting/WhatAreBracketHandlers/#tag-format). Example : `<tag:item:forge:stone>`
 * The `amount` param must be a positive integer.
+* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: "string value 1"}`.  
+It is optional and the default value is no tag required.  
+This param **MUST** be specified if you want to use the `slot` param after.
 </p></details>
 
 <details><summary>Fluid</summary><p>
@@ -71,8 +81,8 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requireFluid(fluid)
 .requireFluid(fluid, "tank")
 
-.requireFluidTag("tag", amount)
-.requireFluidTag("tag", amount, "tank")
+.requireFluidTag(tag, amount)
+.requireFluidTag(tag", amount, "tank")
 
 .produceFluid(fluid, amount)
 .produceFluid(fluid, amount, "tank")
@@ -80,16 +90,17 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requireFluidPerTick(fluid)
 .requireFluidPerTick(fluid, "tank")
 
-.requireFluidTagPerTick("tag", amount)
-.requireFluidTagPerTick("tag", amount, "tank")
+.requireFluidTagPerTick(tag, amount)
+.requireFluidTagPerTick(tag, amount, "tank")
 
 .produceFluidPerTick(fluid, amount)
 .produceFluidPerTick(fluid, amount, "tank")
 ```
 
-* The `fluid` param must be created using `Fluid.of()` KubeJS method. Example : `Fluid.of("minecraft:water", 1000)`
-* The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.
-* The `tag` param must be a string starting with # defining a valid tag id. Example : `"#minecraft:water"`
+* The `fluid` param must be an [IFluidStack](https://docs.blamejared.com/1.16/en/vanilla/api/fluid/IFluidStack/). Example : `<fluid:minecraft:water> * 1000`
+* The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.  
+It is optional and the default value is no specific slot.
+* The `tag` param must be a [CT fluid tag brackets](https://docs.blamejared.com/1.16/en/tutorial/IntroductionToScripting/WhatAreBracketHandlers/#tag-format). Example : `<tag:fluid:minecraft:water>`
 * The `amount` param must be a positive integer.
 </p></details>
 
@@ -120,7 +131,7 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requireTime(["time1", "time2", "etc..."])
 ```
 
-* The `time` param must be a string or an array of strings. Look at the time requirement wiki page to know what to put here.
+* The `time` param must be a string or an array of strings. Look at the [Time Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Time-Requirement) wiki page to know what to put here.
 </p></details>
 
 <details><summary>Position</summary><p>
@@ -131,11 +142,11 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requirePosition("position")
 .requirePosition(["position1", "position2", "etc..."])
 
-.biomeWhitelist("biome")
-.biomeWhitelist(["biome1", "biome2", "etc..."])
+.biomeWhitelist(biome)
+.biomeWhitelist([biome1, biome2...])
 
-.biomeBlacklist("biome")
-.biomeBlacklist(["biome1", "biome2", "etc..."])
+.biomeBlacklist(biome)
+.biomeBlacklist([biome1, biome2...])
 
 .dimensionWhitelist("dimension")
 .dimensionWhitelist(["dimension1", "dimension2", "etc..."])
@@ -144,8 +155,8 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .dimensionBlacklist(["dimension1", "dimension2", "etc..."])
 ```
 
-* The `position` param must be a string or an array of strings. Look at the position requirement wiki page to know what to put here.
-* The `biome` param must be a string defining a valid biome id. Example : `minecraft:ocean`
+* The `position` param must be a string or an array of strings. Look at the [Position Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Position-Requirement) wiki page to know what to put here.
+* The `biome` param must be a [biome brackets](https://docs.blamejared.com/1.16/en/vanilla/api/BracketHandlers/#g-getbiome). Example : `<biome:minecraft:ocean>`
 * The `dimension` param must be a string defining a valid dimension id. Example : `minecraft:overworld`
 </p></details>
 
@@ -165,17 +176,14 @@ This param **MUST** be specified if you want to use the `slot` param after.
 ```js
 .runCommandOnStart("command")
 .runCommandOnStart("command", permissionLevel)
-.runCommandOnStart("command", log)
 .runCommandOnStart("command", permissionLevel, log)
 
 .runCommandEachTick("command")
 .runCommandEachTick("command", permissionLevel)
-.runCommandEachTick("command", log)
 .runCommandEachTick("command", permissionLevel, log)
 
 .runCommandOnEnd("command")
 .runCommandOnEnd("command", permissionLevel)
-.runCommandOnEnd("command", log)
 .runCommandOnEnd("command", permissionLevel, log)
 ```
 
@@ -189,21 +197,19 @@ This param **MUST** be specified if you want to use the `slot` param after.
 #### Use one of these methods to add an [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement) to the recipe.
 
 ```js
-.giveEffectOnEnd("effect", time, radius)
-.giveEffectOnEnd("effect", time, radius, level)
-.giveEffectOnEnd("effect", time, radius, filter)
-.giveEffectOnEnd("effect", time, radius, level, filter)
+.giveEffectOnEnd(effect, time, radius)
+.giveEffectOnEnd(effect, time, radius, level)
+.giveEffectOnEnd(effect, time, radius, level, filter)
 
-.giveEffectEachTick("effect", time, radius)
-.giveEffectEachTick("effect", time, radius, level)
-.giveEffectEachTick("effect", time, radius, filter)
-.giveEffectEachTick("effect", time, radius, level, filter)
+.giveEffectEachTick(effect, time, radius)
+.giveEffectEachTick(effect, time, radius, level)
+.giveEffectEachTick(effect, time, radius, level, filter)
 ```
 
-* The `effect` param must be a string defining a valid effect id. Example : `minecraft:regeneration`
+* The `effect` param must be a [Effect brackets](https://docs.blamejared.com/1.16/en/vanilla/api/BracketHandlers/#g-geteffect). Example : `<effect:minecraft:regeneration>`
 * The `time` and `radius` params must be a positive integer.
 * The `level` param must be a positive integer. Default : `1`
-* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
+* The `filter` param must be an array of [entity types](https://docs.blamejared.com/1.16/en/vanilla/api/BracketHandlers/#g-getentitytype). Example : `[<entitytype:minecraft:cow>, <entitytype:minecraft:pig>"...]` Default : `[]`
 </p></details>
 
 <details><summary>Weather</summary><p>
@@ -268,7 +274,7 @@ This param **MUST** be specified if you want to use the `slot` param after.
 ```
 
 * The `amount` and `radius` params must be a positive integer.
-* The `filter` param must be an array of string defining a valid entity id. Example : `["minecraft:cow", "minecraft:pig"...]` Default : `[]`
+* The `filter` param must be an array of [entity types](https://docs.blamejared.com/1.16/en/vanilla/api/BracketHandlers/#g-getentitytype). Example : `[<entitytype:minecraft:cow>, <entitytype:minecraft:pig>"...]` Default : `[]`
 * The `whitelist` param must be a boolean, if true the filter will be a whitelist, if false it will be a blacklist.
 </p></details>
 
@@ -277,21 +283,38 @@ This param **MUST** be specified if you want to use the `slot` param after.
 #### Use one of these methods to add a [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement) to the recipe.
 
 ```js
+.requireBlock("block", startX, startY, startZ, endX, endY, endZ)
+.requireBlock("block", startX, startY, startZ, endX, endY, endZ, amount)
 .requireBlock("block", startX, startY, startZ, endX, endY, endZ, amount, comparator)
 
+.placeBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .placeBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.placeBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .placeBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
 
+.breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
 
+.destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
 
+.destroyBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .destroyBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.destroyBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .destroyBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
 
+.breakBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .breakBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+
+.breakBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .breakBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
 ```
 
@@ -299,7 +322,7 @@ This param **MUST** be specified if you want to use the `slot` param after.
 Using the format `namespace:block_id[property1=value1,property2=value2...]{tag1: value1, tag2: value2...}` (The [] and {} are optional)
 * The `startX`, `startY`, `startZ`, `endX`, `endY`, `endZ` must be integer values defining the box where the machine will search for blocks.  
 You can use the in-game `Box Creator` to select a box and put the values here.
-* The `amount` param must be a positive integer.
+* The `amount` param must be a positive integer. Default : `1`
 * The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `==`
 </p></details>
 
@@ -401,14 +424,12 @@ Requirements added after this method will only be displayed in jei but executed 
 #### A 100 tick recipe that use 5mB of water, 5mB of any fluid with tag lava and 20FE per tick to create a stone.
 
 ```js
-onEvent('recipes', event => {
-
-  event.recipes.custommachinery.custom_machine("custommachinery:stone_generator", 100)
-  .requireFluid(Fluid.of("minecraft:water", 5))
-  .requireFluidTag("#minecraft:lava", 5)
-  .requireEnergyPerTick(20)
-  .produceItem(Item.of("minecraft:stone", 1))
-})
+mods.custommachinery.CMRecipeBuilder.create("custommachinery:stone_generator", 100)
+.requireFluid(<fluid:minecraft:water> * 5)
+.requireFluidTag(<tag:fluids:minecraft:lava>, 5)
+.requireEnergyPerTick(20)
+.produceItem(<item:minecraft:stone>)
+.build();
 ```
 
 ![example_recipe_1](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/example_recipe_1.png)
@@ -420,15 +441,13 @@ onEvent('recipes', event => {
 #### A 200 tick recipe that use 1 item with tag stone and 20FE per tick to create 1 cobblestone, 1 gravel with 50% chance and 1 sand with 10% chance.
 
 ```js
-onEvent('recipes', event => {
-
-  event.recipes.custommachinery.custom_machine("custommachinery:power_crusher", 200)
-  .requireItemTag("#forge:stone", 1)
-  .requireEnergyPerTick(20)
-  .produceItem(Item.of("minecraft:cobblestone", 1))
-  .produceItem(Item.of("minecraft:gravel", 1)).chance(0.5)
-  .produceItem(Item.of("minecraft:sand", 1)).chance(0.1)
-})
+mods.custommachinery.CMRecipeBuilder.create("custommachinery:power_crusher", 200)
+.requireItemTag(<tag:items:forge:stone>, 1)
+.requireEnergyPerTick(20)
+.produceItem(<item:minecraft:cobblestone>)
+.produceItem(<item:minecraft:gravel>).chance(0.5)
+.produceItem(<item:minecraft:sand>).chance(0.1)
+.build();
 ```
 
 ![example_recipe_2](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/example_recipe_2.png)
