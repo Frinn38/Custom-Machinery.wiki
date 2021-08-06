@@ -84,9 +84,6 @@ You can now add various requirements by calling the methods below directly on th
 
 .produceFluidPerTick(fluid, amount)
 .produceFluidPerTick(fluid, amount, "tank")
-
-.produceFluidTagPerTick("tag", amount)
-.produceFluidTagPerTick("tag", amount, "tank")
 ```
 
 * The `fluid` param must be created using `Fluid.of()` KubeJS method. Example : `Fluid.of("minecraft:water", 1000)`
