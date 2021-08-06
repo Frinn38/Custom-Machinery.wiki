@@ -4,13 +4,18 @@ Create a .zs file in the `scripts` folder (ex: `custom_machine_recipes.zs`).
 
 Then inside the .zs file you can use `mods.custommachinery.CMRecipeBuilder.create(machine, time)` to create the custom machine recipe builder, pass it the id of the machine you want to make the recipe for and the duration of the recipe (in ticks).
 
-Add some requirements to the builder then call `.build(recipe_name)` to register the recipe. The recipe name can be any string in lowercase and without whitespace or special characters. Also two recipes can't have the same name.
+Add some requirements to the builder then call `.build();` to register the recipe. 
+
+You can also use `.build(recipe_name);` to register the recipe with a custom name.  
+The recipe name can be any string in lowercase and without whitespace or special characters. Also two recipes can't have the same name.
 
 ```js
-mods.custommachinery.CMRecipeBuilder.create("namespace:machine_id", duration)
+mods.custommachinery.CMRecipeBuilder.create("namespace:machine_id", duration) //Create the builder
 // Add requirements here
-.build(recipe_name);
+.build(); //Build and register the recipe
+.build(recipe_name); //Same as above but you can set a custom recipe name.
 ```
+🔴**DON'T FORGET THE SEMICOLON ";" AFTER THE BUILD METHOD**🔴
 
 ## Requirements
 
