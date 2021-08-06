@@ -76,9 +76,6 @@ You can now add various requirements by calling the methods below directly on th
 .produceFluid(fluid, amount)
 .produceFluid(fluid, amount, "tank")
 
-.produceFluidTag("tag", amount)
-.produceFluidTag("tag", amount, "tank")
-
 .requireFluidPerTick(fluid)
 .requireFluidPerTick(fluid, "tank")
 
