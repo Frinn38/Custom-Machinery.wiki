@@ -7,6 +7,7 @@
 * [Item Appearance (Not Implemented)](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Appearance)
 * [Sound](https://github.com/Frinn38/Custom-Machinery/wiki/Sound)
 * [Light](https://github.com/Frinn38/Custom-Machinery/wiki/Light)
+* [Color](https://github.com/Frinn38/Custom-Machinery/wiki/Color)
 
 ## 2. [Machine Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
 * [Energy Component](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Component)
