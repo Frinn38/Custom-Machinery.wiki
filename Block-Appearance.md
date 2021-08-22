@@ -1,55 +1,52 @@
-There are 3 ways of defining the Custom Machine block Appearance : 
-* Block : mimic the default state of another block (Vanilla or Modded)
-* Blockstate : mimic a specific state of another block (Vanilla or Modded)
-* Model : use a custom model added by a resourcepack
+Machine block appearance is defined using the `block` property inside the `appearance` property.
 
-These properties are optional and if no one is specified in the Machine Appearance block of the Custom Machine Json the default texture will be used for the machine.
+This property is optional and will use the default machine model if not specified.
 
-## Block
+There is 2 way of using this property : 
 
-The Block property will mimic the appearance of any existing block registered in the game.
+## Using a blockstate
 
-The block must be referenced with it's registry name like `minecraft:stone` or `mekanism:copper_block` for example.
+The `block` property can take a blockstate using the format : `namespace:block_id[state1=value,state2=value...]`
 
-The property is defined as such : `"block": "the_block_registry_name"`
+The blockstates properties are optional, you can just use `namespace:block_id` and the machine will use that block default state.
 
-Note : the block property will only mimic the default variant of the block, for using a specific variant of a block see the **BlockState Property**
+You don't have to use all the block's state properties, if some are not specified their default value will be used instead.
 
-## BlockState
+Example : 
 
-The BlockState property will mimic the appearance of a specific block variant.
+```json
+"appearance": {
+    "block": "minecraft:furnace[lit=true]"
+}
+```
 
-The blockstate is referenced by the block registry name followed by all the block variants the block have and their values like : `minecraft:furnace#facing=south,lit=true`
+That way the machine will use the appearance of a vanilla lit furnace.
 
-With the example above the machine will have the appearance of a lit furnace facing south direction (with the Block property you will always have a unlit, north oriented furnace as it's the default furnace variant).
+## Using a custom model
 
-The property is defined as such : `"blockstate": "the_block_registry_name#variant1=value,variant2=value,variant3=value..."`
+If you don't want to mimic an existing block you can use the block property to point a custom model that the machine will use.
 
-Tips : you can see all of one block properties in-game when you focus the block whith F3 screen enabled (it's on the right under Targeted block).
+The model must be a Minecraft type json model, if you are not familiar with this type of model see the official MC Wiki (note : you need only the model and texture file but not the blockstates file)
 
-## Model
+The model **MUST** be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
 
-If you don't want to mimic an existing block you can use the Model Property to point a custom model that the machine will use.
+The model **MUST** be located in assets/namespace/models/machine any other model location such as assets/namespace/models/block will not work.
 
-The model must be a Minecraft type json model, if you are not familiar with this type of model see the [Wiki](https://minecraft.gamepedia.com/Model) (note : you need only the model and texture file but not the blockstates file)
+Example : A model located in assets/namespace/models/machine/my_machine.json must be defined as namespace:machine/my_machine, the model loader will search for files in the models folder and it's subfolders and will also add the .json so you don't have to.
 
-The model must be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
+Example : 
 
-The model MUST be located in `assets/namespace/models/machine` any other model location such as `assets/namespace/models/block` may not work.
+```json
+"appearance": {
+    "block": "custommachinery:machines/my_model"
+}
+```
 
-Example : A model located in `assets/namespace/models/machine/my_machine.json` must be defined as `namespace:machine/my_machine`, the model loader will search for files in the `models` folder and it's subfolders and will also add the `.json` so you don't have to.
+That way the machine will use the file located in `assets/custommachinery/models/machines/my_model.json` as the machine model.
 
-The property must be defined as such : `"model": "namespace:model_location"`
+**Adding a new custom model inside that directory will require a game restart**
 
 ## Notes
-
-All of the above properties are optionals but the Machine Appearance can use only one of block/blockstate/model property, the priority order is : 
-
-`Blockstate > Block > Model` so the machine will first try to use the blockstate then the block then the model property.
-
-Setting more of one of those three properties is pointless but if you really want to but don't want to have the above priority you can use a Type property to set which property you want the machine to use : `"type": "block"` will make the machine use the block property even if the blockstate one is set.
-
-If neither of those three properties are set the appearance will be the default custom machine model and textures.
 
 If you use a custom minecraft json model for your machine you can color some faces using the `tintIndex` property (inside the json model). 
 
