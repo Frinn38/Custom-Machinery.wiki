@@ -41,25 +41,15 @@ All of the machine appearance properties are optionals and have default values.
 
 Machine appearance currently have 5 optional properties :
 
-## block
+* [block](https://github.com/Frinn38/Custom-Machinery/wiki/Block), define the appearance of the machine block.
 
-Define the appearance of the machine block, see [here](https://github.com/Frinn38/Custom-Machinery/wiki/Block)
+* [item](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Appearance), define the appearance of the machine item.
 
-## item
+* [sound](https://github.com/Frinn38/Custom-Machinery/wiki/Sound), define the sound the machine will emmit.
 
-Define the appearance of the machine item, see [here](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Appearance)
+* [light](https://github.com/Frinn38/Custom-Machinery/wiki/Light), define the light level the machine will emmit.
 
-## sound
-
-Define the sound the machine will emmit, see [here](https://github.com/Frinn38/Custom-Machinery/wiki/Sound)
-
-## light
-
-Define the light level the machine will emmit, see [here](https://github.com/Frinn38/Custom-Machinery/wiki/Light)
-
-## color
-
-Define a color that can be used in the custom machine model for elements using tint index of 4 (advanced model stuff)
+* color, define a color that can be used in the custom machine model for elements using tint index of 4 (advanced model stuff).
 
 # Example
 
