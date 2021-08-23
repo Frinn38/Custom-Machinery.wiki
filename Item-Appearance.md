@@ -33,9 +33,11 @@ Example : A model located in assets/namespace/models/machine/my_machine.json mus
 
 Example :
 
+```json
 "appearance": {
     "item": "custommachinery:machines/my_model"
 }
+```
 
 That way the machine will use the file located in assets/custommachinery/models/machines/my_model.json as the machine item model.
 
