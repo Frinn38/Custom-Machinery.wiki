@@ -12,6 +12,7 @@ Example :
 "appearance": {
     "item": "minecraft:diamond"
 }
+```
 
 That way the machine item will show as a vanilla diamond.
 
