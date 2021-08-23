@@ -1,17 +1,41 @@
-## (Not Implemented Yet) Currently the Item will have the same appearance as the block and that can't be changed !
-
 By default the machine item will have the same appearance that the machine block, you can change it by using the Item Property.
 
-Using the Item Property you can set the item to use any texture loaded in the game as the machine item texture.
+There is 2 way of using the `item` property : 
 
-The texture should be a PNG file, ideally a square picture 16px wide but any size can be used (note that larger sizes can and will impact performances and render weirdly)
+## Using an item
 
-The texture must be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
+The `item` property can take an item using the format : `namespace:item_id` and will mimic its model and textures.
 
-Example : A texture located in `assets/my_mod/textures/machine/my_machine_item.png` should be defined as `my_mod:my_machine_item`, the texture loader will search for files in the `textures` folder and it's subfolders and will also add the `.png` at the end of the location so you don't have to.
+Example : 
 
-The property must be defined as such : `"item": "namespace:texture_location"`
+```json
+"appearance": {
+    "item": "minecraft:diamond"
+}
 
-## Notes
+That way the machine item will show as a vanilla diamond.
 
-If no Item property is set the item will just use the machine block appearance.
+Note: for items with animated textures (bow/compass/watch...) that may not work or cause issues. For items with more complex rendering (trident, chest, armor stand...) that will just not works.
+
+
+## Using a custom model
+
+If you don't want to mimic an existing item you can use the `item` property to point a custom model that the machine will use.
+
+The model must be a Minecraft type json model, if you are not familiar with this type of model see the official MC Wiki.
+
+The model MUST be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
+
+The model MUST be located in assets/namespace/models/machine any other model location such as assets/namespace/models/item will not work.
+
+Example : A model located in assets/namespace/models/machine/my_machine.json must be defined as namespace:machine/my_machine, the model loader will search for files in the models folder and it's subfolders and will also add the .json so you don't have to.
+
+Example :
+
+"appearance": {
+    "item": "custommachinery:machines/my_model"
+}
+
+That way the machine will use the file located in assets/custommachinery/models/machines/my_model.json as the machine item model.
+
+**Adding a new custom model inside that directory will require a game restart**
