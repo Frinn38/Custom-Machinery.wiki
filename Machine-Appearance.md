@@ -37,7 +37,7 @@ If you want the machine appearance to be always the same you can directly put th
 
 All of the machine appearance properties are optionals and have default values.
 
-# Properties
+## Properties
 
 Machine appearance currently have 5 optional properties :
 
@@ -51,7 +51,7 @@ Machine appearance currently have 5 optional properties :
 
 * color, define a color that can be used in the custom machine model for elements using tint index of 4 (advanced model stuff).
 
-# Example
+## Example 1
 
 ```json
 "appearance": {
@@ -62,3 +62,19 @@ Machine appearance currently have 5 optional properties :
 ```
 
 The machine whith this machine appearance will have the appearance of a TNT block and when running it will make the sound of an anvil and emmit a light level of 10.
+
+## Example 2
+
+```json
+"appearance": {
+    "idle": {
+        "block": "minecraft:furnace"
+    },
+    "running": {
+        "block": "minecraft:furnace[lit=true]",
+        "lightmode": 15
+    }
+}
+```
+
+This machine will have the appearance of an unlit furnace when idle, errored or paused, and the appearance of a lit furnace and emmit light when running.
