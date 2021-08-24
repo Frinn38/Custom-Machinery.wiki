@@ -331,6 +331,34 @@ You can use the in-game `Box Creator` to select a box and put the values here.
 * The `comparator` param must be a string defining a valid [Comparator Mode](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode). Default : `==`
 </p></details>
 
+
+<details><summary>Structure</summary><p>
+
+#### Use this method to add a [Structure Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Structure-Requirement) to the recipe.
+
+```js
+.requireStructure(pattern, keys)
+```
+
+* The `pattern` param must be an array of array of strings. See [pattern](https://github.com/Frinn38/Custom-Machinery/wiki/Structure-Requirement#pattern-mandatory).  
+Example: `[["aaa", "aaa", "aaa"], ["aaa", "ama", "aaa"], ["aaa", "aaa", "aaa"]]` Define a 3x3x3 box around the machine `m`
+
+* The `keys` param must be a map of string -> string. See [keys](https://github.com/Frinn38/Custom-Machinery/wiki/Structure-Requirement#keys-mandatory).  
+The keys of the map must be single characters (except `m` which is reserved for the machine) and the values must be a block ID with the format: `namespace:block_id[state1=value,state2=value]` (states are optional).  
+Example: `{"a": "minecraft:stone", "b": "minecraft:diamond_block"}`
+
+#### Example
+```javascript
+.requireStructure([[
+    "aaa",
+    "a a",
+    "aaa",
+    " m "
+    ]], {"a": "minecraft:stone"})
+```
+A 3x1x3 hollow ring of stone behind the machine.
+</p></details>
+
 ## Requirements special properties
 
 Some requirements (almost all) have various properties that can change its behaviour.
