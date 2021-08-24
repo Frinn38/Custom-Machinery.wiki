@@ -329,6 +329,22 @@ Example: `{"a": "minecraft:stone", "b": "minecraft:diamond_block"}`
 A 3x1x3 hollow ring of stone behind the machine.
 </p></details>
 
+<details><summary>Loot Table</summary><p>
+
+#### Use one of these methods to add a [Loot Table Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Loot-Table-Requirement) to the recipe.
+
+```js
+.lootTableOutput("loot_table")
+
+.lootTableOutput("loot_table", luck)
+```
+
+* The `loot_table` param must be a string path that point to a loot table. The loot table file must be loaded with a datapack or a loader mod.  
+Example: `custommachinery:my_test_loottable` point to a file in `data/custommachinery/loot_tables/my_test_loottable.json`
+
+* The `luck` param must be a float. Default is 0.0 and it can be used in the loot table to alter the quantity of generated items.
+</p></details>
+
 ## Requirements special properties
 
 Some requirements (almost all) have various properties that can change its behaviour.
