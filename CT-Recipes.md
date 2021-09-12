@@ -171,7 +171,11 @@ It is optional and the default value is no specific slot.
 
 ```js
 .requireFuel()
+.requireFuel(amount)
 ```
+
+* The `amount` param must be a positive integer that define the amount of fuel burned each tick of the recipe processing.  
+Default to 1 when not specified.
 </p></details>
 
 <details><summary>Command</summary><p>
