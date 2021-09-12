@@ -6,9 +6,17 @@ This requirement will only check if the machine is burning fuel. The check occur
 
 The Requirement type of Fuel Requirement is : `"type": "custommachinery:fuel"` Put this in the requirement json to define a Fuel Requirement.
 
-The fuel requirement only have 1 optional property.
+The fuel requirement have 2 optional property.
 
 # Properties
+
+## amount (Optional)
+
+Description : A positive integer that define the amount of fuel burn each tick of the recipe process. If the machine don't have enough burn time remaining a fuel item will be consumed and it's corresponding burntime will be added. If no fuel item is found the machine will stop and error.
+
+Default : 1 The requirement will consume 1 burn time each recipe process tick (same as the vanilla furnace).
+
+Example : `"amount": 2` The requirement will consume 2 burn time each tick, meaning the fuel will be consumed 2 times faster than in a vanilla furnace.
 
 ## jei (Optional)
 
