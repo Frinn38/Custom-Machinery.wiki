@@ -332,8 +332,10 @@ It is optional and the default value is no specific slot.
 ```
 
 * The `block` param must be a string defining a valid blockstate.  
-Using the format `namespace:block_id[property1=value1,property2=value2...]{tag1: value1, tag2: value2...}` (The [] and {} are optional)
+Using the format `namespace:block_id[property1=value1,property2=value2...]{tag1: value1, tag2: value2...}` (The [] and {} are optional)  
+This is the block that will be placed.  
 * The `filter` param must be an arrays of string defining a valid blockstate.  
+This is the blocks that the machine can/can't break depending on the whitelist property.  
 * The `whitelist` param must be a boolean, if true the filter property will be a whitelist, if false a blacklist. Default to true when not specified.  
 * The `startX`, `startY`, `startZ`, `endX`, `endY`, `endZ` must be integer values defining the box where the machine will search for blocks.  
 You can use the in-game `Box Creator` to select a box and put the values here.
