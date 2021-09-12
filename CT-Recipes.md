@@ -288,9 +288,9 @@ It is optional and the default value is no specific slot.
 #### Use one of these methods to add a [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement) to the recipe.
 
 ```js
-.requireBlock("block", startX, startY, startZ, endX, endY, endZ)
-.requireBlock("block", startX, startY, startZ, endX, endY, endZ, amount)
-.requireBlock("block", startX, startY, startZ, endX, endY, endZ, amount, comparator)
+.requireBlock(filter, whitelist, startX, startY, startZ, endX, endY, endZ)
+.requireBlock(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount)
+.requireBlock(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount, comparator)
 
 .placeBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .placeBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
@@ -300,31 +300,41 @@ It is optional and the default value is no specific slot.
 
 .breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount, filter)
+.breakAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount, filter, whitelist)
 
 .breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount, filter)
+.breakAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount, filter, whitelist)
 
 .destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
 .destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount, filter)
+.destroyAndPlaceBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount, filter, whitelist)
 
 .destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
 .destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount, filter)
+.destroyAndPlaceBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount, filter, whitelist)
 
-.destroyBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
-.destroyBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyBlockOnStart(filter, whitelist, startX, startY, startZ, endX, endY, endZ)
+.destroyBlockOnStart(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount)
 
-.destroyBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
-.destroyBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+.destroyBlockOnEnd(filter, whitelist, startX, startY, startZ, endX, endY, endZ)
+.destroyBlockOnEnd(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount)
 
-.breakBlockOnStart("block", startX, startY, startZ, endX, endY, endZ)
-.breakBlockOnStart("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakBlockOnStart(filter, whitelist, startX, startY, startZ, endX, endY, endZ)
+.breakBlockOnStart(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount)
 
-.breakBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ)
-.breakBlockOnEnd("block", startX, startY, startZ, endX, endY, endZ, amount)
+.breakBlockOnEnd(filter, whitelist, startX, startY, startZ, endX, endY, endZ)
+.breakBlockOnEnd(filter, whitelist, startX, startY, startZ, endX, endY, endZ, amount)
 ```
 
 * The `block` param must be a string defining a valid blockstate.  
 Using the format `namespace:block_id[property1=value1,property2=value2...]{tag1: value1, tag2: value2...}` (The [] and {} are optional)
+* The `filter` param must be an arrays of string defining a valid blockstate.  
+* The `whitelist` param must be a boolean, if true the filter property will be a whitelist, if false a blacklist. Default to true when not specified.  
 * The `startX`, `startY`, `startZ`, `endX`, `endY`, `endZ` must be integer values defining the box where the machine will search for blocks.  
 You can use the in-game `Box Creator` to select a box and put the values here.
 * The `amount` param must be a positive integer. Default : `1`
