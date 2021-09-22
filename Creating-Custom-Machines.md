@@ -1,6 +1,6 @@
 ## The json file
 
-Custom Machines jsons should be located in `(your_datapack)/data/(namespace)/machines/my_machine.json`
+Custom Machines jsons should be located in `datapacks/(my_datapack)/data/(some_namespace)/machines/(my_machine).json`
 
 **The machine name should be all lowercase with no spaces or any other characters than letters and numbers but you can use "_" or "/"**
 
