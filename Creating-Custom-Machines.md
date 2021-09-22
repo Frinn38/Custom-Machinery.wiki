@@ -8,7 +8,7 @@ Each machines loaded in the game should have a different ID, in the example abov
 
 You can put any number of machines under the same namespace or separate them.
 
-You can also use subfolders like : `(your_datapack)/data/(namespace)/machines/tier1/my_machine.json` so the machine ID will be `namespace:tier1/my_machine`
+You can also use subfolders like : `datapacks/(my_datapack)/data/(some_namespace)/machines/tier1/(my_machine).json` so the machine ID will be `namespace:tier1/my_machine`
 
 Just remember that all the machines jsons should be under the machines folder.
 
