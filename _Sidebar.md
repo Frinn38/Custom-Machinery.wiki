@@ -24,6 +24,7 @@
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
 * [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
+* [Reset Element](https://github.com/Frinn38/Custom-Machinery/wiki/Reset-Gui-Element)
 
 ## 4. [JEI Recipe GUI](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
 
