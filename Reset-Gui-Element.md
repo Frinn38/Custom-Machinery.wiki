@@ -30,5 +30,5 @@ A basic Reset Gui Element :
 }
 ```
 
-![reset_element](https://github.com/Frinn38/Custom-Machinery/blob/master/wiki/reset_element.png)
+![reset_element](https://github.com/Frinn38/Custom-Machinery/blob/1.16.5/wiki/reset_element.png)
 
