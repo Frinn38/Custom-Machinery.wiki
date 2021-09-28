@@ -26,7 +26,9 @@ You can now add various requirements by calling the methods below directly on th
 .requireItem(item, "slot")
 
 .requireItemTag("tag", amount)
+.requireItemTag("tag", amount, nbt)
 .requireItemTag("tag", amount, "slot")
+.requireItemTag("tag", amount, nbt, "slot")
 
 .produceItem(item)
 .produceItem(item, "slot")
@@ -36,6 +38,7 @@ You can now add various requirements by calling the methods below directly on th
 * The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
 * The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
 * The `amount` param must be a positive integer.
+* The `nbt` param must be a map. Example: `{nbt1: 1, nbt2: "something"}`.
 </p></details>
 
 <details><summary>Durability</summary><p>
@@ -47,19 +50,24 @@ You can now add various requirements by calling the methods below directly on th
 .damageItem(item, amount, "slot")
 
 .damageItemTag("tag", amount)
+.damageItemTag("tag", amount, nbt)
 .damageItemTag("tag", amount, "slot")
+.damageItemTag("tag", amount, nbt, "slot")
 
 .repairItem(item, amount)
 .repairItem(item, amount, "slot")
 
 .repairItemTag("tag", amount)
+.repairItemTag("tag", amount, nbt)
 .repairItemTag("tag", amount, "slot")
+.repairItemTag("tag", amount, nbt, "slot")
 ```
 
 * The `item` param must be created using `Item.of()` KubeJS method. Example : `Item.of("minecraft:diamond", 42)`
 * The `slot` param must be a string corresponding to a slot id defined in a custom machine json [Item Component](https://github.com/Frinn38/Custom-Machinery/wiki/Item-Component) `slot` property.
 * The `tag` param must be a string starting with # defining a valid tag id. Example : `"#forge:stone"`
 * The `amount` param must be a positive integer.
+* The `nbt` param must be a map. Example: `{nbt1: 1, nbt2: "something"}`.
 </p></details>
 
 <details><summary>Fluid</summary><p>
@@ -71,7 +79,9 @@ You can now add various requirements by calling the methods below directly on th
 .requireFluid(fluid, "tank")
 
 .requireFluidTag("tag", amount)
+.requireFluidTag("tag", amount, nbt)
 .requireFluidTag("tag", amount, "tank")
+.requireFluidTag("tag", amount, nbt, "tank")
 
 .produceFluid(fluid, amount)
 .produceFluid(fluid, amount, "tank")
@@ -80,7 +90,9 @@ You can now add various requirements by calling the methods below directly on th
 .requireFluidPerTick(fluid, "tank")
 
 .requireFluidTagPerTick("tag", amount)
+.requireFluidTagPerTick("tag", amount, nbt)
 .requireFluidTagPerTick("tag", amount, "tank")
+.requireFluidTagPerTick("tag", amount, nbt, "tank")
 
 .produceFluidPerTick(fluid, amount)
 .produceFluidPerTick(fluid, amount, "tank")
@@ -90,6 +102,7 @@ You can now add various requirements by calling the methods below directly on th
 * The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.
 * The `tag` param must be a string starting with # defining a valid tag id. Example : `"#minecraft:water"`
 * The `amount` param must be a positive integer.
+* The `nbt` param must be a map. Example: `{nbt1: 1, nbt2: "something"}`.
 </p></details>
 
 <details><summary>Energy</summary><p>
