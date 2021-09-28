@@ -43,7 +43,7 @@ You can add various requirements by calling the methods below directly on the cu
 It is optional and the default value is `""` (no specific slot required).
 * The `tag` param must be a [CT item tag brackets](https://docs.blamejared.com/1.16/en/tutorial/IntroductionToScripting/WhatAreBracketHandlers/#tag-format). Example : `<tag:item:forge:stone>`
 * The `amount` param must be a positive integer.
-* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: "string value 1"}`.  
+* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: 1}`.  
 It is optional and the default value is no tag required.  
 This param **MUST** be specified if you want to use the `slot` param after.
 </p></details>
@@ -73,7 +73,7 @@ This param **MUST** be specified if you want to use the `slot` param after.
 It is optional and the default value is `""` (no specific slot required).
 * The `tag` param must be a [CT item tag brackets](https://docs.blamejared.com/1.16/en/tutorial/IntroductionToScripting/WhatAreBracketHandlers/#tag-format). Example : `<tag:item:forge:stone>`
 * The `amount` param must be a positive integer.
-* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: "string value 1"}`.  
+* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: 1}`.  
 It is optional and the default value is no tag required.  
 This param **MUST** be specified if you want to use the `slot` param after.
 </p></details>
@@ -87,7 +87,8 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requireFluid(fluid, "tank")
 
 .requireFluidTag(tag, amount)
-.requireFluidTag(tag", amount, "tank")
+.requireFluidTag(tag, amount, nbt)
+.requireFluidTag(tag", amount, nbt, "tank")
 
 .produceFluid(fluid, amount)
 .produceFluid(fluid, amount, "tank")
@@ -99,10 +100,12 @@ This param **MUST** be specified if you want to use the `slot` param after.
 .requireFluidTagPerTick(tag, amount, "tank")
 
 .produceFluidPerTick(fluid, amount)
-.produceFluidPerTick(fluid, amount, "tank")
+.produceFluidPerTick(fluid, amount, nbt)
+.produceFluidPerTick(fluid, amount, nbt, "tank")
 ```
 
 * The `fluid` param must be an [IFluidStack](https://docs.blamejared.com/1.16/en/vanilla/api/fluid/IFluidStack/). Example : `<fluid:minecraft:water> * 1000`
+* The `nbt` param must be a [IData](https://docs.blamejared.com/1.16/en/vanilla/api/data/IData/). Example : `{tag1: 1}`.  
 * The `tank` param must be a string corresponding to a tank id defined in a custom machine json [Fluid Component](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Component) `tank` property.  
 It is optional and the default value is no specific slot.
 * The `tag` param must be a [CT fluid tag brackets](https://docs.blamejared.com/1.16/en/tutorial/IntroductionToScripting/WhatAreBracketHandlers/#tag-format). Example : `<tag:fluid:minecraft:water>`
