@@ -16,8 +16,28 @@ Just remember that all the machines jsons should be under the machines folder.
 
 Each machines should have a name, this name will be the in game name for the machine item and block. 
 
-It can be any String or a lang file key if you want to support diferents languages.
+It can be any String or a lang file key if you want to support differents languages.
 
 The name defined in the machine json like this : `"name": "My Machine"`
 
-Just put that in the machine json.
+Just put that in the machine json and the machine name, displayed in the item tooltip, in Jei and The One Probe will be `My Machine`.
+
+You can also use a Minecraft Json Text instead, to enable advanced formatting and coloring options.
+
+Example:
+```json
+"name": {
+    "text": "My Machine",
+    "color": "red"
+}
+```
+To color the machine name in red.
+
+Available formatting options are:
+* bold (true/false)
+* italic (true/false)
+* underlined (true/false)
+* strikethrough (true/false)
+* obfuscated (true/false)
+* color ("color_name" or #1515645 some integer value)
+* font (custom font renderer id)
