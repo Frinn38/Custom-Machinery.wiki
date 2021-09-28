@@ -18,7 +18,7 @@ Each machines should have a name, this name will be the in game name for the mac
 
 It can be any String or a lang file key if you want to support differents languages.
 
-The name defined in the machine json like this : `"name": "My Machine"`
+The machine name is defined in the machine json like this : `"name": "My Machine"`
 
 Just put that in the machine json and the machine name, displayed in the item tooltip, in Jei and The One Probe will be `My Machine`.
 
