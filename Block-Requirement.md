@@ -6,17 +6,17 @@ The Requirement type of Block Requirement is : `"type": "custommachinery:block"`
 
 # Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 3 other mandatory properties and 4 optional properties.
+Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 1 other mandatory property and 7 optional properties.
 
 ## action (Mandatory)
 
 Description : Define what will the requirement do. Available actions are:
-* `check` Will only check for the block specified in the `block` property.
+* `check` Will only check for blocks that match the list defined in the `filter` property.
 * `place` Will place the block specified in the `block` property.
-* `replace_break` Will break any block and replace it with the block specified in the `block` property.
-* `replace_destroy` Will destroy any block and replace it with the block specified in the `block` property.
-* `break` Will break the block specified in the `block` property.
-* `destroy` Will destroy the block specified in the `block` property.
+* `replace_break` Will break any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
+* `replace_destroy` Will destroy any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
+* `break` Will break (and drop) a block that match the list defined in the `filter` property.
+* `destroy` Will destroy (no drops) a block that match the list defined in the `filter` property.
 
 `check` will check for the required block each tick of the recipe and stop the processing if it can't find the blocks.
 
@@ -32,14 +32,35 @@ Description : A box where the requirement is allowed to check/place/replace/brea
 
 Example : `"pos": [-1, 0, 1, 1, 0, 3]` The box is a 3x3x1 square behind the machine.
 
-## block (Mandatory)
+## block (optional)
 
 Description : A block id in the format `namespace:id` ex: `minecraft:furnace`.  
 Some additional blockstate properties can be specified in the format `namespace:id[property1=value,property2=value]` ex: `minecraft:furnace[lit=true]`, that way the requirement will only care about vanilla furnaces that are lit, and exclude all other.  
 Some NBT tag can also be specified within `{tag1:value,tag2:value}`.  
-If you're not sure about the syntax, check the vanilla "/setblock" command. It use the same syntax and have autocompletion.
+If you're not sure about the syntax, check the vanilla "/setblock" command. It use the same syntax and have autocompletion.  
+This block will be placed when using `place`, `replace_break` or `replace_destroy` action, for other actions it will be ignored.
+
+Default : `"minecraft:air"` An air block.
 
 Example : `"block": "minecraft:furnace[lit=true,facing=north]` The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
+
+## filter (Optional)
+
+Description : A list of blocks or block tags (can be both) that can't be destroyed by the machine (used as a blacklist as default).  
+The blocks must be specified the same way as in th `block` property (see above) e.g: `modid:block_id[property=value]{nbt=something}`.  
+Block tags must be specified using the # prefix e.g: `#forge:stone`.
+
+Default : empty (All blocks can be destroyed by the machine.
+
+Example: `"filter": ["minecraft:cobblestone", "#forge:stone"]`
+
+## whitelist (Optional)
+
+Description: A boolean, if true the `filter` property list will be used as a whitelist of blocks that can be destroyed instead of a blacklist.
+
+Default: `false` The `filter` property is a blacklist`.
+
+Example: `"whitelist": true` The `filter` property is a whitelist.
 
 ## amount (Optional)
 
