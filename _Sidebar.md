@@ -28,6 +28,8 @@
 
 ## 4. [JEI Recipe GUI](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
 
+## 5. [Catalysts](https://github.com/Frinn38/Custom-Machinery/wiki/Catalysts)
+
 # [Creating a recipe for your machine](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-a-recipe-for-your-machine)
 
 # [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/Recipes)
