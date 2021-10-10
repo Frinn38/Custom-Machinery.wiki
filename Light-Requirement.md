@@ -26,6 +26,8 @@ Example : `"comparator": "=="` The recipe will start only if `machine_light_leve
 
 Description : A boolean, if true the requirement will check the sky light level, if false it will check the block light level.
 
+Note : The maximum sky light level the machine can see is 14.
+
 Default : false - Check the block light level.
 
 Example : `"sky": true` The machine will check the sky light level.
