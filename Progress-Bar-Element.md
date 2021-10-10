@@ -6,7 +6,7 @@ You can add as much Progress Bar Elements as you want but they will all be fille
 
 ## Properties
 
-Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Progress Bar Element have 2 optional property.
+Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Progress Bar Element have 3 optional property.
 
 ### Empty Texture (Optional)
 
@@ -23,6 +23,16 @@ Description : The texture that will be rendered for the filled part of the Progr
 Default : `custommachinery:textures/gui/base_progress_filled.png` The default filled texture provided by Custom Machinery.
 
 Example : `"filledTexture": "namespace:textures/filled_texture.png"` The texture loader will use the file `assets/namespace/textures/filled_texture.png` as the Progress Bar Element filled texture.
+
+### direction
+
+Description : The direction (right/left/top/bottom) of the arrow. When the recipe is processing the arrow will fill to this direction (from the opposite).
+
+Default : `right` The arrow point to the right and is filled from the left to the right.
+
+Example : `"direction": "bottom"` The arrow point to the bottom and is filled from the top to the bottom.
+
+Note : If using custom textures they will not be rotated, but they will be filled according to the specified direction.
 
 ## Note
 
