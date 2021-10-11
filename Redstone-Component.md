@@ -14,7 +14,7 @@ Redstone component is defined with `"type": "custommachinery:redstone"` in the m
 
 Description : Define the redstone signal power needed to pause the machine. Put a number greater than 15 if you want the machine to never pause on redstone signal (since vanilla max redstone power is 15).
 
-Default : 1 The machine will pause at any redstone signal.
+Default : 0 The machine will never pause.
 
 Example : `"powertopause": 5` The machine will pause if a redstone signal of 5 or more is applied to it.
 
