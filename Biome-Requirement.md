@@ -12,17 +12,17 @@ Beside the "type" mandatory property the Biome Requirement have 1 other mandator
 
 Description : A single or array of Biome ID to check if the machine is in or not. The biomes ID must mus be like "minecraft:plains" or any custom biomes. This list may be a whitelist or a blacklist depending of the "blacklist" property.
 
-Default : Empty, so any biomes will be allowed, even in blacklist mode.
+Default : Empty, so any biomes will be allowed if the filter is a whitelist.
 
 Example : `"filter": ["minecraft:savanna"]` The recipe will only run if the machine is in a Savanna biome.
 
 ## blacklist (Optional)
 
-Description : A Boolean value used to define if the "biomes" property should be a blacklist instead of a whitelist.
+Description : A Boolean value used to define if the "filter" property should be a blacklist instead of a whitelist.
 
 Default : false So the "filter" property list will be a whitelist.
 
-Example : `"biomesBlacklist": true` The "filter" property list will be a blacklist.
+Example : `"blacklist": true` The "filter" property list will be a blacklist.
 
 ## jei (Optional)
 
