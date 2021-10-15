@@ -51,6 +51,7 @@
 * [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement)
 * [Structure Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Structure-Requirement)
 * [Loot Table Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Loot-Table-Requirement)
+* [Biome Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Biome-Requirement)
 
 # [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Upgrade-Items)
 
