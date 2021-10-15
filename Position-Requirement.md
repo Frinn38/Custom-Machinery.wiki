@@ -2,7 +2,7 @@ Position Requirement is used to make the Custom Machine Recipe work only in some
 
 The Position Requirement is an **input only** requirement, meaning that you don't have to define the "mode" property. It is used only to restrict or allow the usage of a recipe at certains positions of the world.
 
-The Requirement type of Position Requirement is : "type": "custommachinery:position" Put this in the requirement json to define a Position Requirement.
+The Requirement type of Position Requirement is : `"type": "custommachinery:position"` Put this in the requirement json to define a Position Requirement.
 
 # Properties
 
