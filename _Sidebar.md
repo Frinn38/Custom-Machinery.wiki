@@ -16,15 +16,16 @@
 * [Redstone Component](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Component)
 
 ## 3. [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
-* [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
-* [Text Element](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Element)
-* [Player Inventory Element](https://github.com/Frinn38/Custom-Machinery/wiki/Player-Inventory-Element)
-* [Progress Bar Element](https://github.com/Frinn38/Custom-Machinery/wiki/Progress-Bar-Element)
-* [Status Element](https://github.com/Frinn38/Custom-Machinery/wiki/Status-Element)
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
-* [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
+* [Fuel Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fuel-Element)
+* [Player Inventory Element](https://github.com/Frinn38/Custom-Machinery/wiki/Player-Inventory-Element)
+* [Progress Bar Element](https://github.com/Frinn38/Custom-Machinery/wiki/Progress-Bar-Element)
 * [Reset Element](https://github.com/Frinn38/Custom-Machinery/wiki/Reset-Gui-Element)
+* [Slot Element](https://github.com/Frinn38/Custom-Machinery/wiki/Slot-Element)
+* [Status Element](https://github.com/Frinn38/Custom-Machinery/wiki/Status-Element)
+* [Text Element](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Element)
+* [Texture Element](https://github.com/Frinn38/Custom-Machinery/wiki/Texture-Element)
 
 ## 4. [JEI Recipe GUI](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
 
