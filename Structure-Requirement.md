@@ -17,7 +17,7 @@ Each List of String in the list represent a floor, starting from the bottom and 
 **All String must have the same number of characters, and each floot must have the same number of String**  
 **The pattern must have exactly one 'm' character, representing the machine position.**
 
-Example : `"pattern": [[aaa], [ama], [aaa]]` A 3x1x3 structure of the same block, centered around the machine block.
+Example : `"pattern": [[aaa], [ama], [aaa]]` A 3x3x1 vertical ring structure of the same block, around the machine block.
 
 ## keys (Mandatory)
 
