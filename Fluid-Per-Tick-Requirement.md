@@ -16,21 +16,20 @@ Beside the 2 common mandatory properties ("type" and "mode") the Fluid Per Tick 
 
 ## Fluid (Mandatory)
 
-Description : The registry name of the fluid you want to be consumed/produced by the recipe. It must be specified like namespace:fluid_registry_name with "namespace" being either "minecraft" if the fluid is from vanilla (only "minecraft:water" and "minecraft:lava") or a mod ID if the fluid is from a mod (ex : "mekanism:steam")
+Description : The registry name of the fluid you want to be consumed/produced by the recipe.  
+It must be specified like namespace:fluid_registry_name with "namespace" being either "minecraft" if the fluid is from vanilla (only "minecraft:water" and "minecraft:lava") or a mod ID if the fluid is from a mod (ex : "mekanism:steam").  
+If the requirement mode is `input` you can use a tag here using the # prefix like `#minecraft:water`.
+**If the requirement mode is output you can't use a tag, only fluids are allowed !**
 
-Example : "fluid": "minecraft:lava" The fluid consumed/produced by the recipe will be vanilla lava.
+Example : `"fluid": "minecraft:lava"` The fluid consumed/produced by the recipe will be vanilla lava.
+
+Example with tag : `"fluid": "#minecraft:water"` The recipe will accept any fluid that are in the `minecraft:water` tag.
 
 ## Amount (Mandatory)
 
 Description : An integer that define the amount of the specified fluid you want to be consumed/produced each tick. It can be any positive number but remember that the machine need enough tank capacity to input/output the fluid.
 
 Example : "amount": 1000 The recipe will consume/produce 1000mB of the specified fluid each tick.
-
-## Tag (Optional and for Input Requirement only)
-
-Description : A Fluid Tag ID, the recipe will accept any fluids that match this tag as fluid per tick input.
-
-Example : `"tag": "minecraft:water"` The recipe will accept any fluid that match the vanilla "water" tag as fluid per tick input.
 
 ## Chance (Optional)
 
