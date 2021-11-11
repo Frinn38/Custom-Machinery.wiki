@@ -4,6 +4,9 @@ Progress Bar Elements are defined in json with : `"type": "custommachinery:progr
 
 You can add as much Progress Bar Elements as you want but they will all be filled at the same time since the machine can only process 1 recipe at a time.
 
+When hovering the progress bar in jei with advanced item tooltips enabled (F3 + H), the progress bar tooltip will display the recipe ID.
+You can disable the need of enabling item tooltips in the config by setting `needAdvancedInfoForRecipeID` to false.
+
 ## Properties
 
 Beside the 3 mandatory properties (type/x/y) and the 3 optional properties (width/height/priority) the Progress Bar Element have 3 optional property.
