@@ -18,7 +18,7 @@ Just remember that all the recipe jsons should be under the recipes folder.
 
 # Recipe json properties
 
-The Recipe Json have 3 mandatory properties and an optional one.
+The Recipe Json have 3 mandatory properties and 3 optional properties.
 
 ## Type (Mandatory)
 
@@ -97,6 +97,14 @@ Description : An integer between -2147483648 and 2147483647 that define which re
 Default : 0
 
 Example : `"priority": 1000` This recipe will be loaded before any recipe with a priority < 1000.
+
+## jeiPriority
+
+Description : An integer between -2147483648 and 2147483647 that define which recipe will show first in jei, recipes with higher values will show before recipes with lower values.
+
+Default : 0
+
+Example : `"jeiPriority": 1000"` This recipe will show in jei before any recipes with a priority < 1000.
 
 ## Example
 
