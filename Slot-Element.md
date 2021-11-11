@@ -30,6 +30,10 @@ Note : If a custom texture is provided the Slot Element `width` and `height` pro
 
 Description : If specified the slot will render a "ghost item" (slightly transparent item). The item will not be physically present on the slot (aka the player can't take it out). This can be used, for example, to show a filter. The item must be referenced by it's registry name like `"minecraft:stone"` or `modid:item_name` in general.
 
+This can be a single item, a tag (using "#namespace:id", for example "#forge:stone") or a list of both combined : ["minecraft:diamond", "#forge:stone"].
+
+All possible items will be cycled in the slot as ghost items, the time between each items can be changed in the config file (default : 1 second).
+
 Default : `"minecraft:air"` (no item)
 
 Example : `"item": "minecraft:coal"` A ghost coal item will be shown on the slot.
