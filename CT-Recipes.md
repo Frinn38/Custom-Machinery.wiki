@@ -464,6 +464,8 @@ Use the method below to set the priority of the recipe.
 
 If this method is called several times only the latest will be used.
 
+If this is called **AFTER** `.jei()` (no need to be immediatly after) this will act as the "jeiPriority" instead, defining the priority of the recipe to show in jei instead of the priority to be checked in the machine.
+
 If no priority is set, the default value : `0` will be used.
 
 ```js
