@@ -66,7 +66,7 @@ Machine appearance currently have 5 optional properties :
 This is what will be used by default for properties that are not specified : 
 
 ```json
-{
+"appearance": {
     "block": "custommachinery:block/custom_machine_block",
     "item": "custommachinery:block/custom_machine_block",
     "sound": "",
