@@ -71,12 +71,13 @@ This is what will be used by default for properties that are not specified :
     "item": "custommachinery:block/custom_machine_block",
     "sound": "",
     "lightlevel": 0,
-    "color": 0xFFFFFF,
+    "color": 16777215,
     "hardness": 3.5,
     "resistance": 3.5,
     "tool": "pickaxe",
     "mininglevel": 1
 }
+```
 
 ## Example 1
 
