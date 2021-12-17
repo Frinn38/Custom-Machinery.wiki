@@ -6,7 +6,7 @@ The machines must be specified by their ID, a machine json located in `data/mymo
 
 The `catalysts` can be 1 machine ID or an array.
 
-The machine current machine is already specified by default, you don't need to put it again in that list.
+The current machine is already specified by default, you don't need to put it again in that list.
 
 ### Example
 
