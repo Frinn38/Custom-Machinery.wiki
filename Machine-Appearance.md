@@ -4,6 +4,8 @@ A machine appearance can be defined for each status of the machine : `idle`, `ru
 
 ```json
 "appearance": {
+    "property1": "defaultValue",
+    "property2": 1,
     "idle": {
         "property1": "value",
         "property2": 42
@@ -23,23 +25,15 @@ A machine appearance can be defined for each status of the machine : `idle`, `ru
 }
 ```
 
-* The `idle` status is considered as the default, if one of the other status is not specified the idle one will be used.
-* If the `idle` status is not specified the machine will use the default machine model when idle and for all other **non-specified** status.
+* If a property is not specified for a machine status, the property defined directly inside the `appearance` block is used as default.
 
-If you want the machine appearance to be always the same you can directly put the properties inside the `appearance` block :
-
-```json
-"appearance": {
-    "property1": "value",
-    "property2": 42
-}
-```
+* Basically the properties defined for a specified machine status override the properties defined for the whole appearance, which themselves override the default values for this property.
 
 All of the machine appearance properties are optionals and have default values.
 
 ## Properties
 
-Machine appearance currently have 5 optional properties :
+Machine appearance currently have 10 optional properties :
 
 * [block](https://github.com/Frinn38/Custom-Machinery/wiki/Block), define the appearance of the machine block.
 
@@ -98,9 +92,7 @@ The machine whith this machine appearance will have the appearance of a TNT bloc
 
 ```json
 "appearance": {
-    "idle": {
-        "block": "minecraft:furnace"
-    },
+    "block": "minecraft:furnace",
     "running": {
         "block": "minecraft:furnace[lit=true]",
         "lightmode": 15
