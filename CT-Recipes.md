@@ -407,11 +407,13 @@ Example: `custommachinery:my_test_loottable` point to a file in `data/custommach
 .checkDrops(filter, amount, radius, whitelist)
 
 .consumeDropOnStart(item, amount, radius)
+//Consume any drop at the end of the recipe.
 .consumeDropOnStart(amount, radius)
 .consumeDropsOnStart(filter, amount, radius)
 .consumeDropsOnStart(filter, amount, radius, whitelist)
 
 .consumeDropOnEnd(item, amount, radius)
+//Consume any drop at the end of the recipe.
 .consumeDropOnEnd(amount, radius)
 .consumeDropsOnEnd(filter, amount, radius)
 .consumeDropsOnEnd(filter, amount, radius, whitelist)
