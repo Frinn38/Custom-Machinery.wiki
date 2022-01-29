@@ -61,6 +61,8 @@ Machine appearance currently have 5 optional properties :
 
 `tool_type` and `mining_level` properties can be extended to other mod tools, if they use the vanilla system to register their tool type and level.
 
+* [Shape](https://github.com/Frinn38/Custom-Machinery/wiki/Shape), The collision shape of the machine. For entities, particles and interactions.
+
 ## Default Machine Appearance
 
 This is what will be used by default for properties that are not specified : 
