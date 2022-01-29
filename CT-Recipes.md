@@ -393,6 +393,40 @@ Example: `custommachinery:my_test_loottable` point to a file in `data/custommach
 * The `luck` param must be a float. Default is 0.0 and it can be used in the loot table to alter the quantity of generated items.
 </p></details>
 
+<details><summary>Drop</summary><p>
+
+#### Use one of these methods to add a [Drop Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Drop-Requirement) to the recipe.
+
+```js
+//Check for a specific item.
+.checkDrop(item, amount, radius)
+//Check for any item.
+.checkAnyDrop(amount, radius)
+//Check for a list of items.
+.checkDrops(filter, amount, radius)
+.checkDrops(filter, amount, radius, whitelist)
+
+.consumeDropOnStart(item, amount, radius)
+.consumeDropOnStart(amount, radius)
+.consumeDropsOnStart(filter, amount, radius)
+.consumeDropsOnStart(filter, amount, radius, whitelist)
+
+.consumeDropOnEnd(item, amount, radius)
+.consumeDropOnEnd(amount, radius)
+.consumeDropsOnEnd(filter, amount, radius)
+.consumeDropsOnEnd(filter, amount, radius, whitelist)
+
+.dropItemOnStart(item)
+.dropItemOnEnd(item)
+```
+
+* The `item` param must be an [IItemStack](https://docs.blamejared.com/1.16/en/vanilla/api/items/IItemStack/). Example : `<item:minecraft:diamond> * 5`
+* The `amount` param must be a positive integer, it represents the amount of items checked/consumed.
+* The `radius` param must be a positive integer, it represents the maximum distance to the machine the items will be searched.
+* The `filter` param must be an array of [IItemStack](https://docs.blamejared.com/1.16/en/vanilla/api/items/IItemStack/). Example : `[<item:minecraft:diamond> * 5, <item:minecraft:cobblestone>]`. It represents a whitelist of items to search.
+* The `whitelist` param must be a boolean, if set to `false` the filter will be a blacklist instead of a whitelist.
+</p></details>
+
 ## Requirements special properties
 
 Some requirements (almost all) have various properties that can change its behaviour.
@@ -413,6 +447,7 @@ If the latest added requirement doesn't support the property an error will be lo
 
 #### Supported requirements : 
 * Command
+* Drop
 * Durability
 * Energy
 * Energy Per Tick
@@ -431,6 +466,7 @@ If the latest added requirement doesn't support the property an error will be lo
 
 #### Supported requirements : 
 * Block
+* Drop
 * Command
 * Effect
 * Entity
@@ -456,6 +492,8 @@ The requirement will only execute its action after the specified delay.
 
 #### Supported requirements : 
 * Block
+* Command
+* Drop
 </p></details>
 
 ## Priority
