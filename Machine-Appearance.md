@@ -77,7 +77,8 @@ This is what will be used by default for properties that are not specified :
     "hardness": 3.5,
     "resistance": 3.5,
     "tool": "pickaxe",
-    "mininglevel": 1
+    "mininglevel": 1,
+    "shape": [[0, 0, 0, 1, 1, 1]]
 }
 ```
 
