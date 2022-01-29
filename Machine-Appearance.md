@@ -55,11 +55,11 @@ Machine appearance currently have 5 optional properties :
 
 * `resistance`, a float used to calculate the machine explosion resistance. Default : 3.5
 
-* `tool`, the required tool type to break the machine. The machine will still be breakable with other tools or bare hands but it will be much slower and will not drop the machine block (its contents will still be dropped). Default : `pickaxe`. Available values : `shovel`, `pickaxe`, `axe`, `hoe`, `sword` and `hand`.
+* `tool_type`, the required tool type to break the machine. The machine will still be breakable with other tools or bare hands but it will be much slower and will not drop the machine block (its contents will still be dropped). Default : `pickaxe`. Available values : `shovel`, `pickaxe`, `axe`, `hoe`, `sword` and `hand`.
 
-* `mininglevel`, a positive integer that define which tier of the tool is required to break the machine. Default : 1 (stone). Available values : 0 (wood, gold), 1 (stone), 2 (iron), 3 (diamond), 4 (netherite).
+* `mining_level`, a positive integer that define which tier of the tool is required to break the machine. Default : 1 (stone). Available values : 0 (wood, gold), 1 (stone), 2 (iron), 3 (diamond), 4 (netherite).
 
-`tool` and `mininglevel` properties can be extended to other mod tools, if they use the vanilla system to register their tool type and level.
+`tool_type` and `mining_level` properties can be extended to other mod tools, if they use the vanilla system to register their tool type and level.
 
 ## Default Machine Appearance
 
