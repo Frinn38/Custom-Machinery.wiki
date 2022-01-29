@@ -38,6 +38,7 @@
 * [Block Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Block-Requirement)
 * [Command Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Command-Requirement)
 * [Dimension Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Dimension-Requirement)
+* [Drop Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Drop-Requirement)
 * [Durability Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Durability-Requirement)
 * [Effect Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Effect-Requirement)
 * [Energy Requirement](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Requirement)
