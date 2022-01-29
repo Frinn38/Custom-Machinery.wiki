@@ -95,14 +95,27 @@ Example : `"chance": 0.7` The requirement will have 70% chance to be processed.
 
 # Example
 
-A Block Requirement that will make the recipe destroy 1 block of full grown wheat in a 5x5x1 area behind the machine (making a harvester): 
+A Drop Requirement that will make the recipe drop 3 diamonds on the ground at the end of the crafting process with a 33% chance.
 
 ```json
 {
-    "type": "custommachinery:block",
+    "type": "custommachinery:drop",
     "mode": "output",
-    "action": "destroy",
-    "pos": [-2, 0, 1, 2, 0, 5],
-    "block": "minecraft:wheat[age=7]"
+    "action": "produce",
+    "output": "minecraft:diamond",
+    "chance": 0.33
 }
 ```
+
+A drop requirement tha will make the recipe check for 5 items in the `#forge:stone` tag in a 5 blocks radius during all the crafting process.
+
+```json
+{
+    "type": "custommachinery:drop",
+    "mode": "input",
+    "action": "check",
+    "input": "#forge:stone",
+    "amount": 5,
+    "radius": 5
+}
+    
