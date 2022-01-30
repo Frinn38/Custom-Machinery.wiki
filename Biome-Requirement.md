@@ -4,7 +4,7 @@ Biome Requirement is used to make the Custom Machine Recipe work only in some bi
 
 The Biome Requirement is an input only requirement, meaning that you don't have to define the `mode` property. It is used only to restrict or allow the usage of a recipe in certains biomes of the world.
 
-The type of Biome Requirement is : `"custommachinery:biome"` Put this in the requirement json to define a Biome Requirement.
+The type of Biome Requirement is : `"custommachinery:biome"`.
 
 ## Properties
 
