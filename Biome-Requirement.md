@@ -22,32 +22,43 @@ The biome requirement have 2 mandatory properties and 1 optional property.
 
 <details><summary>Filter</summary><p>
 
-* Name : `"filter"`
+###  Name : `filter`
 
-* Description : A single or array of Biome ID to check if the machine is in or not. The biomes ID must mus be like "minecraft:plains" or any custom biomes. This list may be a whitelist or a blacklist depending of the "blacklist" property.
+###  Description : 
+A single or array of Biome ID to check if the machine is in or not.  
+The biomes ID must mus be like "minecraft:plains" or any custom biomes.  
+This list may be a whitelist or a blacklist depending of the "blacklist" property.
 
-* Default : Empty, so any biomes will be allowed if the filter is a whitelist.
+###  Default : 
+Empty, so any biomes will be allowed if the filter is a whitelist.
 
-* Example : The recipe will only run if the machine is in a Savanna biome.
-
+###  Example : 
 ```json
 "filter": ["minecraft:savanna"]
 ``` 
-
+The recipe will only run if the machine is in a Savanna biome.
 </p></details>
 
 ### Optional properties
 
 <details><summary>Blacklist</summary><p>
 
-Name: `blacklist`
+### Name: `blacklist`
 
-Description : A Boolean value used to define if the "filter" property should be a blacklist instead of a whitelist.
+### Description : 
+A Boolean value used to define if the "filter" property should be a blacklist instead of a whitelist.
 
-Default : false So the "filter" property list will be a whitelist.
+### Default : 
+```json
+"blacklist": false
+```
+The "filter" property will act as a whitelist.
 
-Example : `"blacklist": true` The "filter" property list will be a blacklist.
-
+### Example : 
+```json
+"blacklist": true
+```
+The "filter" property will act as a blacklist.
 </p></details>
 
 ## Example
