@@ -15,6 +15,7 @@ The Command Requirement have 3 mandatory properties and 3 optional properties.
 ### Mandatory properties
 
 <details><summary>Type</summary><p>
+
 ```json
 "type": "custommachinery:command"
 ```
