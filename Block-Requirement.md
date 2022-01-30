@@ -8,7 +8,7 @@ The Requirement type of Block Requirement is : `"custommachinery:block"`.
 
 ## Properties
 
-The Block Requirement have 3 mandatory properties and 7 optional properties.
+The Block Requirement have 3 mandatory properties and 6 optional properties.
 
 ### Mandatory properties
 
