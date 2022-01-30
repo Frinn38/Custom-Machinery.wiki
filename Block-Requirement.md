@@ -8,7 +8,7 @@ The Requirement type of Block Requirement is : `"custommachinery:block"`.
 
 ## Properties
 
-The Block Requirement have 3 mandatory properties and 6 optional properties.
+The Block Requirement have 4 mandatory properties and 6 optional properties.
 
 ### Mandatory properties
 
@@ -16,6 +16,22 @@ The Block Requirement have 3 mandatory properties and 6 optional properties.
 ```json
 "type": "custommachinery:block"
 ```
+</p></details>
+
+<details><summary>Mode</summary><p>
+
+### Name : `mode`
+
+### Description : 
+Define when the requirement will be processed.
+* `input` The requirement will be processed at the start of the crafting process.
+* `output` The requirement will be processed at the end of the crafting process.
+
+### Example : 
+```json
+"mode": "input"
+```
+The requirement will be processed at the start of the crafting process.
 </p></details>
 
 <details><summary>Action</summary><p>
