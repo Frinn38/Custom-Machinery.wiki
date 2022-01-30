@@ -1,22 +1,36 @@
+## Description
+
 Block Requirement is used to check/place/replace/break/destroy some blocks nearby the machine.
 
 This requirement is available in both `input` and `output` modes.
 
-The Requirement type of Block Requirement is : `"type": "custommachinery:block"` Put this in the requirement json to define a Block Requirement.
+The Requirement type of Block Requirement is : `"custommachinery:block"`.
 
-# Properties
+## Properties
 
-Beside the 2 common mandatory properties ("type" and "mode") the Block Requirement also have 1 other mandatory property and 7 optional properties.
+The Block Requirement have 3 mandatory properties and 7 optional properties.
 
-## action (Mandatory)
+### Mandatory properties
 
-Description : Define what will the requirement do. Available actions are:
-* `check` Will only check for blocks that match the list defined in the `filter` property.
-* `place` Will place the block specified in the `block` property.
-* `replace_break` Will break any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
-* `replace_destroy` Will destroy any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
-* `break` Will break (and drop) a block that match the list defined in the `filter` property.
-* `destroy` Will destroy (no drops) a block that match the list defined in the `filter` property.
+<details><summary>Type</summary><p>
+```json
+"type": "custommachinery:block"
+```
+</p></details>
+
+<details><summary>Action</summary><p>
+
+### Name : `action`
+
+### Description : 
+
+Define what will the requirement do. Available actions are:
+  * `check` Will only check for blocks that match the list defined in the `filter` property.
+  * `place` Will place the block specified in the `block` property.
+  * `replace_break` Will break any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
+  * `replace_destroy` Will destroy any block that match the list defined in the `filter` property and replace it with the block specified in the `block` property.
+  * `break` Will break (and drop) a block that match the list defined in the `filter` property.
+  * `destroy` Will destroy (no drops) a block that match the list defined in the `filter` property.
 
 `check` will check for the required block each tick of the recipe and stop the processing if it can't find the blocks.
 
@@ -24,83 +38,167 @@ Description : Define what will the requirement do. Available actions are:
 
 Difference between `break` and `destroy` is that break drop loots and destroy doesn't.
 
-Example : `"action": "place"`
+### Example : 
+```json
+"action": "place"
+```
+The requirement will place a block.
+</p></details>
 
-## pos (Mandatory)
+<details><summary>Pos</summary><p>
 
-Description : A box where the requirement is allowed to check/place/replace/break/destroy blocks. The box is specified with an array of 6 integers that define each faces position: `[left, bottom, front, right, up, back]`. The box is centered on the machine position, meaning that `[0, 0, 0, 0, 0, 0]` represent the machine block and `[-1, -1, -1, 1, 1, 1]` represent a 3x3 cube with the center block being the machine.
+### Name : `pos`
 
-Example : `"pos": [-1, 0, 1, 1, 0, 3]` The box is a 3x3x1 square behind the machine.
+### Description : 
+A box where the requirement is allowed to check/place/replace/break/destroy blocks.  
+The box is specified with an array of 6 integers that define each faces position: `[left, bottom, front, right, up, back]`.  
+The box is centered on the machine position, meaning that `[0, 0, 0, 0, 0, 0]` represent the machine block and `[-1, -1, -1, 1, 1, 1]` represent a 3x3 cube with the center block being the machine.  
+You can use the in-game box creation tool item to help creating a box.
 
-## block (optional)
+### Example : 
+```json
+"pos": [-1, 0, 1, 1, 0, 3]
+```
+The box is a 3x3x1 square behind the machine.
+</p></details>
 
-Description : A block id in the format `namespace:id` ex: `minecraft:furnace`.  
+### Optional properties
+
+<details><summary>Block</summary><p>
+
+### Name : `block`
+
+### Description : 
+A block id in the format `namespace:id` ex: `minecraft:furnace`.  
 Some additional blockstate properties can be specified in the format `namespace:id[property1=value,property2=value]` ex: `minecraft:furnace[lit=true]`, that way the requirement will only care about vanilla furnaces that are lit, and exclude all other.  
 Some NBT tag can also be specified within `{tag1:value,tag2:value}`.  
 If you're not sure about the syntax, check the vanilla "/setblock" command. It use the same syntax and have autocompletion.  
 This block will be placed when using `place`, `replace_break` or `replace_destroy` action, for other actions it will be ignored.
 
-Default : `"minecraft:air"` An air block.
+### Default : 
+```json
+"block": "minecraft:air"
+```
+ An air block. Meaning that the requirement can't place or break blocks.
 
-Example : `"block": "minecraft:furnace[lit=true,facing=north]` The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
+### Example : 
+```json
+"block": "minecraft:furnace[lit=true,facing=north]"
+```
+The requirement will do it's action only on vanilla furnaces that are lit and placed facing the north.
+</p></details>
 
-## filter (Optional)
+<details><summary>Filter</summary><p>
 
-Description : A list of blocks or block tags (can be both) that can't be destroyed by the machine (used as a blacklist as default).  
+### Name : `filter`
+
+### Description : 
+A list of blocks or block tags (can be both) that can't be destroyed by the machine (used as a blacklist as default).  
 The blocks must be specified the same way as in th `block` property (see above) e.g: `modid:block_id[property=value]{nbt=something}`.  
 Block tags must be specified using the # prefix e.g: `#forge:stone`.
 
-Default : empty (All blocks can be destroyed by the machine.
+### Default : 
+empty (All blocks can be destroyed by the machine.
 
-Example: `"filter": ["minecraft:cobblestone", "#forge:stone"]`
+### Example : 
+```json
+"filter": ["minecraft:cobblestone", "#forge:stone"]
+```
+Allow only vanilla cobblestone or blocks in the #forge:stone tag to be checked or broken by the machine.
+</p></details>
 
-## whitelist (Optional)
+<details><summary>Whitelist</summary><p>
 
-Description: A boolean, if true the `filter` property list will be used as a whitelist of blocks that can be destroyed instead of a blacklist.
+### Name : `whitelist`
 
-Default: `false` The `filter` property is a blacklist`.
+### Description : 
+A boolean, if true the `filter` property list will be used as a whitelist of blocks that can be destroyed instead of a blacklist.
 
-Example: `"whitelist": true` The `filter` property is a whitelist.
+### Default : 
+```json
+"whitelist": false
+```
+The `filter` property will act as a blacklist`.
 
-## amount (Optional)
+### Example : 
+```json
+"whitelist": true
+```
+The `filter` property will act as a whitelist.
 
-Description : The amount of blocks to check/place/replace/break/destroy. All blocks must be in the box defined in the `pos` property and match the block defined in the `block` property.
+</p></details>
 
-Default : 1 - Check/place/replace/break/destroy only 1 block.
+<details><summary>Amount</summary><p>
 
-Example : `"amount": 9` Check/place/replace/break/destroy 9 blocks, if that amount is not respected the processing will not start.
+### Name : `amount`
 
-## comparator (Optional)
+### Description : 
+The amount of blocks to check/place/replace/break/destroy.  
+All blocks must be in the box defined in the `pos` property and match the block defined in the `block` property.
 
-Description : A [Comparator](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode) used only for the `check` action, the recipe will be processed only if `found_blocks_amount [comparator] specified_amount`. Where specified_amount is defined in the `amount` property.
+### Default : 
+```json
+"amount": 1
+```
+The requirement will check/place/replace/break/destroy only 1 block.
 
-Default : ">=" The recipe will be processed only if `found_blocks_amount >= specified_amount`.
+### Example : 
+```json
+"amount": 9
+```
+The requirement will check/place/replace/break/destroy 9 blocks.  
+If that amount is not respected the processing will not start.
+</p></details>
 
-Example : `"comparator": "=="` The recipe will be processed only if `found_blocks_amount == specified_amount`.
+<details><summary>Comparator</summary><p>
 
-Note : With the place/replace_break/replace_destroy/break/destroy actions this property have no effect, the found_blocks_amount MUST be greater or equals to the specified_amount or the recipe will not be processed.
+### Name : `comparator`
+ 
+### Description : 
+A [Comparator](https://github.com/Frinn38/Custom-Machinery/wiki/Comparator-Mode) used only for the `check` action, the recipe will be processed only if `found_blocks_amount [comparator] specified_amount`, Where specified_amount is defined in the `amount` property.
 
-## delay (Optional)
+### Default : 
+```json
+"comparator": ">="
+```
+The recipe will be processed only if `found_blocks_amount >= specified_amount`.
 
-Description : A double value, between 0.0 and 1.0 that represents at which time of the recipe the requirement action must be executed.  
+### Example : 
+```json
+"comparator": "=="
+```
+The recipe will be processed only if `found_blocks_amount == specified_amount`.
+
+### Note : 
+With the place/replace_break/replace_destroy/break/destroy actions this property have no effect, the found_blocks_amount MUST be greater or equals to the specified_amount or the recipe will not be processed.
+</p></details>
+
+<details><summary>Delay</summary><p>
+
+### Name : `delay`
+
+### Description : 
+A double value, between 0.0 and 1.0 that represents at which time of the recipe the requirement action must be executed.  
 A delay of 0.5 represent half of the recipe, 0.25 a quarter etc...
 
-Default : 0 (The requirement action will be executed on start if mode is input or on end if mode is output)
+### Default : 
+```json
+"delay": 0
+```
+The requirement action will be executed on start if mode is input or on end if mode is output.
 
-Example : `"delay": 0.33` The requirement action will be executed when the recipe progress time is at (approximatively) a third of the recipe total duration.
+### Example : 
+```json
+"delay": 0.33
+```
+The requirement action will be executed when the recipe progress time is at (approximatively) a third of the recipe total duration.
 
-Note : If delay is specified the requirement will be only executed at the specified delay, independantly of the mode property.  
+### Note : 
+If delay is specified the requirement will be only executed at the specified delay, independantly of the mode property.  
 This property have no effect if the `action` is set to `check` as this action is executed each tick of the recipe.
+</p></details>
 
-## jei (Optional)
-
-Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
-
-Default : true (The requirement will display)
-
-Example : `"jei": false` (The requirement will not display)
-
-# Example
+## Example
 
 A Block Requirement that will make the recipe destroy 1 block of full grown wheat in a 5x5x1 area behind the machine (making a harvester): 
 
