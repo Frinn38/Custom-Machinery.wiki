@@ -10,7 +10,7 @@ The Requirement type of Command Requirement is : `"custommachinery:command"`.
 
 ## Properties
 
-The Command Requirement have 3 mandatory properties and 4 optional properties.
+The Command Requirement have 3 mandatory properties and 3 optional properties.
 
 ### Mandatory properties
 
