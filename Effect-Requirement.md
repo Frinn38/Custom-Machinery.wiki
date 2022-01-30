@@ -1,66 +1,132 @@
+## Description
+
 Effect Requirement is used to make the Custom Machine give effects to entities.
 
 This requirement doesn't have a mode and will never stop the processing of a recipe.
 
 The effect can be given every tick or only at the end of the crafting process (see the `finish` property below).
 
-The Requirement type of Effect Requirement is : `"type": "custommachinery:effect"` Put this in the requirement json to define a Effect Requirement.
+The requirement type of effect requirement is : `"custommachinery:effect"`.
 
-# Properties
+## Properties
 
-Beside the `type` mandatory property the Effect Requirement have 3 other mandatory properties and 4 optional properties.
+The effect requirement have 4 mandatory properties and 3 optional properties.
 
-## Effect (Mandatory)
+### Mandatory properties
 
-Description : An effect ID, it can be any registered effect modded or vanilla. The effect ID must be defined by `nemaspace:id` like `minecraft:levitation` for example.
+<details><summary>Type</summary><p>
 
-Example : `"effect": "minecraft:strength"` The requirement will apply a vanilla Strength effect.
+```json
+"type": "custommachinery:effect"
+```
+</p></details>
 
-## Time (Mandatory)
+<details><summary>Effect</summary><p>
 
-Description : A positive integer that define the duration in ticks of the effect.
+### Name : `effect`
 
-Example : `"time": 100` The effect duration will be 100 ticks -> 5 seconds.
+### Description : 
+An effect ID, it can be any registered effect modded or vanilla.  
+The effect ID must be defined by `nemaspace:id` like `minecraft:levitation` for example.
 
-## Radius (Mandatory)
+### Example : 
+```json
+"effect": "minecraft:strength"
+```
+The requirement will apply a vanilla Strength effect.
+</p></details>
 
-Description : A positive integer that define the radius around the machine where the effect will be applied. The radius is in block size and is a circle.
+<details><summary>Time</summary><p>
 
-Example : `"radius": 10` The effect will be applied in all entities whithin 10 blocks of the machine.
+### Name : `time`
 
-## Level (Optional)
+### Description : 
+A positive integer that define the duration in ticks of the effect.
 
-Description : A positive integer that define level of the effect, vanilla hardcode the effect level limit at 255.
+### Example : 
+```json
+"time": 100
+```
+The effect duration will be 100 ticks -> 5 seconds.
+</p></details>
 
-Default : 1
+<details><summary>Radius</summary><p>
 
-Example : `"level": 4` The effect will be applied at level 4.
+### Name : `radius`
 
-## Filter (Optional)
+### Description : 
+A positive integer that define the radius around the machine where the effect will be applied.  
+The radius is in block size and is a circle.
 
-Description : An array of entity ID that can have the effect applied. Any registered entity ID can be used here and must be specified in the format `namespace:id` like `minecraft:zombie` for example.
+### Example : 
+```json
+"radius": 10
+```
+The effect will be applied in all entities whithin 10 blocks of the machine.
+</p></details>
 
-Default : empty (Any entity can have the effect applied)
+### Optional properties
 
-Example : `["minecraft:zombie", "minecraft:villager"]` The effect will only be given to vanilla zombies and villagers. The `[]` are required even if only one entity ID is specified.
+<details><summary>Level</summary><p>
 
-## Finish (Optional)
+### Name : `level`
 
-Description : A boolean, if true the effect will only be applied at the end of the crafting process, if false the effect will be applied each tick while the machine is running.
+### Description : 
+A positive integer that define level of the effect, vanilla hardcode the effect level limit at 255.
 
-Default : false
+### Default : 
+```json
+"level": 1
+```
+The effect will be applied at level 1.
 
-Example : `"finish": true`
+### Example : 
+```json
+"level": 4
+```
+The effect will be applied at level 4.
+</p></details>
 
-## jei (Optional)
+<details><summary>Filter</summary><p>
 
-Description : A boolean, if false the requirement will not display in jei, if true it will display as a little green "+" below the recipe.
+### Name : `filter`
 
-Default : true (The requirement will display)
+### Description : 
+An array of entity ID that can have the effect applied.  
+Any registered entity ID can be used here and must be specified in the format `namespace:id` like `minecraft:zombie` for example.
 
-Example : `"jei": false` (The requirement will not display)
+### Default : 
+Empty, any entity can have the effect applied.
 
-# Example
+### Example : 
+```json
+"filter": ["minecraft:zombie", "minecraft:villager"]
+```
+The effect will only be given to vanilla zombies and villagers.  
+The `[]` are not required if only one entity ID is specified.
+</p></details>
+
+<details><summary>Finish</summary><p>
+
+### Name : `finish`
+
+### Description : 
+A boolean, if true the effect will only be applied at the end of the crafting process, if false the effect will be applied each tick while the machine is running.
+
+Default : 
+```json
+"finish": false
+```
+The effect is applied each tick of the crafting process.
+
+### Example : 
+```json
+"finish": true
+```
+The effect is applied only once, at the end of the crafting process.
+</p></details>
+
+## Example
 
 An Effect Requirement that add a 10 seconds, level 2 absorption effect to all players (and only players) in an area of 50 blocks at the end of the recipe: 
 
