@@ -17,6 +17,7 @@
 * [Redstone Component](https://github.com/Frinn38/Custom-Machinery/wiki/Redstone-Component)
 
 ## 3. [Machine GUI](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
+* [Dump Element](https://github.com/Frinn38/Custom-Machinery/wiki/Dump-Element)
 * [Energy Element](https://github.com/Frinn38/Custom-Machinery/wiki/Energy-Element)
 * [Fluid Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fluid-Element)
 * [Fuel Element](https://github.com/Frinn38/Custom-Machinery/wiki/Fuel-Element)
