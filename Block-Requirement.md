@@ -13,6 +13,7 @@ The Block Requirement have 4 mandatory properties and 6 optional properties.
 ### Mandatory properties
 
 <details><summary>Type</summary><p>
+
 ```json
 "type": "custommachinery:block"
 ```
