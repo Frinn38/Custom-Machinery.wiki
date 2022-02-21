@@ -120,7 +120,7 @@ empty (All blocks can be destroyed by the machine.
 ```json
 "filter": ["minecraft:cobblestone", "#forge:stone"]
 ```
-Allow only vanilla cobblestone or blocks in the #forge:stone tag to be checked or broken by the machine.
+Allow all blocks but vanilla cobblestone or blocks in the #forge:stone tag to be checked or broken by the machine.
 </p></details>
 
 <details><summary>Whitelist</summary><p>
