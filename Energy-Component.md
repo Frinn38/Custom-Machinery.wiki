@@ -14,7 +14,7 @@ Description : An integer that represent the amount of energy the machine can sto
 
 Example : `"capacity": 10000` The machine will be able to store 10000FE.
 
-### Max Input (Optional)
+### maxInput (Optional)
 
 Description : An integer that represent the max FE that can be input in the machine during a single tick.
 
@@ -22,13 +22,13 @@ Default : The `capacity` of the machine.
 
 Example : `"maxInput": 1000` The machine can accept 1000FE/tick.
 
-### Max Output (Optional)
+### maxOutput (Optional)
 
 Description : An integer that represent the max FE that can be output in the machine during a single tick.
 
 Default : The `capacity` of the machine.
 
-Example : `"maxInput": 1000` The machine can give 1000FE/tick.
+Example : `"maxOutput": 1000` The machine can give 1000FE/tick.
 
 ## Example
 
