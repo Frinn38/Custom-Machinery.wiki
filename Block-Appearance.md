@@ -38,11 +38,11 @@ Example :
 
 ```json
 "appearance": {
-    "block": "custommachinery:machines/my_model"
+    "block": "custommachinery:machine/my_model"
 }
 ```
 
-That way the machine will use the file located in `assets/custommachinery/models/machines/my_model.json` as the machine model.
+That way the machine will use the file located in `assets/custommachinery/models/machine/my_model.json` as the machine model.
 
 **Adding a new custom model inside that directory will require a game restart**
 
