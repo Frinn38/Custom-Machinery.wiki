@@ -30,9 +30,9 @@ The model must be a Minecraft type json model, if you are not familiar with this
 
 The model **MUST** be loaded in-game using either a ResourcePack or a Resource Loader mod like Open Loader.
 
-The model **MUST** be located in assets/namespace/models/machine any other model location such as assets/namespace/models/block will not work.
+The model **MUST** be located in `assets/namespace/models/machine` any other model location such as assets/namespace/models/block will not work.
 
-Example : A model located in assets/namespace/models/machine/my_machine.json must be defined as namespace:machine/my_machine, the model loader will search for files in the models folder and it's subfolders and will also add the .json so you don't have to.
+Example : A model located in `assets/namespace/models/machine/my_machine.json` must be defined as `namespace:machine/my_machine`, the model loader will search for files in the models folder and it's subfolders and will also add the .json so you don't have to.
 
 Example : 
 
