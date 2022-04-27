@@ -63,6 +63,7 @@
 # [Crafttweaker Integration](https://github.com/Frinn38/Custom-Machinery/wiki/Crafttweaker-Integration)
 * [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Recipes)
 * [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine-Upgrades)
+* [Function requirement Context](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Context)
 
 # [KubeJS Integration](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Integration)
 * [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Recipes)
