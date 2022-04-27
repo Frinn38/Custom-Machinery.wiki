@@ -27,7 +27,7 @@ This value does not take into account any speed modifiers applied to the machine
 ### Name : `tile`
 
 ### Description : 
-Return a [MCTileEntity](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine), you can use it to get various informations about the machine, see the linked CT wiki page.
+Return a [MCTileEntity](https://docs.blamejared.com/1.16/en/vanilla/api/tileentity/MCTileEntity), you can use it to get various informations about the machine, see the linked CT wiki page.
 
 ### Example
 
@@ -44,7 +44,7 @@ Return a [MCTileEntity](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Mach
 ### Name : `machine`
 
 ### Description : 
-Return a [Custom Machine](https://docs.blamejared.com/1.16/fr/vanilla/api/tileentity/MCTileEntity), you can use it to check, input and output energy, fluids and items from/to the machine.
+Return a [Custom Machine](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Machine), you can use it to check, input and output energy, fluids and items from/to the machine.
 
 ### Example
 
