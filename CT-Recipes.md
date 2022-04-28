@@ -465,7 +465,7 @@ import mods.custommachinery.Machine;
 * The passed function MUST return a Result.
 * Valid results are : `Result.success()` and `Result.error("Error message")`
 * Context has various methods for interacting with the machine, see [it's wiki page](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Context)
-* The function can be delayed, put `.delay(delay)` directly after any `.requireFunctionXXX()` call to make the function be executed at the specifie delay.
+* The function can be delayed, put `.delay(delay)` directly after any `.requireFunctionXXX()` call to make the function be executed at the specified delay.
 
 Example : 
 ```js
@@ -515,29 +515,6 @@ If the latest added requirement doesn't support the property an error will be lo
 * Item
 </p></details>
 
-<details><summary>Hide</summary><p>
-
-#### Use this method to hide the latest added requirement in jei.
-
-```js
-.hide()
-```
-
-#### Supported requirements : 
-* Block
-* Drop
-* Command
-* Effect
-* Entity
-* Fuel
-* Light
-* Position
-* Redstone
-* Structure
-* Time
-* Weather
-</p></details>
-
 <details><summary>Delay</summary><p>
 
 #### Use this method to set a delay for the requirement action. 
@@ -553,6 +530,7 @@ The requirement will only execute its action after the specified delay.
 * Block
 * Command
 * Drop
+* Function
 </p></details>
 
 ## Priority
