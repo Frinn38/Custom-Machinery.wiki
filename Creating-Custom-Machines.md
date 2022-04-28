@@ -10,34 +10,49 @@ You can put any number of machines under the same namespace or separate them.
 
 You can also use subfolders like : `datapacks/(my_datapack)/data/(some_namespace)/machines/tier1/(my_machine).json` so the machine ID will be `namespace:tier1/my_machine`
 
-Just remember that all the machines jsons should be under the machines folder.
+Just remember that all the machines jsons should be under the machines folder.^
 
-## The machine name
+## Machine properties
 
-Each machines should have a name, this name will be the in game name for the machine item and block. 
+The machine json has 2 mandatory properties and 5 optional properties.
 
-It can be any String or a lang file key if you want to support differents languages.
+### Mandatory properties
 
-The machine name is defined in the machine json like this : `"name": "My Machine"`
+<details><summary>Name</summary><p>
 
-Just put that in the machine json and the machine name, displayed in the item tooltip, in Jei and The One Probe will be `My Machine`.
+### Name : `name`
 
-You can also use a Minecraft Json Text instead, to enable advanced formatting and coloring options.
+### Description : 
+The name of the machine, not to be confused with the ID of the machine (which is the path to the machine json).
+It will be the name of both the machine item and the jei category for this machine recipes.
+It will also be displayed in The One Probe when the player is pointing the machine block.
+The specified name must be a string, any characters are allowed (as long as minecraft can parse it), it can also be a lang key or a Text Component to add more customization options.
 
-Example:
-```json
+### Examples : 
+
+```json5
+//Raw string
+"name": "My cool machine"
+
+//Lang key
+"name": "machine.example.cool"
+
+//Text component
 "name": {
-    "text": "My Machine",
+    "text": "My cool machine",
     "color": "red"
 }
 ```
-To color the machine name in red.
+</p></details>
 
-Available formatting options are:
-* bold (true/false)
-* italic (true/false)
-* underlined (true/false)
-* strikethrough (true/false)
-* obfuscated (true/false)
-* color ("color_name" or #1515645 some integer value)
-* font (custom font renderer id)
+[Appearance](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Appearance)
+
+### Optional properties
+
+[Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
+
+[Gui](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
+
+[Jei](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
+
+[Catalysts](https://github.com/Frinn38/Custom-Machinery/wiki/Catalysts)
