@@ -465,6 +465,7 @@ import mods.custommachinery.Machine;
 * The passed function MUST return a Result.
 * Valid results are : `Result.success()` and `Result.error("Error message")`
 * Context has various methods for interacting with the machine, see [it's wiki page](https://github.com/Frinn38/Custom-Machinery/wiki/CT-Context)
+* The function can be delayed, put `.delay(delay)` directly after any `.requireFunctionXXX()` call to make the function be executed at the specifie delay.
 
 Example : 
 ```js
