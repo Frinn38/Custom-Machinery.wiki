@@ -69,3 +69,4 @@
 # [KubeJS Integration](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Integration)
 * [Recipes](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Recipes)
 * [Machine Upgrades](https://github.com/Frinn38/Custom-Machinery/wiki/KubeJS-Machine-Upgrades)
+* [Function requirement Machine](https://github.com/Frinn38/Custom-Machinery/wiki/JS-Machine)
