@@ -2,8 +2,8 @@
 
 In this wiki I will explain how to make Custom machines and recipes for them using json.
 
-For creating Custom Machines you can also use the ingame GUI (Work In Progress).
-This GUI is accessible by using the Machine Creator item (Creative only, use /give or creative inventory to get it).
+Custom machines can only be created in json files (datapack).  
+See **[Creating custom machines](https://github.com/Frinn38/Custom-Machinery/wiki/Creating-Custom-Machines)** page to get started.
 
 Recipes however can be created using json, crafttweaker or kubejs.
 
