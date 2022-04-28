@@ -26,7 +26,7 @@ The machine json has 2 mandatory properties and 5 optional properties.
 The name of the machine, not to be confused with the ID of the machine (which is the path to the machine json).
 It will be the name of both the machine item and the jei category for this machine recipes.
 It will also be displayed in The One Probe when the player is pointing the machine block.
-The specified name must be a string, any characters are allowed (as long as minecraft can parse it), it can also be a lang key or a Text Component to add more customization options.
+The specified name must be a string, any characters are allowed (as long as minecraft can parse it), it can also be a lang key or a [Text Component](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Component) to add more customization options.
 
 ### Examples : 
 
@@ -55,7 +55,7 @@ The specified name must be a string, any characters are allowed (as long as mine
 
 ### Description : 
 A list of tooltips that will be displayed when the player cursor hover the machine item in a gui.
-The tooltips can be a raw string or a Text Component.
+The tooltips can be a raw string or a [Text Component](https://github.com/Frinn38/Custom-Machinery/wiki/Text-Component).
 Each tooltips of the list will be displayed in a new line.
 
 ### Examples : 
