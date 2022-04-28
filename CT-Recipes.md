@@ -444,22 +444,22 @@ import mods.custommachinery.Machine;
 //Executed when the machine is idle and search a recipe to process.
 //Returning success will allow the machine to process this recipe (if all other requirements allow it as well).
 //Returning error will prevent the machine to process this recipe (the machine will keep searching for another valid recipe).
-.requireFunctionToStart((ctx as Context) => {})
+.requireFunctionToStart((ctx as Context) => {return Result.success()})
 
 //Executed the first tick of the crafting process.
 //Returning success will allow the machine to continue to process this recipe.
 //Returning error will put the machine in error status and display the provided error message.
-.requireFunctionOnStart((ctx as Context) => {})
+.requireFunctionOnStart((ctx as Context) => {return Result.success()})
 
 //Executed each tick of the crafting process.
 //Returning success will allow the machine to continue to process this recipe.
 //Returning error will put the machine in error status and display the provided error message.
-.requireFunctionEachTick((ctx as Context) => {})
+.requireFunctionEachTick((ctx as Context) => {return Result.success()})
 
 //Executed the last tick of the crafting process.
 //Returning success will allow the machine to continue to process this recipe.
 //Returning error will put the machine in error status and display the provided error message.
-.requireFunctionOnEnd((ctx as Context) => {})
+.requireFunctionOnEnd((ctx as Context) => {return Result.success()})
 ```
 
 * The passed function MUST return a Result.
