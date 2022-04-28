@@ -14,4 +14,4 @@ A full doc of how to make text components using json can be found [on the Minecr
 * `obfuscated` (true/false)
 * `color` ("colorID" or "#RRGGBB" hex format)
 * `font` (custom font id, minecraft only provide "minecraft:default")
-* `children` (a list of text components that will be added after the main text)
+* `children` Not supported !
