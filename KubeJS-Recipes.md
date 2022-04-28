@@ -462,20 +462,18 @@ Note: This has nothing to do with MC functions (or commands), this requirement a
 
 Example : 
 ```js
-import mods.custommachinery.Context;
-import mods.custommachinery.Result;
-import mods.custommachinery.Machine;
+onEvent('recipes', event => {
+	event.recipes.custommachinery.custom_machine("custommachinery:power_crusher", 200)
+	.requireFunctionEachTick(ctx => {
+		var remaining = ctx.machine.addItemToSlot("output1", Item.of("minecraft:diamond", 2), true);
 
-mods.custommachinery.CMRecipeBuilder.create("custommachinery:power_crusher", 100)
-	.requireFunctionOnEnd((ctx as Context) => {
-		var machine = ctx.machine as Machine;
-		var output = machine.addItemToSlot("output1", <item:minecraft:diamond>, false);
-		if(!output.empty)
-			return Result.error("Couldn't put a diamond in output slot.");
-		else
-		    return Result.success();
+		if(item.count == 0) {
+                        ctx.machine.addItemToSlot("output1", Item.of("minecraft:diamond", 2), false);
+			return Result.success();
+                }
+		return Result.error("Can't add 2 diamonds in output slot");
 	})
-	.build();
+})
 ```
 </p></details>
 
