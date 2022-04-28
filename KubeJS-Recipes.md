@@ -426,6 +426,59 @@ Example: `custommachinery:my_test_loottable` point to a file in `data/custommach
 * The `whitelist` param must be a boolean, if set to `false` the filter will be a blacklist instead of a whitelist.
 </p></details>
 
+
+<details><summary>Function</summary><p>
+
+#### Use one of these methods to add a function that must be processed by the machine to continue the recipe.
+
+Note: This has nothing to do with MC functions (or commands), this requirement allow you to make your own code in JavaScript and pass it to be executed by the machine.
+
+```js
+//Executed when the machine is idle and search a recipe to process.
+//Returning success will allow the machine to process this recipe (if all other requirements allow it as well).
+//Returning error will prevent the machine to process this recipe (the machine will keep searching for another valid recipe).
+.requireFunctionToStart(ctx => {return Result.success()})
+
+//Executed the first tick of the crafting process.
+//Returning success will allow the machine to continue to process this recipe.
+//Returning error will put the machine in error status and display the provided error message.
+.requireFunctionOnStart(ctx => {return Result.success()})
+
+//Executed each tick of the crafting process.
+//Returning success will allow the machine to continue to process this recipe.
+//Returning error will put the machine in error status and display the provided error message.
+.requireFunctionEachTick(ctx => {return Result.success()})
+
+//Executed the last tick of the crafting process.
+//Returning success will allow the machine to continue to process this recipe.
+//Returning error will put the machine in error status and display the provided error message.
+.requireFunctionOnEnd(ctx => {return Result.success()})
+```
+
+* The passed function MUST return a Result.
+* Valid results are : `Result.success()` and `Result.error("Error message")`
+* Context has various methods for interacting with the machine, see [it's wiki page](https://github.com/Frinn38/Custom-Machinery/wiki/JS-Context)
+* The function can be delayed, put `.delay(delay)` directly after any `.requireFunctionXXX()` call to make the function be executed at the specified delay.
+
+Example : 
+```js
+import mods.custommachinery.Context;
+import mods.custommachinery.Result;
+import mods.custommachinery.Machine;
+
+mods.custommachinery.CMRecipeBuilder.create("custommachinery:power_crusher", 100)
+	.requireFunctionOnEnd((ctx as Context) => {
+		var machine = ctx.machine as Machine;
+		var output = machine.addItemToSlot("output1", <item:minecraft:diamond>, false);
+		if(!output.empty)
+			return Result.error("Couldn't put a diamond in output slot.");
+		else
+		    return Result.success();
+	})
+	.build();
+```
+</p></details>
+
 ## Requirements special properties
 
 Some requirements (almost all) have various properties that can change its behaviour.
@@ -455,29 +508,6 @@ If the latest added requirement doesn't support the property an error will be lo
 * Item
 </p></details>
 
-<details><summary>Hide</summary><p>
-
-#### Use this method to hide the latest added requirement in jei.
-
-```js
-.hide()
-```
-
-#### Supported requirements : 
-* Block
-* Command
-* Drop
-* Effect
-* Entity
-* Fuel
-* Light
-* Position
-* Redstone
-* Structure
-* Time
-* Weather
-</p></details>
-
 <details><summary>Delay</summary><p>
 
 #### Use this method to set a delay for the requirement action. 
@@ -493,6 +523,7 @@ The requirement will only execute its action after the specified delay.
 * Block
 * Command
 * Drop
+* Function
 </p></details>
 
 ## Priority
