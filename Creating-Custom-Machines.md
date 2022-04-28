@@ -49,6 +49,44 @@ The specified name must be a string, any characters are allowed (as long as mine
 
 ### Optional properties
 
+<details><summary>Tooltips</summary><p>
+
+### Name : `tooltips`
+
+### Description : 
+A list of tooltips that will be displayed when the player cursor hover the machine item in a gui.
+The tooltips can be a raw string or a Text Component.
+Each tooltips of the list will be displayed in a new line.
+
+### Examples : 
+
+```json5
+//Raw string
+"tooltips": "That machine is really cool"
+
+//List of strings
+"tooltips": ["That machine is really cool", "Try it and see"]
+
+//Text component
+"tooltips": {
+    "text": "That machine is really cool",
+    "color": "red"
+}
+
+//List of text components
+"tooltips": [
+    {
+        "text": "That machine is really cool",
+        "color": "red"
+    },
+    {
+        "text": "Try it and see",
+        "bold": true
+    }
+]
+```
+</p></details>
+
 [Components](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-Components)
 
 [Gui](https://github.com/Frinn38/Custom-Machinery/wiki/Machine-GUI)
@@ -56,3 +94,23 @@ The specified name must be a string, any characters are allowed (as long as mine
 [Jei](https://github.com/Frinn38/Custom-Machinery/wiki/JEI-Recipe-GUI)
 
 [Catalysts](https://github.com/Frinn38/Custom-Machinery/wiki/Catalysts)
+
+## Empty template
+
+An empty template of a machine json with all it's properties.
+
+```json
+{
+    "name": "",
+    "appearance": {},
+    "tooltips": [],
+    "components": [],
+    "gui": [],
+    "jei": [],
+    "catalysts": []
+}
+```
+
+## Examples
+
+See a few examples of custom machines in [the test datapack](https://github.com/Frinn38/Custom-Machinery/tree/1.16.5/test_datapack/data/custommachinery/machines).
