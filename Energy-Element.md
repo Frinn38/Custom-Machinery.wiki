@@ -14,7 +14,7 @@ Description : Point to a texture to use as the empty element texture. The textur
 
 Default : `"custommachinery:textures/gui/base_energy_storage_empty"` The default energy gui element empty texture.
 
-Example : `"texture": "namespace:textures/energy_element_texture_empty.png"` The element will search for a texture located in `assets/namespace/textures/energy_element_texture_empty.png`. **The .png extension is mandatory**. 
+Example : `"emptytexture": "namespace:textures/energy_element_texture_empty.png"` The element will search for a texture located in `assets/namespace/textures/energy_element_texture_empty.png`. **The .png extension is mandatory**. 
 
 Note : The texture can be any size, if the texture size is different from the default size the `width` and `height` properties of the element will be automatically changed to fit the texture size if not provided.
 If the `width` and/or `height` properties of the element are provided, the texture will be stretched to fit the dimensions of the element (it can render weirdly in that case).
@@ -25,7 +25,7 @@ Description : Point to a texture to use as the filled element texture. The textu
 
 Default : `"custommachinery:textures/gui/base_energy_storage_filled"` The default energy gui element filled texture.
 
-Example : `"texture": "namespace:textures/energy_element_texture_filled.png"` The element will search for a texture located in `assets/namespace/textures/energy_element_texture_filled.png`. **The .png extension is mandatory**.
+Example : `"filledtexture": "namespace:textures/energy_element_texture_filled.png"` The element will search for a texture located in `assets/namespace/textures/energy_element_texture_filled.png`. **The .png extension is mandatory**.
 
 Note : The filled texture will be rendered on top on the empty texture, how much the filled texture overlap the empty texture is relative to the amount of energy inside the energy component.
 
