@@ -50,7 +50,7 @@ onEvent('recipes', e => {
         'D D',
         'DDD'
     ], {
-        'P': 'minecraft:diamond'
+        'D': 'minecraft:diamond'
     })
 })
 ```
