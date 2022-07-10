@@ -1,4 +1,7 @@
-# Welcome to the Custom Machinery wiki!
+# This wiki is outdated and no supported anymore
+## Check the new wiki : https://frinn.gitbook.io/custom-machinery-1.18/
+
+## Welcome to the Custom Machinery wiki!
 
 In this wiki I will explain how to make Custom machines and recipes for them using json.
 
